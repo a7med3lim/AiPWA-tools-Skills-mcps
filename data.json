@@ -1,0 +1,927 @@
+{
+ "meta": {
+  "lastUpdated": "2026-12-09",
+  "lastUpdatedAr": "9 ديسمبر 2026",
+  "seedCount": 77,
+  "newInThisPass": 28,
+  "earlierCount": 49
+ },
+ "categories": [
+  {
+   "id": "design",
+   "ar": "تصميم وFigma",
+   "short": "تصميم",
+   "desc": "بناء التصميم، نظم التصميم، البروتوتايب، والدياجرامز"
+  },
+  {
+   "id": "cx",
+   "ar": "CX وأبحاث",
+   "short": "CX",
+   "desc": "رحلات العميل، service blueprints، أبحاث المستخدمين، ومهام المنتج"
+  },
+  {
+   "id": "content",
+   "ar": "UX Content",
+   "short": "UX Content",
+   "desc": "نصوص الواجهة والـ microcopy ورسائل الأخطاء ونبرة الصوت"
+  },
+  {
+   "id": "audit",
+   "ar": "UX Audit",
+   "short": "UX Audit",
+   "desc": "مراجعة التصميمات، الـ accessibility، ومقارنة التصميم بالكود"
+  },
+  {
+   "id": "coding",
+   "ar": "Coding",
+   "short": "Coding",
+   "desc": "منهجية الكود وجودته، مراجعة، مكتبات agents، واختبار"
+  },
+  {
+   "id": "business",
+   "ar": "Business",
+   "short": "Business",
+   "desc": "التسويق والـ GTM واستراتيجية البيع والعروض"
+  },
+  {
+   "id": "tokens",
+   "ar": "توفير Tokens",
+   "short": "Tokens",
+   "desc": "ردود أقصر، ناتج أدوات مضغوط، وكودبيس أصغر"
+  },
+  {
+   "id": "spec",
+   "ar": "Spec ومهام",
+   "short": "Spec",
+   "desc": "مواصفات ومهام قبل الكود، تقسيم شغل، ومراجعة قبل التنفيذ"
+  },
+  {
+   "id": "lists",
+   "ar": "مصادر وقوائم",
+   "short": "مصادر",
+   "desc": "قوائم وريبوهات تختار منها لما تدور بنفسك"
+  }
+ ],
+ "skills": [
+  {
+   "n": 1,
+   "name": "figma/mcp-server-guide",
+   "url": "https://github.com/figma/mcp-server-guide",
+   "cat": "design",
+   "plat": "claude",
+   "stars": "2.5k",
+   "upd": "3 ديسمبر 2026",
+   "desc": "سكيالت Figma الرسمية على الـ MCP server: الكتابة على الكانفس، بناء الـ Design System، الدياجرامز، وتوليد كود من الفريم. ده الأساس اللي معظم سكيالت فيجما التانية بتشتغل فوقه. محاذير من الريبو: فيه rate limits على أدوات القراءة، وحساب Starter أو سيت View/Collab محدود بـ6 استخدامات في الشهر.",
+   "top": true
+  },
+  {
+   "n": 2,
+   "name": "openai/skills (.curated)",
+   "url": "https://github.com/openai/skills/tree/main/skills/.curated",
+   "cat": "design",
+   "plat": "codex",
+   "stars": "29k",
+   "upd": "24 يونيو 2026",
+   "desc": "نفس سكيالت فيجما بس بنسخة OpenAI، جوّه فولدر curated في ريبو openai/skills الرسمي. تفيدك لو شغال Codex وعايز توصل فيجما من غير Claude."
+  },
+  {
+   "n": 3,
+   "name": "southleft/figma-console-mcp",
+   "url": "https://github.com/southleft/figma-console-mcp",
+   "cat": "design",
+   "plat": "both",
+   "stars": "3.6k",
+   "upd": "9 ديسمبر 2026",
+   "lic": "MIT",
+   "added": "2026-12-09",
+   "desc": "أقوى MCP لفيجما في اتجاهين: بيقرا من فيجما وبيكتب فيها كمان، وبيشغّل كود Plugin API. بيشتغل على فكرة «نظام التصميم كـ API»: توكنز، كومبوننتس، وأخطاء التصميم. ده الـ MCP اللي سكيالت southleft التانية مبنية عليه."
+  },
+  {
+   "n": 4,
+   "name": "GLips/Figma-Context-MCP",
+   "url": "https://github.com/GLips/Figma-Context-MCP",
+   "cat": "design",
+   "plat": "both",
+   "stars": "16.4k",
+   "upd": "24 يونيو 2026",
+   "lic": "MIT",
+   "desc": "أشهر MCP لفيجما: بيبعت للـ agent الـ layout والستايالت والفاريابلز من الفريم نفسه، فالكود يطلع مطابق للتصميم بدل التخمين. بطيء شوية لكن مستقر."
+  },
+  {
+   "n": 5,
+   "name": "ELAYADESIGN/AI-DESIGN-SKILLS",
+   "url": "https://github.com/ELAYADESIGN/AI-DESIGN-SKILLS",
+   "cat": "design",
+   "plat": "both",
+   "stars": "17.4k",
+   "upd": "1 نوفمبر 2026",
+   "lic": "MIT",
+   "desc": "مجموعة design skills: واحدة تبني landing page من الصفر (أسئلة، ستراكتشر، كوبي بيع، ونظام بصري كامل)، وواحدة تصمم جوّه فيجما بجد: مسافات وراديوس وفاريابلز ألوان، تكست ستايلز، أوتو لاي أوت، وكومبوننتس بكل الحالات.",
+   "top": true
+  },
+  {
+   "n": 6,
+   "name": "plugin87/ux-ui-agent-skills",
+   "url": "https://github.com/plugin87/ux-ui-agent-skills",
+   "cat": "design",
+   "plat": "both",
+   "stars": "3.3k",
+   "upd": "18 نوفمبر 2026",
+   "lic": "MIT",
+   "desc": "26 سكيل لنظم التصميم: توكنز بصيغة DTCG، معايير WCAG 2.2 من AA لـ AAA، مكتبة فيها 2144 design system، و52 بوابة بتفشّل البيلد لو التصميم مش متوافق."
+  },
+  {
+   "n": 7,
+   "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "cat": "design",
+   "plat": "both",
+   "stars": "161k",
+   "upd": "9 ديسمبر 2026",
+   "desc": "إرشادات UI/UX جاهزة: ستايلشيت وألوان وخطوط وقواعد UX، فالـ agent يختار من مكتبة قواعد بدل ما يخترع شكل. فيه نسخة عربية من الـ README."
+  },
+  {
+   "n": 8,
+   "name": "anthropics/skills: frontend-design",
+   "url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
+   "cat": "design",
+   "plat": "claude",
+   "stars": "206k (الريبو)",
+   "upd": "4 ديسمبر 2026",
+   "desc": "يخلي التصميم مميز ومش شكل AI تقليدي: قواعد للهيراركي، اللون، والتيبوغرافي. من ريبو Anthropic الرسمي اللي فيه باقي السكيالت (canvas-design، theme-factory، brand-guidelines)."
+  },
+  {
+   "n": 9,
+   "name": "theme-factory / brand-guidelines / canvas-design",
+   "url": "https://github.com/anthropics/skills/tree/main/skills/theme-factory",
+   "cat": "design",
+   "plat": "claude",
+   "stars": "206k (الريبو)",
+   "upd": "4 ديسمبر 2026",
+   "desc": "تلات سكيالت من Anthropic: ثيمز وألوان وخطوط متسقة، دليل براند، وبوسترات ومواد بصرية. مفيدة لو عايز شكل واحد ثابت في كل حاجة بتطلعها."
+  },
+  {
+   "n": 10,
+   "name": "21st-dev/magic-mcp",
+   "url": "https://github.com/21st-dev/magic-mcp",
+   "cat": "design",
+   "plat": "both",
+   "stars": "6.9k",
+   "upd": "7 ديسمبر 2026",
+   "lic": "ISC",
+   "desc": "MCP بيدور في أكتر من 10 آلاف كومبوننت React/Tailwind ويولّد UI جديد من جوّه الإديتور على طول. زي v0 بس جوه Claude Code أو Cursor."
+  },
+  {
+   "n": 11,
+   "name": "anthropics/skills: web-artifacts-builder",
+   "url": "https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder",
+   "cat": "design",
+   "plat": "claude",
+   "stars": "206k (الريبو)",
+   "upd": "4 ديسمبر 2026",
+   "desc": "يبني بروتوتايب HTML تفاعلي كامل من وصف، عشان توري تصميم أو تجرب فكرة بسرعة من غير ما تدخل في كود المشروع."
+  },
+  {
+   "n": 12,
+   "name": "sleekdotdesign/agent-skills",
+   "url": "https://github.com/sleekdotdesign/agent-skills",
+   "cat": "design",
+   "plat": "both",
+   "stars": "602",
+   "upd": "30 نوفمبر 2026",
+   "lic": "MIT",
+   "paid": true,
+   "desc": "تصميم شاشات موبايل عبر API بتاع Sleek: يعمل شاشات ويدير المشروع، ويرجّع سكرين شوتس و HTML لكل شاشة. مناسب لتطبيقات الفينتك. السكيل مجاني لكن Sleek بفلوس (Pro حوالي 69 دولار/شهر، أو 30 دولار/شهر لو دفعت سنوي)."
+  },
+  {
+   "n": 13,
+   "name": "thiagoxikota/figma-maxxing",
+   "url": "https://github.com/thiagoxikota/figma-maxxing",
+   "cat": "design",
+   "plat": "both",
+   "stars": "13",
+   "upd": "3 ديسمبر 2026",
+   "lic": "MIT",
+   "added": "2026-12-09",
+   "desc": "8 سكيالت مكتوبة من أخطاء حصلت في ملفات فيجما حقيقية: 90 نقطة فخ في Plugin API، فحوصات قبل وبعد أي تعديل، وبوابة تسليم فيها 17 فحص. نجومه قليلة لكنه جديد ومحدد جدًا في مشكلة واحدة."
+  },
+  {
+   "n": 14,
+   "name": "UXLana/design-skills-pack",
+   "url": "https://github.com/UXLana/design-skills-pack",
+   "cat": "design",
+   "plat": "both",
+   "stars": "8",
+   "upd": "17 أكتوبر 2026",
+   "lic": "MIT",
+   "desc": "سكيالت مكتوبة لمصممي المنتجات: تأطير المشكلة، البناء على نظام تصميم موجود، بروتوتايب و accessibility و QA، التسليم للمهندسين، وإظهار أثر الشغل. كل سكيل فيه طريقة وشيك ليست وفورمات مخرجات."
+  },
+  {
+   "n": 15,
+   "name": "JuanColoradoV/pd-design-team",
+   "url": "https://github.com/JuanColoradoV/pd-design-team",
+   "cat": "design",
+   "plat": "claude",
+   "stars": "2",
+   "upd": "4 نوفمبر 2026",
+   "lic": "MIT",
+   "added": "2026-12-09",
+   "desc": "فريق تصميم منتج كامل للـ agent: 16 سكيل فيها lead بيوزّع الشغل، ومتخصصين للبحث، الـ IA، الفلوز، الشاشات، الكوبي، التصميم البصري، النظم، البروتوتايب، الـ QA، والتسليم. بيسأل أسئلة قبل ما يكتب أي ملف."
+  },
+  {
+   "n": 16,
+   "name": "cathrynlavery/diagram-design",
+   "url": "https://github.com/cathrynlavery/diagram-design",
+   "cat": "design",
+   "plat": "both",
+   "stars": "81k",
+   "upd": "9 ديسمبر 2026",
+   "desc": "بيرسم الدياجرامز كملف SVG + HTML واحد بهوية البراند: 45 نوع دياجرام، من غير ظلال ومن غير شكل Mermaid التقليدي."
+  },
+  {
+   "n": 17,
+   "name": "robonuggets/excalidraw-skill",
+   "url": "https://github.com/robonuggets/excalidraw-skill",
+   "cat": "design",
+   "plat": "claude",
+   "stars": "88",
+   "upd": "10 أبريل 2026",
+   "desc": "بيحوّل الوصف لدياجرامز على كانفس Excalidraw حي: الـ agent بيرسم، بياخد سكرين شوت لشغله، ويصلّح لحد ما يطلع صح. 10 تقنيات بصرية وإرشادات مسافات وأسهم."
+  },
+  {
+   "n": 18,
+   "name": "haidrrrry/claude-remotion-skill",
+   "url": "https://github.com/haidrrrry/claude-remotion-skill",
+   "cat": "design",
+   "plat": "claude",
+   "stars": "1.7k",
+   "upd": "8 ديسمبر 2026",
+   "lic": "MIT",
+   "desc": "موشن جرافيكس وفيديو بـ Remotion من وصف نصي: مشاهد، توقيتات، وأنيميشن كود بدل برامج المونتاج."
+  },
+  {
+   "n": 19,
+   "name": "wilwaldon/Claude-Code-Frontend-Design-Toolkit",
+   "url": "https://github.com/wilwaldon/Claude-Code-Frontend-Design-Toolkit",
+   "cat": "design",
+   "plat": "claude",
+   "stars": "1.4k",
+   "upd": "7 ديسمبر 2026",
+   "desc": "مش سكيل، ده فهرس مختار: 64 مدخل (سكيالت، بلجنز، MCP servers، وحيل CLAUDE.md) متقسمين على 11 قسم حسب اللي عايز تعمله، وكلهم بيخلوا الفرونت إند يطلع أحسن. مفيد كخريطة تدور منها."
+  },
+  {
+   "n": 20,
+   "name": "cuellarfr/design-skills",
+   "url": "https://github.com/cuellarfr/design-skills",
+   "cat": "cx",
+   "plat": "both",
+   "stars": "144",
+   "upd": "30 سبتمبر 2026",
+   "lic": "MIT",
+   "top": true,
+   "desc": "أعمق مكتبة UX لقيتها في البحث: 10 سكيالت، كل واحد فيهم SKILL.md مستقل + references + templates + examples. اللي فيها: أبحاث المستخدمين (14 ملف، أكتر من 20 طريقة بحث)، نقد التصميم (9 خطوات + 27 Nielsen heuristics + قوانين UX + أكتر من 50 pattern)، أوديت accessibility (5 طبقات على WCAG 2.2)، رحلات العميل (7 أنواع دياجرامز منها service blueprint و experience map و empathy map)، نظم التصميم، استراتيجية UX (Opportunity Solution Trees و JTBD و HEART)، الـ Interaction Design، الـ Design Ops، و UX Writing. ليه سايت فيه شرح كل سكيل."
+  },
+  {
+   "n": 21,
+   "name": "product-on-purpose/pm-skills",
+   "url": "https://github.com/product-on-purpose/pm-skills",
+   "cat": "cx",
+   "plat": "both",
+   "stars": "859",
+   "upd": "9 ديسمبر 2026",
+   "desc": "68 سكيل لإدارة المنتج على كل مراحل المنتج، ومعاهم templates و workflows و 200+ مثال مخرجات حقيقية بتحدد مستوى الجودة. فيه research synthesis، personas، journey map، و service blueprint. فيه 5 sub-agents للمراجعة والتنسيق."
+  },
+  {
+   "n": 22,
+   "name": "JonnySLT/ai-ux-toolkit",
+   "url": "https://github.com/JonnySLT/ai-ux-toolkit",
+   "cat": "cx",
+   "plat": "claude",
+   "stars": "1",
+   "upd": "10 سبتمبر 2026",
+   "lic": "MIT",
+   "desc": "24 بلجن و39 سكيل مقسمين على مراحل شغل الـ UX: بحث ← تصميم ← تحقق ← تسليم للمطورين ← قياس بعد الإطلاق. فيه مقابلات stakeholder، تلخيص أبحاث يقدر الفريق كله يشتغل عليه، و specs للتسليم. نجومه قليلة لأنه toolkit شخصي لفريق، لكن التقسيم نفسه مفيد تتعلم منه."
+  },
+  {
+   "n": 23,
+   "name": "rampstackco/claude-skills",
+   "url": "https://github.com/rampstackco/claude-skills",
+   "cat": "cx",
+   "plat": "claude",
+   "stars": "1.2k",
+   "upd": "16 نوفمبر 2026",
+   "lic": "MIT",
+   "desc": "110 سكيل على دورة حياة موقع/براند كاملة: براند، تصميم، محتوى، SEO، تطوير، تشغيل، ونمو. فيه journey-mapping و content و brand. مناسب لو عايز مكتبة واحدة تغطي من الاسم واللوجو لحد الإطلاق."
+  },
+  {
+   "n": 24,
+   "name": "denisstritar.com/skills",
+   "url": "https://denisstritar.com/skills",
+   "cat": "cx",
+   "plat": "both",
+   "stars": "موقع",
+   "upd": "مش ريبو",
+   "desc": "مكتبة سكيالت تصميم منتج على موقع واحد، متقسمة على مراحل: discovery وأبحاث (12 سكيل فيها journey mapper و service blueprint و research synthesis و personas)، واستراتيجية، و IA (card sorting و tree testing)، و interaction، و design systems، و QA. كل سكيل ملف SKILL.md ومعاه أحيانًا سكريبتات. صفحات السكيالت مفتوحة للقراءة، وأحدث 7 سكيالت لسه Draft."
+  },
+  {
+   "n": 25,
+   "name": "content-designer/ux-writing-skill",
+   "url": "https://github.com/content-designer/ux-writing-skill",
+   "cat": "content",
+   "plat": "both",
+   "stars": "277",
+   "upd": "26 مايو 2026",
+   "lic": "MIT",
+   "top": true,
+   "desc": "سكيل لكتابة وتحرير نصوص الواجهة (microcopy). الفكرة إنه بيحوّل قواعد المحتوى لنظام مفروض على الـ agent: كل زرار ورسالة خطأ و empty state بيتكتب بنفس المعايير والنبرة، بدل ما الجودة تعتمد على مين اللي كتب. فيه موقع ودوكس مستقلة."
+  },
+  {
+   "n": 26,
+   "name": "humbleteam/ux-writing",
+   "url": "https://github.com/humbleteam/ux-writing",
+   "cat": "content",
+   "plat": "claude",
+   "stars": "3",
+   "upd": "8 ديسمبر 2026",
+   "lic": "MIT",
+   "added": "2026-12-09",
+   "desc": "سكيل صغير ومحدد: ياخد كومبوننت أو flow ويطلّع كوبي واجهة بيتقرا كلام بني آدم، وكمان pass بيشيل «علامات إنه مكتوب بـ AI» من كوبي موجود. فيه CI بيتحقق من صحة السكيل."
+  },
+  {
+   "n": 27,
+   "name": "markj81/ux-writing",
+   "url": "https://github.com/markj81/ux-writing",
+   "cat": "content",
+   "plat": "claude",
+   "stars": "5",
+   "upd": "23 نوفمبر 2026",
+   "desc": "سكيل بيعمل audit للنصوص اللي المستخدم بيشوفها جوّه الكود نفسه: بيدور على الأزرار ورسائل الأخطاء وحقول الفورم والـ empty states، ويطلع توصيات للوضوح والنبرة والاتساق. بيشتغل أوتوماتيك لما تكتب كومبوننت، وفيه أمر يدوي /ux-microcopy-audit."
+  },
+  {
+   "n": 28,
+   "name": "coreyhaines31/marketingskills: copy-editing / copywriting",
+   "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/copy-editing",
+   "cat": "content",
+   "plat": "both",
+   "stars": "65k (الريبو)",
+   "upd": "9 ديسمبر 2026",
+   "desc": "سكيل تحرير النصوص (تشديد، تقصير، توضيح) وسكيل كتابة كوبي تسويقي. مفيدين لنصوص اللاندنج والرسائل مش للـ microcopy."
+  },
+  {
+   "n": 29,
+   "name": "blader/humanizer",
+   "url": "https://github.com/blader/humanizer",
+   "cat": "content",
+   "plat": "claude",
+   "stars": "79k",
+   "upd": "19 نوفمبر 2026",
+   "desc": "بيعيد كتابة النص عشان ميبانش إنه مكتوب بـ AI، من غير ما يغيّر المعنى. مبني على صفحة Wikipedia بتاعة «علامات الكتابة بالـ AI»."
+  },
+  {
+   "n": 30,
+   "name": "anthropics/skills: doc-coauthoring",
+   "url": "https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring",
+   "cat": "content",
+   "plat": "claude",
+   "stars": "206k (الريبو)",
+   "upd": "4 ديسمبر 2026",
+   "desc": "يشتغل معاك على المستند خطوة بخطوة: مين الجمهور، إيه الرسالة، وبعدين يكتب ويراجع. مفيد للمستندات الطويلة والـ PRDs."
+  },
+  {
+   "n": 31,
+   "name": "southleft/skills-for-figma",
+   "url": "https://github.com/southleft/skills-for-figma",
+   "cat": "audit",
+   "plat": "both",
+   "stars": "22",
+   "upd": "1 يونيو 2026",
+   "lic": "MIT",
+   "top": true,
+   "desc": "أقرب حاجة لطلبك بالحرف: سكيالت مبنية على Figma MCP الرسمي. تصدير واستيراد توكنز (DTCG و CSS و Tailwind)، تحليل الكومبوننت سيت كأنه lint، state machine على WCAG ونظام التصميم، سكور كارد accessibility لكل كومبوننت، ومقارنة التصميم بالكود (parity) بدرجات خطورة. محتاج توصّل لـ Figma MCP الأول. هادي بس شغال."
+  },
+  {
+   "n": 32,
+   "name": "southleft/figma-console-mcp-skills",
+   "url": "https://github.com/southleft/figma-console-mcp-skills",
+   "cat": "audit",
+   "plat": "both",
+   "stars": "98",
+   "upd": "16 أغسطس 2026",
+   "lic": "MIT",
+   "desc": "النسخة الكاملة اللي رقم 31 متفرعة منها: نفس الحاجات وزود version history و changelog و blame و comments من Figma REST API. لو محتاج تتبع مين غيّر إيه في ملف التصميم، دي اللي تختارها."
+  },
+  {
+   "n": 33,
+   "name": "Checklist-Design/skills",
+   "url": "https://github.com/checklist-design/skills",
+   "cat": "audit",
+   "plat": "both",
+   "stars": "125",
+   "upd": "30 أكتوبر 2026",
+   "lic": "MIT",
+   "desc": "مراجعة تصميم مبنية على أكتر من 100 checklist منشورة، بوضعين: audit بيمشي بند بند في جدول (موجود / ناقص / مش محتاج)، و critique رأي مصمم سريع في الهيراركي واللاي أوت والتيبوغرافي واللون والـ accessibility. بيشتغل على سكرين شوت أو URL أو فريم فيجما."
+  },
+  {
+   "n": 34,
+   "name": "pbakaus/impeccable",
+   "url": "https://github.com/pbakaus/impeccable",
+   "cat": "audit",
+   "plat": "both",
+   "stars": "124k",
+   "upd": "9 ديسمبر 2026",
+   "desc": "أوامر critique و audit و polish وكاشف لشكل «AI slop». بيشيل الرديء، بيحسّن الموجود، ويعمل الجديد، وبعدها يراجع النتيجة. التثبيت npx impeccable install من غير حساب."
+  },
+  {
+   "n": 35,
+   "name": "AccessLint/skills",
+   "url": "https://github.com/AccessLint/skills",
+   "cat": "audit",
+   "plat": "both",
+   "stars": "129",
+   "upd": "29 نوفمبر 2026",
+   "desc": "5 سكيالت accessibility من شركة متخصصة: فحص أوتوماتيك للصفحة، فحص يدوي بالكيبورد والـ screen reader، audit كامل على الموقع بمنهجية WCAG-EM، إصلاح، و diff بيقولك التغيير ده جاب مشكلة جديدة ولا لأ."
+  },
+  {
+   "n": 36,
+   "name": "zivtech/accessibility-skills",
+   "url": "https://github.com/zivtech/accessibility-skills",
+   "cat": "audit",
+   "plat": "claude",
+   "stars": "16",
+   "upd": "27 نوفمبر 2026",
+   "lic": "GPL-3.0",
+   "desc": "فحص accessibility بمتصفح حقيقي (Playwright): اختبار الكيبورد، سكان axe-core، وتأكيدات screen reader، مع مراجعة تصميم على طريقة خبير. المخرجات تقرير bugs جاهز للمطورين ومسودة ACR (التقرير اللي بيطلع من VPAT). الهدف WCAG 2.2 AA و Section 508."
+  },
+  {
+   "n": 37,
+   "name": "masuP9/a11y-specialist-skills",
+   "url": "https://github.com/masuP9/a11y-specialist-skills",
+   "cat": "audit",
+   "plat": "both",
+   "stars": "62",
+   "upd": "5 ديسمبر 2026",
+   "lic": "MIT",
+   "desc": "سكيالت متخصصة في accessibility على WCAG 2.2 و WAI-ARIA APG: مراجعة صفحة أو كومبوننت أو mockup أو spec، audit منهجي بسكريبتات اختبار، تخطيط للأوديت على إرشادات WAIC، وخطة تحسين فيها تقييم نضج و roadmap و KPIs. فيه README ياباني وإنجليزي."
+  },
+  {
+   "n": 38,
+   "name": "uxbyissa/ux-ui-audit",
+   "url": "https://github.com/uxbyissa/ux-ui-audit",
+   "cat": "audit",
+   "plat": "claude",
+   "stars": "7",
+   "upd": "8 ديسمبر 2026",
+   "lic": "MIT",
+   "added": "2026-12-09",
+   "desc": "أوديت UX/UI كل نتيجة فيه معاها قياس أو اقتباس حرفي، مش كلام عام: 8 سكريبتات probe بتقيس أرقام حقيقية في المتصفح على WCAG 2.2، وفيه دعم RTL و LTR. ده مهم ليك تحديدًا لأن شغلك عربي."
+  },
+  {
+   "n": 39,
+   "name": "vercel-labs/agent-skills: web-design-guidelines",
+   "url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines",
+   "cat": "audit",
+   "plat": "both",
+   "stars": "36k (الريبو)",
+   "upd": "20 نوفمبر 2026",
+   "desc": "بيراجع الـ UI على حوالي 100 قاعدة ويب و accessibility. مرجع سريع لأشهر الأخطاء، وبيتكامل مع باقي سكيالت Vercel."
+  },
+  {
+   "n": 40,
+   "name": "addyosmani/web-quality-skills",
+   "url": "https://github.com/addyosmani/web-quality-skills",
+   "cat": "audit",
+   "plat": "both",
+   "stars": "3.2k",
+   "upd": "24 أغسطس 2026",
+   "desc": "قياس أولًا: سكيالت لتحسين الأداء بـ Lighthouse و Core Web Vitals، و WCAG، و SEO، مع Chrome DevTools. شغالة مع أي فريموورك."
+  },
+  {
+   "n": 41,
+   "name": "microsoft/playwright-mcp",
+   "url": "https://github.com/microsoft/playwright-mcp",
+   "cat": "audit",
+   "plat": "both",
+   "stars": "40.8k",
+   "upd": "7 ديسمبر 2026",
+   "lic": "Apache 2.0",
+   "desc": "بيخلي الـ agent يفتح المتصفح، يصوّر على كل المقاسات، يدوس ويتنقل. معظم سكيالت المراجعة اللي فوق بتحتاجه عشان «تشوف» الصفحة بدل ما تتخيلها."
+  },
+  {
+   "n": 42,
+   "name": "ChromeDevTools/chrome-devtools-mcp",
+   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+   "cat": "audit",
+   "plat": "both",
+   "stars": "62k",
+   "upd": "8 ديسمبر 2026",
+   "lic": "Apache 2.0",
+   "desc": "MCP وسكيالت رسمية من فريق Chrome: سكرين شوتس، network، console، وأداء الصفحة. تراجع UI شغال بجد مش صورة ثابتة."
+  },
+  {
+   "n": 43,
+   "name": "OneRedOak/claude-code-workflows",
+   "url": "https://github.com/OneRedOak/claude-code-workflows",
+   "cat": "audit",
+   "plat": "claude",
+   "stars": "3.9k",
+   "upd": "9 أكتوبر 2026",
+   "lic": "MIT",
+   "desc": "فيه design-review agent بياخد Playwright MCP ويصوّر الواجهة ويراجعها قبل ما الكود يوصل production، وكمان code review و security review."
+  },
+  {
+   "n": 44,
+   "name": "obra/superpowers",
+   "url": "https://github.com/obra/superpowers",
+   "cat": "coding",
+   "plat": "both",
+   "stars": "335k",
+   "upd": "3 نوفمبر 2026",
+   "top": true,
+   "desc": "منهجية تطوير كاملة للـ agent مبنية على سكيالت مركّبة: تصميم وتخطيط واختبار ومراجعة قبل ما يكتب كود، وكل خطوة بتسلّم للتانية. ده اللي بيمنع «كود بيطلع صح شكل ومش صح منطق»."
+  },
+  {
+   "n": 45,
+   "name": "mattpocock/skills",
+   "url": "https://github.com/mattpocock/skills",
+   "cat": "coding",
+   "plat": "both",
+   "stars": "343k",
+   "upd": "8 ديسمبر 2026",
+   "desc": "«Skills for Real Engineers»: مجموعة سكيالت للشغل الهندسي اليومي بأسلوب Matt Pocock (TypeScript)، عملية ومباشرة أكتر من إنها منهجية كاملة."
+  },
+  {
+   "n": 46,
+   "name": "wshobson/agents",
+   "url": "https://github.com/wshobson/agents",
+   "cat": "coding",
+   "plat": "both",
+   "stars": "43k",
+   "upd": "8 ديسمبر 2026",
+   "lic": "MIT",
+   "desc": "199 agent و plugin و skill مكتوبين مرة واحدة وبيتولّدوا لكل أداة، فيهم ui-design و code-review. فيه marketplace لـ Codex CLI: codex plugin marketplace add wshobson/agents."
+  },
+  {
+   "n": 47,
+   "name": "vercel-labs/agent-skills",
+   "url": "https://github.com/vercel-labs/agent-skills/tree/main/skills",
+   "cat": "coding",
+   "plat": "both",
+   "stars": "36k",
+   "upd": "20 نوفمبر 2026",
+   "desc": "قواعد React حديثة بيديها للـ agent بدل ما يخترع: react-best-practices، composition-patterns، react-view-transitions، react-native-skills. (web-design-guidelines موجود في قسم الأوديت.) ريبو Vercel الرسمي."
+  },
+  {
+   "n": 48,
+   "name": "shadcn-ui/ui: skills",
+   "url": "https://github.com/shadcn-ui/ui/tree/main/skills",
+   "cat": "coding",
+   "plat": "both",
+   "stars": "130k (الريبو الأساسي)",
+   "upd": "7 ديسمبر 2026",
+   "lic": "MIT",
+   "desc": "سكيل رسمي من shadcn: بيقرا components.json بتاع مشروعك فيعرف الفريمورك والـ aliases والكومبوننتس المتثبتة، ويضيف ويعدّل صح من أول مرة. وفيه MCP للبحث والتثبيت من الريجستري."
+  },
+  {
+   "n": 49,
+   "name": "anthropics/skills: mcp-builder + webapp-testing",
+   "url": "https://github.com/anthropics/skills/tree/main/skills/mcp-builder",
+   "cat": "coding",
+   "plat": "claude",
+   "stars": "206k (الريبو)",
+   "upd": "4 ديسمبر 2026",
+   "desc": "اتنين من ريبو Anthropic: mcp-builder بيبني MCP server كامل من الصفر، و webapp-testing بيختبر ويب أب بـ Playwright وياخد سكرين شوتس ويشوف الكونسول."
+  },
+  {
+   "n": 50,
+   "name": "FlorianBruniaux/claude-code-ultimate-guide: TDD",
+   "url": "https://github.com/FlorianBruniaux/claude-code-ultimate-guide/blob/main/guide/workflows/tdd-with-claude.md",
+   "cat": "coding",
+   "plat": "claude",
+   "stars": "7.7k (الريبو)",
+   "upd": "8 ديسمبر 2026",
+   "desc": "دليل workflow للتطوير بالاختبارات أول (TDD) مع Claude Code: تكتب التست، تشوفه بيفشل، وبعدين الكود. صفحة واحدة تقراها في 5 دقايق."
+  },
+  {
+   "n": 51,
+   "name": "Egonex-AI/Understand-Anything",
+   "url": "https://github.com/Egonex-AI/Understand-Anything",
+   "cat": "coding",
+   "plat": "both",
+   "stars": "96k",
+   "upd": "8 ديسمبر 2026",
+   "desc": "بيحوّل كودبيس أو دوكس لـ knowledge graph تفاعلي تقدر تستكشفه وتسأل فيه. مفيد قبل ما تطلب تعديل في مشروع كبير مش متعوّد عليه."
+  },
+  {
+   "n": 52,
+   "name": "openai/plugins",
+   "url": "https://github.com/openai/plugins",
+   "cat": "coding",
+   "plat": "codex",
+   "stars": "8.6k",
+   "upd": "18 نوفمبر 2026",
+   "desc": "الماركت بليس الرسمي بتاع Codex: 65 بلجن. أهمهم use_figma (و Code to Canvas و Code Connect)، و build-web-apps (UI، deployment، payments، database)."
+  },
+  {
+   "n": 53,
+   "name": "mintuz/skills",
+   "url": "https://github.com/mintuz/skills",
+   "cat": "coding",
+   "plat": "both",
+   "stars": "38",
+   "upd": "7 ديسمبر 2026",
+   "lic": "MIT",
+   "desc": "مجموعة سكيالت للويب و iOS من مطور شغال: منظمة وبسيطة، تنفع كنموذج تشوف منه إزاي تكتب سكيل نضيف لمشروعك."
+  },
+  {
+   "n": 54,
+   "name": "LeadMagic/gtm-skills",
+   "url": "https://github.com/LeadMagic/gtm-skills",
+   "cat": "business",
+   "plat": "both",
+   "stars": "93",
+   "upd": "7 ديسمبر 2026",
+   "lic": "MIT",
+   "top": true,
+   "desc": "211 سكيل go-to-market على 25 تصنيف: سيلز، تسويق، SEO، RevOps، و customer success. مكتوبين بصيغة Agent Skills فبيشتغلوا على Claude Code و Codex و GitHub Copilot. وفيه CI بيتحقق من صحة السكيالت."
+  },
+  {
+   "n": 55,
+   "name": "coreyhaines31/marketingskills",
+   "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills",
+   "cat": "business",
+   "plat": "both",
+   "stars": "65k",
+   "upd": "9 ديسمبر 2026",
+   "desc": "سكيالت تسويق للمؤسسين التقنيين: positioning، content-strategy، launch، pricing، competitors، و copywriting/copy-editing. أخف من LeadMagic وأسهل تبدأ بيه."
+  },
+  {
+   "n": 56,
+   "name": "anthropics/knowledge-work-plugins",
+   "url": "https://github.com/anthropics/knowledge-work-plugins",
+   "cat": "business",
+   "plat": "claude",
+   "stars": "38k",
+   "upd": "8 ديسمبر 2026",
+   "desc": "حزم لـ product والمبيعات والمالية والعمليات، بتحوّل Claude لمتخصص في دور معين. مبنية لـ Claude Cowork وبتشتغل كمان على Claude Code."
+  },
+  {
+   "n": 57,
+   "name": "GTM-Strategist/gtm-strategist-skills",
+   "url": "https://github.com/GTM-Strategist/gtm-strategist-skills",
+   "cat": "business",
+   "plat": "claude",
+   "stars": "292",
+   "upd": "7 أغسطس 2026",
+   "lic": "MIT",
+   "desc": "12 سكيل بتمشي منهجية GTM Strategist (Maja Voje) كاملة: من أول جلسة استراتيجية لحد توسيع محرك البيع، 100 مهمة كل مرحلة بتبني على اللي قبلها. الأقوى لو عايز إطار مش قائمة سكيالت."
+  },
+  {
+   "n": 58,
+   "name": "minhnv0807/ai-business-skills",
+   "url": "https://github.com/minhnv0807/ai-business-skills",
+   "cat": "business",
+   "plat": "both",
+   "stars": "737",
+   "upd": "5 نوفمبر 2026",
+   "lic": "MIT",
+   "desc": "147 سكيل تسويق بلغتين (فيتنامي وإنجليزي)، متبني على السوق الفيتنامي أولًا وجاهز لأسواق تانية. مفيد لو بتشتغل على منتج لسوق مش عربي أو عايز أمثلة مختلفة عن السكول الأمريكي."
+  },
+  {
+   "n": 59,
+   "name": "andyqiu847-ai/high-quality-slides",
+   "url": "https://github.com/andyqiu847-ai/high-quality-slides",
+   "cat": "business",
+   "plat": "claude",
+   "stars": "19",
+   "upd": "20 مايو 2026",
+   "desc": "عروض PowerPoint بخمس مراحل مع تصدير HTML: بحث الأول، بعدين الحكاية، بعدين النظام البصري، والعروض آخر حاجة. بيشتغل كـ «slide art director» مش مولد ساليدات."
+  },
+  {
+   "n": 60,
+   "name": "JuliusBrussee/caveman",
+   "url": "https://github.com/JuliusBrussee/caveman",
+   "cat": "tokens",
+   "plat": "both",
+   "stars": "126k",
+   "upd": "8 ديسمبر 2026",
+   "top": true,
+   "desc": "بيخلي الموديل يرد مختصر جدًا (كلام «رجل الكهف») عشان يوفر tokens. الريبو بيقول إن نسخته الجديدة Caveman Code مجانية وبتطلع أرخص من Codex بـ21% لكل مهمة متحلولة على Terminal-Bench 4 بنفس الموديل. الأرقام دي ادعاء الريبو ومجربتهاش."
+  },
+  {
+   "n": 61,
+   "name": "rtk-ai/rtk",
+   "url": "https://github.com/rtk-ai/rtk",
+   "cat": "tokens",
+   "plat": "both",
+   "stars": "89k",
+   "upd": "6 ديسمبر 2026",
+   "desc": "«Rust Token Killer»: بيضغط ناتج أوامر الترمينال (build، tests، git، logs) قبل ما يوصل للموديل. الريبو بيقول وفر 60-90% وده ادعاء مش مجرب."
+  },
+  {
+   "n": 62,
+   "name": "drona23/claude-token-efficient",
+   "url": "https://github.com/drona23/claude-token-efficient",
+   "cat": "tokens",
+   "plat": "claude",
+   "stars": "6.3k",
+   "upd": "16 يونيو 2026",
+   "desc": "ملف CLAUDE.md واحد بيخلي ردود Claude مختصرة. ملاحظة الريبو نفسه: ملفات التعليمات بتضيف input tokens كل دور، فلو الملف كبر أوي ممكن يكلّف أكتر ما يوفّر."
+  },
+  {
+   "n": 63,
+   "name": "yamadashy/repomix",
+   "url": "https://github.com/yamadashy/repomix",
+   "cat": "tokens",
+   "plat": "both",
+   "stars": "30k",
+   "upd": "6 ديسمبر 2026",
+   "lic": "MIT",
+   "top": true,
+   "desc": "مش سكيل، أداة CLI: بيلم المشروع كله في ملف واحد منظم ومقروء للـ AI بدل ما الـ agent يفتح عشرين ملف ويحرق context. من أكتر الحاجات اللي بتوفر tokens فعليًا."
+  },
+  {
+   "n": 64,
+   "name": "zilliztech/claude-context",
+   "url": "https://github.com/zilliztech/claude-context",
+   "cat": "tokens",
+   "plat": "both",
+   "stars": "12.8k",
+   "upd": "24 نوفمبر 2026",
+   "lic": "MIT",
+   "desc": "MCP بحث دلالي في الكود: بيدوّر ويجيب الملفات الصحيحة بس بدل ما يقرا الملفات كلها. مفيد جدًا في المشاريع الكبيرة."
+  },
+  {
+   "n": 65,
+   "name": "google/elephant-goldfish-model",
+   "url": "https://github.com/google/elephant-goldfish-model",
+   "cat": "spec",
+   "plat": "both",
+   "stars": "26k",
+   "upd": "9 ديسمبر 2026",
+   "lic": "Apache-2.0",
+   "top": true,
+   "hint": "claude plugin marketplace add google/elephant-goldfish-model ثم claude plugin install egm@egm — وفي Codex: codex plugin marketplace add google/elephant-goldfish-model ثم codex plugin add egm@egm",
+   "desc": "اللي سألت عليه. Elephant بيمسك سياق المشروع ويكتب الـ spec، و Goldfish reviewers بيقروا الـ spec والمصادر من غير المحادثة اللي قبلها، فبيطلعوا الافتراضات المخفية والثغرات قبل التنفيذ. أنت اللي تقرر الـ trade-offs وتوافق على الـ spec. الأوامر: /egm:egm-brainstorm و /egm:egm-draft و /egm:egm-review و /egm:egm-resolve و /egm:egm-lite و /egm:egm-drift-report. محتاج جلسة تقدر تعمل subagents جديدة."
+  },
+  {
+   "n": 66,
+   "name": "github/spec-kit",
+   "url": "https://github.com/github/spec-kit",
+   "cat": "spec",
+   "plat": "both",
+   "stars": "154k",
+   "upd": "8 ديسمبر 2026",
+   "lic": "MIT",
+   "desc": "Spec-driven development من GitHub: الـ agent بيكتب spec وبعدها plan وبعدها tasks قبل ما يكتب كود، وفيه integration جاهز لكل أداة. ده اللي بيمنع الكود اللي بيطلع صح شكل ومش صح منطق."
+  },
+  {
+   "n": 67,
+   "name": "bmad-code-org/BMAD-METHOD",
+   "url": "https://github.com/bmad-code-org/BMAD-METHOD",
+   "cat": "spec",
+   "plat": "both",
+   "stars": "56k",
+   "upd": "7 ديسمبر 2026",
+   "desc": "فريق agents متكامل بيمشي المشروع مرحلة مرحلة: تحليل، بعدين PM، بعدين Architect، بعدين Dev، بعدين QA. بدل ما تسأل شات واحد كل حاجة."
+  },
+  {
+   "n": 68,
+   "name": "gotalab/claude-code-spec (cc-sdd)",
+   "url": "https://github.com/gotalab/claude-code-spec",
+   "cat": "spec",
+   "plat": "both",
+   "stars": "3.8k",
+   "upd": "23 سبتمبر 2026",
+   "lic": "MIT",
+   "hint": "npx cc-sdd@latest — أو npx cc-sdd@latest --codex-skills",
+   "desc": "17 سكيل بيعملوا دورة SDLC كاملة: discovery، requirements، design، tasks، وبعدها تنفيذ أوتوماتيك مع مراجعة مستقلة لكل مهمة. مستوحى من Kiro. Claude Code و Codex مستقرين، والباقي beta. 8 أدوات و14 لغة."
+  },
+  {
+   "n": 69,
+   "name": "eyaltoledano/claude-task-master",
+   "url": "https://github.com/eyaltoledano/claude-task-master",
+   "cat": "spec",
+   "plat": "both",
+   "stars": "28.6k",
+   "upd": "2 ديسمبر 2026",
+   "desc": "Taskmaster: نظام إدارة مهام للمشاريع اللي بتتبني بالـ AI. بيقسّم الشغل لمهام صغيرة، يتتابع الحالة، ويشتغل كـ MCP جوّه Claude Code أو Cursor أو Codex CLI. محتاج API key أو OAuth من الـ CLI."
+  },
+  {
+   "n": 70,
+   "name": "buildermethods/agent-os",
+   "url": "https://github.com/buildermethods/agent-os",
+   "cat": "spec",
+   "plat": "claude",
+   "stars": "5.7k",
+   "upd": "7 أكتوبر 2026",
+   "lic": "MIT",
+   "desc": "بيحط ستاندردز الكودبيس بتاعك جوّه الـ agent ويكتب specs أحسن قبل التنفيذ، عشان الكود يطلع على مزاج مشروعك مش على مزاج الموديل. مبني أساسًا لـ Claude Code."
+  },
+  {
+   "n": 71,
+   "name": "Cygnusfear/claude-stuff: brainstorming",
+   "url": "https://github.com/Cygnusfear/claude-stuff/tree/main/skills/brainstorming",
+   "cat": "spec",
+   "plat": "claude",
+   "stars": "4",
+   "upd": "7 فبراير 2026",
+   "archived": true,
+   "desc": "سكيل عصف ذهني بسيط: بيسألك ويطلّع أفكار قبل ما تبدأ. الريبو أرشيف (مش بيتحدث) فخده كمرجع للفكرة مش كأداة تعتمد عليها."
+  },
+  {
+   "n": 72,
+   "name": "VoltAgent/awesome-agent-skills",
+   "url": "https://github.com/VoltAgent/awesome-agent-skills",
+   "cat": "lists",
+   "plat": "both",
+   "stars": "38k",
+   "upd": "7 ديسمبر 2026",
+   "desc": "أكبر لستة سكيالت مرتبة بالتصنيفات، بتتحدث باستمرار. أول مكان تدور فيه لو محتاج سكيل لحاجة مش موجودة هنا."
+  },
+  {
+   "n": 73,
+   "name": "ComposioHQ/awesome-claude-skills",
+   "url": "https://github.com/ComposioHQ/awesome-claude-skills",
+   "cat": "lists",
+   "plat": "claude",
+   "stars": "81k",
+   "upd": "18 سبتمبر 2026",
+   "desc": "قائمة تانية كبيرة فيها سكيالت وأدوات ومصادر لتخصيص شغل Claude."
+  },
+  {
+   "n": 74,
+   "name": "alirezarezvani/claude-skills",
+   "url": "https://github.com/alirezarezvani/claude-skills",
+   "cat": "lists",
+   "plat": "both",
+   "stars": "31k",
+   "upd": "5 ديسمبر 2026",
+   "lic": "MIT",
+   "desc": "435 سكيل و137 agent و188 أمر على الهندسة والمنتج والتسويق والامتثال والمالية والإدارة. بيختبروا إن كل سكيل بيتحمّل لما تطلبه بكلام عادي وينشروا النتيجة في VERIFIED.md. مرجع كبير تختار منه."
+  },
+  {
+   "n": 75,
+   "name": "zhuyansen/awesome-claude-design-skills",
+   "url": "https://github.com/zhuyansen/awesome-claude-design-skills",
+   "cat": "lists",
+   "plat": "both",
+   "stars": "32",
+   "upd": "8 ديسمبر 2026",
+   "desc": "لستة مخصصة لسكيالت التصميم: UI، design systems، frontend style، وأدوات للـ agents. صغيرة وجديدة بس كلها في مجالك."
+  },
+  {
+   "n": 76,
+   "name": "vercel-labs/skills (find-skills + CLI)",
+   "url": "https://github.com/vercel-labs/skills/tree/main/skills/find-skills",
+   "cat": "lists",
+   "plat": "both",
+   "stars": "43k",
+   "upd": "9 ديسمبر 2026",
+   "hint": "npx skills add owner/repo",
+   "desc": "الـ CLI الرسمي لإيكوسيستم السكيالت: بيكتشف الـ agent ويحط السكيل في المكان الصح. وسكيل find-skills بيدورلك على سكيل تاني جوّه الجلسة. بيدعم 79 أداة. فيه كتالوج على skills.sh."
+  },
+  {
+   "n": 77,
+   "name": "anthropics/skills",
+   "url": "https://github.com/anthropics/skills/tree/main/skills",
+   "cat": "lists",
+   "plat": "claude",
+   "stars": "206k",
+   "upd": "4 ديسمبر 2026",
+   "desc": "الريبو الرسمي بتاع Anthropic: فيه السكيالت الأساسية (frontend-design، brand-guidelines، theme-factory، canvas-design، doc-coauthoring، web-artifacts-builder، mcp-builder، webapp-testing، وملفات docx/pdf/pptx/xlsx). لو مش عارف تبدأ منين، ابدأ من هنا."
+  }
+ ],
+ "installSteps": [
+  {
+   "title": "أغلب السكيالت",
+   "cmd": "npx skills add owner/repo",
+   "note": "بيشتغل مع Claude Code و Codex و Cursor وغيرهم"
+  },
+  {
+   "title": "بلجن رسمي لـ Claude Code",
+   "cmd": "/plugin marketplace add owner/repo ثم /plugin install name@marketplace",
+   "note": ""
+  },
+  {
+   "title": "فيجما",
+   "cmd": "claude mcp add --transport http figma https://mcp.figma.com/mcp ثم /mcp و authenticate",
+   "note": "لـ Codex شوف صفحة Figma setup (مش مجربتها بنفسي)"
+  }
+ ],
+ "caveats": [
+  "ChatGPT العادي مش بيحمّل فولدرات skills من جيت هب. دي بتشتغل في Codex. في ChatGPT تنسخ محتوى SKILL.md وتحطه في Project أو GPT مخصص. ده فهمي ومش مجرب.",
+  "مراجعة تصميم من غير سكرين شوت مش هتحصل. السكيالت دي بتحتاج حاجة تشوف بيها: صورة في الشات، أو متصفح (Playwright MCP)، أو فريم فيجما محدد.",
+  "Figma MCP فيه حدود استخدام: حساب Starter أو سيت View/Collab محدود بـ6 استخدامات في الشهر. لو هتشتغل بجد، محتاج Dev أو Full seat على خطة مدفوعة.",
+  "سكيل واحد مدفوع: sleekdotdesign/agent-skills مجاني لكن الأداة (Sleek) بفلوس.",
+  "نجوم قليلة مش معناها وحش، بس معناها محدش جرّبه كتير. اللي نجومه أقل من 50 ومكتوب جنبه «جديد» خده كتجربة الأول.",
+  "الأرقام والتواريخ من فحص 9 ديسمبر 2026. المشاريع بتتغير، فقبل ما تعتمد على واحدة شوف آخر commit."
+ ],
+ "researchNote": [
+  "بدأت من اللي عندك: الـ16 سكيل بتوع السلايدات و21 سكيل في الملف التاني، وضمّيتهم كلهم هنا (مفيش حاجة اتشالت).",
+  "عملت بحث ويب منفصل لكل قسم من الأقسام التمانية بدل بحث واحد عام، وكل قسم بدأته بكلمات مختلفة.",
+  "لكل مرشح فتحت صفحة الريبو نفسها وشوفت: موجود ولا لأ، مؤرشف ولا لأ، آخر commit إمتى، والترخيص. اللي كان مؤرشف أو مش موجود اتشال.",
+  "قريت README كل سكيل جديد وكتبت الوصف منه، مش من اسمه. الوصف بيقول السكيل بيعمل إيه فعليًا وإيه مخرجه.",
+  "اتأكدت من الأوامر المكتوبة (تثبيت EGM و cc-sdd و figma MCP) من الـ README نفسه، مش من الذاكرة.",
+  "مثبتش ولا سكيل ومجربتوش. كل اللي مكتوب عن الأداء أو التوفير هو كلام أصحاب الريبو، ومكتوب جنبه إنه ادعاء."
+ ]
+}
