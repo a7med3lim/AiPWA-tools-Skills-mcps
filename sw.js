@@ -1,4 +1,4 @@
-var CACHE = 'skills-shell-v1';
+var CACHE = 'skills-shell-v15a';
 var SHELL = ['./', 'index.html', 'style.css', 'app.js', 'data.json', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png'];
 self.addEventListener('install', function (e) { e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(SHELL); }).then(function () { return self.skipWaiting(); })); });
 self.addEventListener('activate', function (e) {
