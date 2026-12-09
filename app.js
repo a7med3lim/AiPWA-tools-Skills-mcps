@@ -9,8 +9,8 @@
   var PAGE = 12;
   var LISTS = 'skills.lists.v1';
   var T = {
-    ar: { title: 'كل الـSkills', updated: 'آخر تحديث ', intro: function (n, c) { return n + ' سكيل وأداة لـ Claude و Codex، في ' + c + ' أقسام. بتتحدث كل يوم.'; }, foot: function (d) { return 'الوصف مكتوب من كلام كل ريبو، ومفيش سكيل اتثبت أو اتجرب. الأرقام والتواريخ من فحص ' + d + '.'; }, install: 'ثبّت التطبيق', ios: 'على الآيفون: دوس زر المشاركة في سفاري، وبعدين «إضافة إلى الشاشة الرئيسية».', loading: 'بيحمّل...', fail: 'مقدرتش أحمّل البيانات. اتأكد من النت وجرّب تاني.', skill: 'سكيل', sections: 'أقسام', weekNew: 'جديد الأسبوع', heroNote: function (d) { return 'البيانات متفحصة يوم ' + d + '. الوصف من كلام كل ريبو، ومفيش سكيل اتجرب هنا.'; }, navLabel: 'أقسام التطبيق', tabs: ['القائمة', 'جديد', 'المفضلة', 'ملاحظات'], searchPh: 'دوّر باسم السكيل أو بكلمة في الوصف', searchLabel: 'بحث في السكيلات', clear: 'امسح البحث', all: 'الكل', both: 'المنصتين', top: '★ أفضل اختيار بس', byCat: 'تصفية بالقسم', byPlat: 'تصفية بالمنصة', showing: function (a, b) { return 'بيبان ' + a + ' من ' + b; }, emptyFav: 'مفيش سكيلات في المفضلة لسه. دوس ☆ على أي سكيل يتحفظ هنا.', empty: 'مفيش نتيجة للبحث ده. جرّب كلمة تانية أو شيل الفلاتر.', newH: 'جديد النهاردة', newYes: function (d) { return 'السكيلات دي اتضافت في آخر 7 أيام (آخر تحديث ' + d + ').'; }, newNo: function (d) { return 'مفيش جديد في آخر 7 أيام. آخر تحديث للبيانات ' + d + '.'; }, favOn: 'شيل من المفضلة: ', favOff: 'ضيف للمفضلة: ', bestPick: 'أفضل اختيار', archived: 'ريبو مؤرشف', paid: 'الأداة بفلوس', isNew: 'جديد', more: 'اقرأ أكتر', less: 'أقل', installLbl: 'التثبيت:', updLbl: 'آخر تحديث ', notRepo: 'مش ريبو', open: 'افتح اللينك', copy: 'انسخ اللينك', copied: 'اتنسخ ✓', daily: 'إزاي بيتحدث كل يوم', dailyP: 'كل السكيلات في ملف واحد (data.json). كل يوم بيتعمل بحث جديد، واللي يتلاقى بيتضاف للملف بتاريخه وبيظهر في تبويب «جديد». التطبيق بيجيب أحدث نسخة من الملف أول ما تفتحه وإنت أونلاين.', installH: 'التثبيت: 3 أوامر بتغطي أغلب اللي فوق', cavH: 'حاجات لازم تعرفها قبل ما تعتمد على أي سكيل', resH: 'إزاي اتعمل البحث', langBtn: 'EN', themeDark: 'الوضع الليلي', themeLight: 'الوضع النهاري', hi: 'أهلاً', comma: '، ', tabsN: ['السكيلات', 'Prompts', 'أخبار', 'محفوظاتي', 'عنّي'], newsH: 'أخبار AI', newsP: 'آخر أخبار AI في التصميم والكود، ومعاها Claude و Codex و Figma. كل خبر بلينك مصدره الأصلي.', newsAll: 'الكل', openSrc: 'افتح المصدر', newChip: 'جديد الأسبوع', whatsapp: 'واتساب', aboutH: 'About', byline: 'الموقع ده من تصميم وبرمجة', contact: 'تواصل', call: 'اتصل', emailLbl: 'إيميل', sort: 'الترتيب', sorts: ['الافتراضي', 'النجوم', 'آخر تحديث', 'الاسم'], priceH: 'السعر', priceAny: 'الكل', pricePaid: 'أداة مدفوعة وراها', priceNote: 'متعلّم بس لما اتأكدنا منه. اللي مش متعلّم مش معناه مجاني.', myFav: 'المفضلة', newList: '+ قايمة', listName: 'اسم القايمة', create: 'اعمل القايمة', rename: 'غيّر الاسم', save: 'احفظ', del: 'امسح القايمة', delConfirm: 'اضغط تاني للتأكيد', addToList: 'ضيف لقايمة', emptyList: 'القايمة فاضية. افتح أي سكيل وضيفه من «ضيف لقايمة».', share: 'شارك القايمة', shared: 'اتنسخت القايمة', noLists: 'اعمل قايمة وضيف فيها السكيلات اللي تهمك.', inList: 'في القايمة', listCount: function (n) { return n + ' سكيل'; }, promptsH: 'مكتبة الـ prompts', promptsP: 'قوالب كتبناها احنا، مش مجربة على موديل معين. غيّر اللي بين الأقواس [ ] بمعلوماتك.', template: 'قالب', copyPrompt: 'انسخ الـ prompt', totd: 'سكيل النهاردة', pAll: 'الكل',  filters: 'الفلاتر', done: 'تمام', reset: 'مسح الفلاتر', close: 'قفل', details: 'التفاصيل', platform: 'المنصة', show: function (n) { return 'اعرض ' + n + ' نتيجة'; }, langLbl: 'Switch to English', months: ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'] },
-    en: { title: 'All the Skills', updated: 'Last updated ', intro: function (n, c) { return n + ' skills and tools for Claude and Codex, in ' + c + ' sections. Updated daily.'; }, foot: function (d) { return 'Each description is written from its repo\'s own README. None was installed or tried here. Numbers and dates are from the check on ' + d + '.'; }, install: 'Install the app', ios: 'On iPhone: tap the Share button in Safari, then "Add to Home Screen".', loading: 'Loading...', fail: 'Could not load the data. Check your connection and try again.', skill: 'skills', sections: 'sections', weekNew: 'new this week', heroNote: function (d) { return 'Data checked on ' + d + '. Descriptions come from each repo, and no skill was tried here.'; }, navLabel: 'App sections', tabs: ['List', 'New', 'Favourites', 'Notes'], searchPh: 'Search by skill name or a word in the description', searchLabel: 'Search skills', clear: 'Clear search', all: 'All', both: 'Both', top: '★ Top picks only', byCat: 'Filter by section', byPlat: 'Filter by platform', showing: function (a, b) { return 'Showing ' + a + ' of ' + b; }, emptyFav: 'No favourites yet. Tap ☆ on any skill to save it here.', empty: 'No results. Try another word or clear the filters.', newH: 'New today', newYes: function (d) { return 'These skills were added in the last 7 days (last update ' + d + ').'; }, newNo: function (d) { return 'Nothing new in the last 7 days. Data last updated ' + d + '.'; }, favOn: 'Remove from favourites: ', favOff: 'Add to favourites: ', bestPick: 'Top pick', archived: 'Archived repo', paid: 'Tool is paid', isNew: 'New', more: 'Read more', less: 'Less', installLbl: 'Install:', updLbl: 'Last updated ', notRepo: 'Not a repo', open: 'Open link', copy: 'Copy link', copied: 'Copied ✓', daily: 'How it updates every day', dailyP: 'All skills live in one file (data.json). A new search runs every day, and what it finds is added to the file with its date and shows up in the New tab. The app fetches the latest file whenever you open it online.', installH: 'Install: 3 commands cover most of the list', cavH: 'Things to know before you rely on any skill', resH: 'How the search was done', langBtn: 'ع', themeDark: 'Dark mode', themeLight: 'Light mode', hi: 'Hi', comma: ', ', tabsN: ['Skills', 'Prompts', 'News', 'Saved', 'About'], newsH: 'AI News', newsP: 'Recent AI news in design, coding, Claude, Codex and Figma. Every item links to its original source.', newsAll: 'All', openSrc: 'Open source', newChip: 'New this week', whatsapp: 'WhatsApp', aboutH: 'عنّي', byline: 'الموقع ده من تصميم وبرمجة', contact: 'تواصل', call: 'اتصل', emailLbl: 'إيميل', sort: 'Sort', sorts: ['Default', 'Stars', 'Recently updated', 'Name'], priceH: 'Price', priceAny: 'All', pricePaid: 'Paid tool behind it', priceNote: 'Marked only where verified. Unmarked does not mean free.', myFav: 'Favourites', newList: '+ List', listName: 'List name', create: 'Create list', rename: 'Rename', save: 'Save', del: 'Delete list', delConfirm: 'Tap again to confirm', addToList: 'Add to list', emptyList: 'This list is empty. Open any skill and add it with "Add to list".', share: 'Share list', shared: 'List copied', noLists: 'Create a list and add the skills you care about.', inList: 'In list', listCount: function (n) { return n + (n === 1 ? ' skill' : ' skills'); }, promptsH: 'Prompt library', promptsP: 'Templates we wrote, not tested on a specific model. Replace what is in [brackets] with your details.', template: 'Template', copyPrompt: 'Copy prompt', totd: 'Skill of the day', pAll: 'All',  filters: 'Filters', done: 'Done', reset: 'Clear filters', close: 'Close', details: 'Details', platform: 'Platform', show: function (n) { return 'Show ' + n + ' results'; }, langLbl: 'التبديل للعربي', months: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'] }
+    ar: { title: 'كل الـSkills', updated: 'آخر تحديث ', intro: function (n, c) { return n + ' سكيل وأداة لـ Claude و Codex، في ' + c + ' أقسام. بتتحدث كل يوم.'; }, foot: function (d) { return 'الوصف مكتوب من كلام كل ريبو، ومفيش سكيل اتثبت أو اتجرب. الأرقام والتواريخ من فحص ' + d + '.'; }, install: 'ثبّت التطبيق', ios: 'على الآيفون: دوس زر المشاركة في سفاري، وبعدين «إضافة إلى الشاشة الرئيسية».', loading: 'بيحمّل...', fail: 'مقدرتش أحمّل البيانات. اتأكد من النت وجرّب تاني.', skill: 'سكيل', sections: 'أقسام', weekNew: 'جديد الأسبوع', heroNote: function (d) { return 'البيانات متفحصة يوم ' + d + '. الوصف من كلام كل ريبو، ومفيش سكيل اتجرب هنا.'; }, navLabel: 'أقسام التطبيق', tabs: ['القائمة', 'جديد', 'المفضلة', 'ملاحظات'], searchPh: 'دوّر باسم السكيل', searchLabel: 'بحث في السكيلات', clear: 'امسح البحث', all: 'الكل', both: 'المنصتين', top: '★ أفضل اختيار بس', byCat: 'تصفية بالقسم', byPlat: 'تصفية بالمنصة', showing: function (a, b) { return 'بيبان ' + a + ' من ' + b; }, emptyFav: 'مفيش سكيلات في المفضلة لسه. دوس ☆ على أي سكيل يتحفظ هنا.', empty: 'مفيش نتيجة للبحث ده. جرّب كلمة تانية أو شيل الفلاتر.', newH: 'جديد النهاردة', newYes: function (d) { return 'السكيلات دي اتضافت في آخر 7 أيام (آخر تحديث ' + d + ').'; }, newNo: function (d) { return 'مفيش جديد في آخر 7 أيام. آخر تحديث للبيانات ' + d + '.'; }, favOn: 'شيل من المفضلة: ', favOff: 'ضيف للمفضلة: ', bestPick: 'أفضل اختيار', archived: 'ريبو مؤرشف', paid: 'الأداة بفلوس', isNew: 'جديد', more: 'اقرأ أكتر', less: 'أقل', installLbl: 'التثبيت:', updLbl: 'آخر تحديث ', notRepo: 'مش ريبو', open: 'افتح اللينك', copy: 'انسخ اللينك', copied: 'اتنسخ ✓', daily: 'إزاي بيتحدث كل يوم', dailyP: 'كل السكيلات في ملف واحد (data.json). كل يوم بيتعمل بحث جديد، واللي يتلاقى بيتضاف للملف بتاريخه وبيظهر في تبويب «جديد». التطبيق بيجيب أحدث نسخة من الملف أول ما تفتحه وإنت أونلاين.', installH: 'التثبيت: 3 أوامر بتغطي أغلب اللي فوق', cavH: 'حاجات لازم تعرفها قبل ما تعتمد على أي سكيل', resH: 'إزاي اتعمل البحث', langBtn: 'EN', themeDark: 'الوضع الليلي', themeLight: 'الوضع النهاري', hi: 'أهلاً', comma: '، ', tabsN: ['المكتبة', 'برومبتات', 'الأخبار', 'المفضلة', 'عن الخدمة'], newsH: 'أخبار AI', newsP: 'آخر أخبار AI في التصميم والكود، ومعاها Claude و Codex و Figma. كل خبر بلينك مصدره الأصلي.', newsAll: 'الكل', openSrc: 'افتح المصدر', newChip: 'جديد الأسبوع', whatsapp: 'واتساب', aboutH: 'About', byline: 'الموقع ده من تصميم وبرمجة', contact: 'تواصل', call: 'اتصل', emailLbl: 'إيميل', sort: 'الترتيب', sorts: ['الافتراضي', 'النجوم', 'آخر تحديث', 'الاسم'], priceH: 'السعر', priceAny: 'الكل', pricePaid: 'أداة مدفوعة وراها', priceNote: 'متعلّم بس لما اتأكدنا منه. اللي مش متعلّم مش معناه مجاني.', myFav: 'المفضلة', newList: '+ قايمة', listName: 'اسم القايمة', create: 'اعمل القايمة', rename: 'غيّر الاسم', save: 'احفظ', del: 'امسح القايمة', delConfirm: 'اضغط تاني للتأكيد', addToList: 'ضيف لقايمة', emptyList: 'القايمة فاضية. افتح أي سكيل وضيفه من «ضيف لقايمة».', share: 'شارك القايمة', shared: 'اتنسخت القايمة', noLists: 'اعمل قايمة وضيف فيها السكيلات اللي تهمك.', inList: 'في القايمة', listCount: function (n) { return n + ' سكيل'; }, promptsH: 'مكتبة الـ prompts', promptsP: 'قوالب كتبناها احنا، مش مجربة على موديل معين. غيّر اللي بين الأقواس [ ] بمعلوماتك.', template: 'قالب', copyPrompt: 'انسخ الـ prompt', totd: 'سكيل النهاردة', pAll: 'الكل',  filters: 'الفلاتر', done: 'تمام', reset: 'مسح الفلاتر', close: 'قفل', details: 'التفاصيل', platform: 'المنصة', show: function (n) { return 'اعرض ' + n + ' نتيجة'; }, langLbl: 'Switch to English', titlesN: ['مكتبة السكيلات', 'برومبتات جاهزة', 'أخبار AI', 'المفضلة', 'عن الخدمة'], noPrompts: 'مفيش prompts في ملف البيانات.', noNews: 'مفيش أخبار في ملف البيانات.', retry: 'جرّب تاني', newListTitle: 'قايمة جديدة', bannerSkills: function (s) { return s + ' سكيل جديد النهاردة'; }, bannerNews: function (n) { return n + ' أخبار النهاردة'; }, prev: 'السابق', next: 'التالي', of: ' من ', contactH: 'تواصل', linksH: 'لينكات', waL: 'واتساب', mailL: 'إيميل', telL: 'موبايل', cvSub: 'ملف PDF', openApp: 'افتح', months: ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'] },
+    en: { title: 'All the Skills', updated: 'Last updated ', intro: function (n, c) { return n + ' skills and tools for Claude and Codex, in ' + c + ' sections. Updated daily.'; }, foot: function (d) { return 'Each description is written from its repo\'s own README. None was installed or tried here. Numbers and dates are from the check on ' + d + '.'; }, install: 'Install the app', ios: 'On iPhone: tap the Share button in Safari, then "Add to Home Screen".', loading: 'Loading...', fail: 'Could not load the data. Check your connection and try again.', skill: 'skills', sections: 'sections', weekNew: 'new this week', heroNote: function (d) { return 'Data checked on ' + d + '. Descriptions come from each repo, and no skill was tried here.'; }, navLabel: 'App sections', tabs: ['List', 'New', 'Favourites', 'Notes'], searchPh: 'Search skills', searchLabel: 'Search skills', clear: 'Clear search', all: 'All', both: 'Both', top: '★ Top picks only', byCat: 'Filter by section', byPlat: 'Filter by platform', showing: function (a, b) { return 'Showing ' + a + ' of ' + b; }, emptyFav: 'No favourites yet. Tap ☆ on any skill to save it here.', empty: 'No results. Try another word or clear the filters.', newH: 'New today', newYes: function (d) { return 'These skills were added in the last 7 days (last update ' + d + ').'; }, newNo: function (d) { return 'Nothing new in the last 7 days. Data last updated ' + d + '.'; }, favOn: 'Remove from favourites: ', favOff: 'Add to favourites: ', bestPick: 'Top pick', archived: 'Archived repo', paid: 'Tool is paid', isNew: 'New', more: 'Read more', less: 'Less', installLbl: 'Install:', updLbl: 'Last updated ', notRepo: 'Not a repo', open: 'Open link', copy: 'Copy link', copied: 'Copied ✓', daily: 'How it updates every day', dailyP: 'All skills live in one file (data.json). A new search runs every day, and what it finds is added to the file with its date and shows up in the New tab. The app fetches the latest file whenever you open it online.', installH: 'Install: 3 commands cover most of the list', cavH: 'Things to know before you rely on any skill', resH: 'How the search was done', langBtn: 'ع', themeDark: 'Dark mode', themeLight: 'Light mode', hi: 'Hi', comma: ', ', tabsN: ['Library', 'Prompts', 'News', 'Saved', 'About'], newsH: 'AI News', newsP: 'Recent AI news in design, coding, Claude, Codex and Figma. Every item links to its original source.', newsAll: 'All', openSrc: 'Open source', newChip: 'New this week', whatsapp: 'WhatsApp', aboutH: 'عنّي', byline: 'الموقع ده من تصميم وبرمجة', contact: 'تواصل', call: 'اتصل', emailLbl: 'إيميل', sort: 'Sort', sorts: ['Default', 'Stars', 'Recently updated', 'Name'], priceH: 'Price', priceAny: 'All', pricePaid: 'Paid tool behind it', priceNote: 'Marked only where verified. Unmarked does not mean free.', myFav: 'Favourites', newList: '+ List', listName: 'List name', create: 'Create list', rename: 'Rename', save: 'Save', del: 'Delete list', delConfirm: 'Tap again to confirm', addToList: 'Add to list', emptyList: 'This list is empty. Open any skill and add it with "Add to list".', share: 'Share list', shared: 'List copied', noLists: 'Create a list and add the skills you care about.', inList: 'In list', listCount: function (n) { return n + (n === 1 ? ' skill' : ' skills'); }, promptsH: 'Prompt library', promptsP: 'Templates we wrote, not tested on a specific model. Replace what is in [brackets] with your details.', template: 'Template', copyPrompt: 'Copy prompt', totd: 'Skill of the day', pAll: 'All',  filters: 'Filters', done: 'Done', reset: 'Clear filters', close: 'Close', details: 'Details', platform: 'Platform', show: function (n) { return 'Show ' + n + ' results'; }, langLbl: 'التبديل للعربي', titlesN: ['Skills Library', 'Prompt Library', 'AI News', 'Saved', 'About this app'], noPrompts: 'No prompts in the data file.', noNews: 'No news in the data file.', retry: 'Try again', newListTitle: 'New list', bannerSkills: function (s) { return s + ' new skills today'; }, bannerNews: function (n) { return n + ' news today'; }, prev: 'Previous', next: 'Next', of: ' of ', contactH: 'Contact', linksH: 'Links', waL: 'WhatsApp', mailL: 'Email', telL: 'Phone', cvSub: 'PDF file', openApp: 'Open', months: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'] }
   };
   function t() { return T[lang]; }
   function pick(ar, en) { return lang === 'en' && en ? en : ar; }
@@ -106,8 +106,11 @@
     return b;
   }
   function metaLine(s) {
-    var mt = el('p', 'sk-meta'); var a = el('span', null, '★ ' + starsShow(s.stars)); a.dir = 'ltr'; mt.appendChild(a);
-    mt.appendChild(el('span', null, s.upd ? t().updLbl + fmt(s.upd) : t().notRepo));
+    var mt = el('p', 'sk-meta');
+    if (s.stars) { var a = el('span', null, '★ ' + starsShow(s.stars)); a.dir = 'ltr'; mt.appendChild(a); }
+    var u = s.upd ? fmt(s.upd) : '';
+    if (u) mt.appendChild(el('span', null, t().updLbl + u));
+    else if (!s.upd) mt.appendChild(el('span', null, t().notRepo));
     if (s.lic) { var l = el('span', null, s.lic); l.dir = 'ltr'; mt.appendChild(l); }
     return mt;
   }
@@ -118,7 +121,7 @@
       body.appendChild(el('p', 'sk-full', pick(s.desc, s.en)));
       var h = pick(s.hint, s.hint_en);
       if (h) { var hp = el('p', 'sk-hint'); hp.appendChild(el('span', null, t().installLbl)); var cd = el('code', null, h); cd.dir = 'ltr'; hp.appendChild(cd); body.appendChild(hp); }
-      body.appendChild(metaLine(s));
+      var ml = metaLine(s); if (ml.children.length) body.appendChild(ml);
       var ac = el('div', 'sk-actions');
       var a = el('a', 'sk-btn is-primary', t().open); a.href = s.url; a.target = '_blank'; a.rel = 'noopener noreferrer'; ac.appendChild(a);
       var cb = el('button', 'sk-btn', t().copy); cb.type = 'button'; cb.onclick = function () { copy(s.url, cb); }; ac.appendChild(cb);
@@ -181,6 +184,7 @@
     c.appendChild(badges(s));
     c.appendChild(el('p', 'sk-desc', pick(s.desc, s.en)));
     c.onclick = function () { openDetail(s, c); };
+    c.onkeydown = function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openDetail(s, c); } };
   }
   function renderList(animate) {
     var list = filtered(), L = t();
@@ -218,23 +222,30 @@
       b.innerHTML = dirn < 0
         ? '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>'
         : '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-      b.setAttribute('aria-label', dirn < 0 ? 'السابق' : 'التالي');
+      b.setAttribute('aria-label', dirn < 0 ? t().prev : t().next);
       b.disabled = dirn < 0 ? st.page <= 1 : st.page >= pages;
       b.onclick = function () { goPage(st.page + dirn); };
       return b;
     };
     w.appendChild(mk(-1));
     var mid = el('div', 'sk-pg-mid');
-    if (pages <= 7) {
+    if (pages <= 5) {
       for (var i = 1; i <= pages; i++) {
         (function (p) {
           var d = el('button', 'sk-dot' + (p === st.page ? ' is-on' : '')); d.type = 'button';
-          d.setAttribute('aria-label', String(p)); d.onclick = function () { goPage(p); };
+          d.setAttribute('aria-label', p + t().of + pages); d.onclick = function () { goPage(p); };
           mid.appendChild(d);
         })(i);
       }
     } else {
-      mid.appendChild(el('span', 'sk-pg-label', st.page + ' من ' + pages));
+      var first = Math.min(Math.max(1, st.page - 2), pages - 4);
+      for (var q = first; q < first + 5; q++) {
+        (function (p2) {
+          var d2 = el('button', 'sk-dot' + (p2 === st.page ? ' is-on' : '')); d2.type = 'button';
+          d2.setAttribute('aria-label', p2 + t().of + pages); d2.onclick = function () { goPage(p2); };
+          mid.appendChild(d2);
+        })(q);
+      }
     }
     w.appendChild(mid);
     w.appendChild(mk(1));
@@ -248,8 +259,7 @@
     setTimeout(function () {
       st.page = n;
       renderList(true);
-      var top = listBox.getBoundingClientRect().top + window.scrollY - 120;
-      window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
+      window.scrollTo({ top: 0, behavior: 'smooth' });
     }, 210);
   }
 
@@ -296,7 +306,7 @@
   /* ---------- lists ---------- */
   function openListForm(list, addSkill) {
     var L = t();
-    openSheet(list ? L.rename : L.newList, function (body) {
+    openSheet(list ? L.rename : L.newListTitle, function (body) {
       body.appendChild(el('p', 'sk-label', L.listName));
       var inp = el('input', 'sk-input'); inp.type = 'text'; inp.maxLength = 40; inp.value = list ? list.name : ''; inp.setAttribute('aria-label', L.listName); body.appendChild(inp);
       var ac = el('div', 'sk-actions');
@@ -386,15 +396,26 @@
     var ac = el('div', 'sk-actions'); var cb = el('button', 'sk-btn', L.copyPrompt); cb.type = 'button'; cb.onclick = function (e) { e.stopPropagation(); buzz(); copy(pick(p.text, p.textEn), cb); }; ac.appendChild(cb); c.appendChild(ac);
     return c;
   }
-  function promptsView(page) {
-    var L = t();
-    var n = el('div', 'sk-notes'); n.appendChild(el('h2', 'sk-h2 is-flat', L.promptsH)); n.appendChild(el('p', null, L.promptsP)); page.appendChild(n);
-    var r = el('div', 'sk-chips');
-    r.appendChild(chip(L.pAll, st.pcat === 'all', function () { st.pcat = 'all'; render(false); }));
-    D.promptCats.forEach(function (c) { r.appendChild(chip(pick(c.ar, c.en), st.pcat === c.id, function () { st.pcat = c.id; render(false); })); });
-    page.appendChild(r);
+  function emptyBlock(L, msg) {
     var box = el('div', 'sk-list');
-    D.prompts.filter(function (p) { return st.pcat === 'all' || p.cat === st.pcat; }).forEach(function (p) { box.appendChild(promptCard(p)); });
+    box.appendChild(el('p', 'sk-empty', msg));
+    var rb = el('button', 'sk-btn', L.retry); rb.type = 'button';
+    rb.onclick = function () { rb.disabled = true; load(false).then(function () { render(false); }, function () { rb.disabled = false; }); };
+    box.appendChild(rb);
+    return box;
+  }
+  function promptsView(page) {
+    var L = t(), P = D.prompts || [], C = D.promptCats || [];
+    var n = el('div', 'sk-notes'); n.appendChild(el('h2', 'sk-h2 is-flat', L.promptsH)); n.appendChild(el('p', null, L.promptsP)); page.appendChild(n);
+    if (!P.length) { page.appendChild(emptyBlock(L, L.noPrompts)); return; }
+    if (C.length) {
+      var r = el('div', 'sk-chips');
+      r.appendChild(chip(L.pAll, st.pcat === 'all', function () { st.pcat = 'all'; render(false); }));
+      C.forEach(function (c) { r.appendChild(chip(pick(c.ar, c.en), st.pcat === c.id, function () { st.pcat = c.id; render(false); })); });
+      page.appendChild(r);
+    }
+    var box = el('div', 'sk-list');
+    P.filter(function (p) { return st.pcat === 'all' || p.cat === st.pcat; }).forEach(function (p) { box.appendChild(promptCard(p)); });
     page.appendChild(box);
   }
   function totdCard() {
@@ -409,11 +430,13 @@
 
   function firstName() { var A = D.author || {}; var n = pick(A.name, A.nameEn) || ''; return n.split(/\s+/)[0] || ''; }
   function hero() {
-    var L = t(), S = D.skills, C = D.categories, fresh = S.filter(isNew).length;
+    var L = t(), S = D.skills || [], C = D.categories || [], fresh = S.filter(isNew).length;
     var T0 = D.toolOfDay, sk = T0 && skillByN(T0.n);
+    if (!sk) return null;
     var design = window.DESIGN === 'b' ? 'b' : 'a';
     var h = el('section', 'hero hero-' + design);
     h.tabIndex = 0; h.setAttribute('role', 'button');
+    if (sk) h.setAttribute('aria-label', L.totd + ': ' + sk.name);
     var open = function () { if (sk) openDetail(sk, h); };
     h.onclick = open;
     h.onkeydown = function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } };
@@ -426,7 +449,7 @@
       top.appendChild(el('p', 'hero-date', dateStr()));
       h.appendChild(top);
       h.appendChild(el('p', 'hero-kicker', L.totd));
-      var nm = el('h1', 'hero-title', sk ? sk.name : ''); nm.dir = 'ltr'; h.appendChild(nm);
+      var nm = el('h2', 'hero-title', sk ? sk.name : ''); nm.dir = 'ltr'; h.appendChild(nm);
       var glass = el('div', 'hero-glass');
       [[S.length, L.skill], [C.length, L.sections], [fresh, L.weekNew]].forEach(function (x) {
         var d = el('div', 'gstat'); d.appendChild(el('strong', null, x[0])); d.appendChild(el('span', null, x[1])); glass.appendChild(d);
@@ -441,49 +464,95 @@
     return h;
   }
 
+  function largeTitleText() {
+    var order = ['all', 'prompts', 'news', 'mine', 'notes'];
+    var i = order.indexOf(st.tab);
+    return i < 0 ? t().title : t().titlesN[i];
+  }
   function largeTitle() {
     var w = el('div', 'ap-large');
-    w.appendChild(el('h1', 'ap-large-title', t().title));
+    w.appendChild(el('h1', 'ap-large-title', largeTitleText()));
     w.appendChild(el('p', 'ap-large-sub', t().updated + dateStr()));
     return w;
   }
 
   function briefCard() {
     var B = D.brief; if (!B) return null;
-    var w = el('section', 'sk-author');
+    var w = el('section', 'sk-author sk-brief');
     w.appendChild(el('p', 'sk-bio', pick(B.free, B.freeEn)));
     if (B.dua) { var d = el('p', 'sk-role', pick(B.dua, B.duaEn)); d.style.margin = '0'; w.appendChild(d); }
     return w;
   }
 
+  function pfIcon(kind) {
+    var P = {
+      wa: '<path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M9 8.6c.2-.5.5-.5.8-.5h.6c.2 0 .4 0 .6.5l.7 1.6c.1.3 0 .5-.1.7l-.5.6c-.2.2-.2.3 0 .6.5.9 1.4 1.7 2.3 2.1.3.1.4.1.6-.1l.6-.6c.2-.2.4-.2.6-.1l1.6.8c.3.1.4.3.4.5 0 .7-.4 1.6-1 1.9-.5.3-1.2.4-2 .1-1.6-.5-3.2-1.6-4.3-3-.7-1-1.1-2-1.1-2.8 0-.6.2-1.1.4-1.4z" fill="currentColor"/>',
+      mail: '<rect x="3" y="5.5" width="18" height="13" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M4 7.5l8 5.5 8-5.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>',
+      tel: '<path d="M7.5 3.5h3l1.4 3.6-2 1.4a11 11 0 0 0 5.6 5.6l1.4-2 3.6 1.4v3c0 1-.8 1.8-1.8 1.8A16.7 16.7 0 0 1 5.7 5.3c0-1 .8-1.8 1.8-1.8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>',
+      link: '<path d="M10.5 13.5a4 4 0 0 0 5.7 0l2.6-2.6a4 4 0 0 0-5.7-5.7l-1.4 1.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M13.5 10.5a4 4 0 0 0-5.7 0l-2.6 2.6a4 4 0 0 0 5.7 5.7l1.4-1.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>',
+      dl: '<path d="M12 4v10m0 0l-3.5-3.5M12 14l3.5-3.5M5 17.5v1.5h14v-1.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>'
+    };
+    var sv = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    sv.setAttribute('viewBox', '0 0 24 24'); sv.setAttribute('aria-hidden', 'true');
+    sv.innerHTML = P[kind] || P.link;
+    return sv;
+  }
+  function pfRow(kind, label, value, href, isDownload) {
+    var a = el('a', 'pf-row'); a.href = href;
+    if (isDownload) a.setAttribute('download', '');
+    else { a.target = '_blank'; a.rel = 'noopener noreferrer'; }
+    var ic = el('span', 'pf-ico'); ic.appendChild(pfIcon(kind)); a.appendChild(ic);
+    var tx = el('span', 'pf-txt');
+    tx.appendChild(el('span', 'pf-lbl', label));
+    var v = el('span', 'pf-val', value); v.dir = 'ltr'; tx.appendChild(v);
+    a.appendChild(tx);
+    a.appendChild(el('span', 'pf-chev', '\u203a'));
+    return a;
+  }
+  function initials(A) {
+    var n = (lang === 'en' ? (A.nameEn || A.name) : (A.name || A.nameEn)) || '';
+    var parts = String(n).trim().split(/\s+/).filter(Boolean);
+    var a = (parts[0] || '')[0] || '', b = (parts[1] || '')[0] || '';
+    if (lang === 'en') return (a + b).toUpperCase();
+    return (a + ' ' + b).trim();
+  }
   function authorCard() {
     var A = D.author; if (!A) return null;
-    var L = t(), w = el('section', 'sk-author');
-    var initials = 'AF';
-    w.appendChild(el('div', 'sk-avatar', initials));
-    var nm = el('h2', 'sk-aname', pick(A.name, A.nameEn)); w.appendChild(nm);
-    w.appendChild(el('p', 'sk-role', pick(A.title, A.titleEn)));
-    w.appendChild(el('p', 'sk-bio', pick(A.bio, A.bioEn)));
-    var loc = pick(A.location, A.locationEn); if (loc) w.appendChild(el('p', 'sk-role', loc));
-    var tg = el('div', 'sk-badges');
-    (lang === 'en' && A.tagsEn ? A.tagsEn : A.tags || []).forEach(function (x) { var b = el('span', 'sk-badge', x); if (/^[\x00-\x7F]+$/.test(x)) b.dir = 'ltr'; tg.appendChild(b); });
-    w.appendChild(tg);
-    var ac = el('div', 'sk-actions is-row');
-    (A.links || []).forEach(function (k) { var a = el('a', 'sk-btn', k.label); a.href = k.url; a.target = '_blank'; a.rel = 'noopener noreferrer'; a.dir = 'ltr'; ac.appendChild(a); });
-    if (A.whatsapp) { var wa = el('a', 'sk-btn is-primary', L.whatsapp); wa.href = 'https://wa.me/' + A.whatsapp.replace(/[^\d]/g, ''); wa.target = '_blank'; wa.rel = 'noopener noreferrer'; wa.dir = 'ltr'; ac.appendChild(wa); }
-    if (A.email) { var e = el('a', 'sk-btn is-mail', A.email); e.href = 'mailto:' + A.email; e.dir = 'ltr'; ac.appendChild(e); }
-    if (A.phone) { var p = el('a', 'sk-btn', A.phone); p.href = 'tel:' + A.phone.replace(/[^\d+]/g, ''); p.dir = 'ltr'; ac.appendChild(p); }
-    if (A.cvFile) { var cv = el('a', 'sk-btn is-primary', pick(A.cvLabel, A.cvLabelEn)); cv.href = A.cvFile; cv.setAttribute('download', ''); cv.target = '_blank'; cv.rel = 'noopener'; ac.appendChild(cv); }
-    if (ac.children.length) w.appendChild(ac);
+    var L = t(), w = el('section', 'sk-profile');
+    var av = el('div', 'pf-avatar');
+    if (A.photo) { var im = el('img', 'pf-photo'); im.src = A.photo; im.alt = ''; av.appendChild(im); }
+    else av.appendChild(el('span', 'pf-initials', initials(A)));
+    w.appendChild(av);
+    w.appendChild(el('h2', 'pf-name', pick(A.name, A.nameEn)));
+    w.appendChild(el('p', 'pf-role', pick(A.title, A.titleEn)));
+    var loc = pick(A.location, A.locationEn);
+    if (loc) w.appendChild(el('p', 'pf-loc', loc));
+
+    var c1 = el('div', 'pf-card');
+    if (A.whatsapp) c1.appendChild(pfRow('wa', L.waL, A.phone || ('+' + A.whatsapp), 'https://wa.me/' + String(A.whatsapp).replace(/[^\d]/g, '')));
+    if (A.email) c1.appendChild(pfRow('mail', L.mailL, A.email, 'mailto:' + A.email));
+    if (c1.children.length) w.appendChild(c1);
+
+    var c2 = el('div', 'pf-card');
+    (A.links || []).forEach(function (k) {
+      c2.appendChild(pfRow('link', k.label, String(k.url).replace(/^https?:\/\//, '').replace(/\/$/, ''), k.url));
+    });
+    if (c2.children.length) w.appendChild(c2);
+
+    if (A.cvFile) {
+      var c3 = el('div', 'pf-card');
+      c3.appendChild(pfRow('dl', pick(A.cvLabel, A.cvLabelEn) || L.cvH, L.cvSub, A.cvFile, true));
+      w.appendChild(c3);
+    }
     return w;
   }
-
   var NCAT = { design: ['تصميم', 'Design'], figma: ['Figma', 'Figma'], claude: ['Claude', 'Claude'], codex: ['Codex', 'Codex'] };
   function newsView(page) {
-    var L = t(), N = (D.news || []).slice().sort(function (a, b) { return b.date.localeCompare(a.date); });
+    var L = t(), N = (D.news || []).slice().sort(function (a, b) { return String(b.date || '').localeCompare(String(a.date || '')); });
     var n = el('div', 'sk-notes'); n.appendChild(el('h2', 'sk-h2 is-flat', L.newsH)); n.appendChild(el('p', null, L.newsP));
     if (D.newsMeta && D.newsMeta.updated) n.appendChild(el('p', 'sk-note', L.updated + fmt(D.newsMeta.updated)));
     page.appendChild(n);
+    if (!N.length) { page.appendChild(emptyBlock(L, L.noNews)); return; }
     var cats = []; N.forEach(function (x) { if (cats.indexOf(x.cat) < 0) cats.push(x.cat); });
     var r = el('div', 'sk-chips');
     r.appendChild(chip(L.newsAll, st.ncat === 'all', function () { st.ncat = 'all'; render(false); }));
@@ -510,14 +579,17 @@
     var w = el('div', 'sk-notes');
     w.appendChild(el('h2', 'sk-h2', t().daily));
     w.appendChild(el('p', null, t().dailyP));
+    var STEPS = D.installSteps || [];
+    if (!STEPS.length) return w;
     w.appendChild(el('h2', 'sk-h2', t().installH));
     var ol = el('ol', 'sk-steps');
-    D.installSteps.forEach(function (x) {
+    STEPS.forEach(function (x) {
       var li = el('li'); li.appendChild(el('span', 'sk-step-title', pick(x.title, x.titleEn))); var c = el('code', null, pick(x.cmd, x.cmdEn)); c.dir = 'ltr'; li.appendChild(c);
       var nt = pick(x.note, x.noteEn); if (nt) li.appendChild(el('span', 'sk-step-note', nt)); ol.appendChild(li);
     });
     w.appendChild(ol);
-    [[t().cavH, D.caveats], [t().resH, D.researchNote]].forEach(function (g) {
+    [[t().cavH, D.caveats || []], [t().resH, D.researchNote || []]].forEach(function (g) {
+      if (!g[1] || !g[1].length) return;
       w.appendChild(el('h2', 'sk-h2', g[0])); var ul = el('ul', 'sk-bullets'); g[1].forEach(function (x) { ul.appendChild(el('li', null, pick(x.ar, x.en))); }); w.appendChild(ul);
     });
     return w;
@@ -532,7 +604,7 @@
       var ic = el('span', 'ap-ico'); ic.innerHTML = ICONS[id]; b.appendChild(ic);
       b.appendChild(el('span', 'ap-lbl', L.tabsN[i]));
       if (id === 'new') { var n = D.skills.filter(isNew).length; if (n) b.appendChild(el('span', 'ap-badge', n)); }
-      b.onclick = function () { if (st.tab !== id) { var order = ['all', 'prompts', 'news', 'mine', 'notes']; st.dir = order.indexOf(id) > order.indexOf(st.tab) ? 1 : -1; st.tab = id; render(true); window.scrollTo(0, 0); } else window.scrollTo({ top: 0, behavior: 'smooth' }); };
+      b.onclick = function () { if (st.tab !== id) { var order = ['all', 'prompts', 'news', 'mine', 'notes']; st.dir = order.indexOf(id) > order.indexOf(st.tab) ? 1 : -1; st.tab = id; st.page = 1; render(true); window.scrollTo(0, 0); } else window.scrollTo({ top: 0, behavior: 'smooth' }); };
       tabsEl.appendChild(b);
     });
   }
@@ -543,7 +615,7 @@
     var page = el('div', 'ap-page' + (animate ? (st.dir < 0 ? ' slide-back' : ' slide-fwd') : ''));
     renderTabs();
     page.appendChild(largeTitle());
-    if (st.tab === 'notes') { var bc0 = briefCard(); if (bc0) page.appendChild(bc0); var ac0 = authorCard(); if (ac0) page.appendChild(ac0); page.appendChild(notes()); root.textContent = ''; root.appendChild(page); return; }
+    if (st.tab === 'notes') { var ac0 = authorCard(); if (ac0) page.appendChild(ac0); var bc0 = briefCard(); if (bc0) page.appendChild(bc0); page.appendChild(notes()); root.textContent = ''; root.appendChild(page); return; }
     if (st.tab === 'prompts') { promptsView(page); root.textContent = ''; root.appendChild(page); return; }
     if (st.tab === 'news') { newsView(page); root.textContent = ''; root.appendChild(page); return; }
     if (st.tab === 'mine') { mineView(page); root.textContent = ''; root.appendChild(page); return; }
@@ -554,7 +626,7 @@
       if (fresh.length) { var nl = el('div', 'sk-list'); fresh.forEach(function (s) { nl.appendChild(card(s)); }); page.appendChild(nl); }
       root.textContent = ''; root.appendChild(page); return;
     }
-    if (st.tab === 'all') { page.appendChild(hero()); var ip = installPill(); if (ip) page.appendChild(ip); }
+    if (st.tab === 'all') { var hp = hero(); if (hp) page.appendChild(hp); var ip = installPill(); if (ip) page.appendChild(ip); }
     var bar = el('div', 'ap-sticky');
     var line = el('div', 'ap-searchline');
     var sw = el('div', 'sk-search'); var inp = el('input'); inp.type = 'search'; inp.value = st.q; inp.placeholder = L.searchPh; inp.setAttribute('aria-label', L.searchLabel); inp.enterKeyHint = 'search';
@@ -578,7 +650,11 @@
     var keep = root.querySelector('.sk-chips'); var sx = keep ? keep.scrollLeft : 0;
     root.textContent = ''; root.appendChild(page);
     r1.scrollLeft = sx;
-    var on = r1.querySelector('.is-on'); if (on && on.scrollIntoView) { try { on.scrollIntoView({ inline: 'center', block: 'nearest' }); } catch (e) {} }
+    var on = r1.querySelector('.is-on');
+    if (on && on.scrollIntoView) {
+      var ob = on.getBoundingClientRect(), cb = r1.getBoundingClientRect();
+      if (ob.left < cb.left || ob.right > cb.right) { try { on.scrollIntoView({ inline: 'center', block: 'nearest' }); } catch (e) {} }
+    }
     renderList();
   }
 
@@ -587,7 +663,7 @@
     document.documentElement.dir = lang === 'en' ? 'ltr' : 'rtl';
     document.title = t().title;
     document.getElementById('ttl').textContent = t().title;
-    var lt = document.querySelector('.ap-large-title'); if (lt) lt.textContent = t().title;
+    var lt = document.querySelector('.ap-large-title'); if (lt) lt.textContent = largeTitleText();
     var ls = document.querySelector('.ap-large-sub'); if (ls) ls.textContent = t().updated + dateStr();
     var ib0 = document.getElementById('install'); if (ib0) ib0.textContent = t().install;
     document.getElementById('ios').textContent = t().ios;
@@ -635,12 +711,12 @@
   var BELL_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 9.5a5.5 5.5 0 0 1 11 0c0 3.2.7 4.7 1.6 5.7.4.5 0 1.3-.6 1.3H5.5c-.7 0-1-.8-.6-1.3.9-1 1.6-2.5 1.6-5.7z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M10 19a2.2 2.2 0 0 0 4 0" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>';
   var NT = {
     ar: {
-      bell: 'الجديد', sheet: 'الجديد', secSkills: 'سكيلات جديدة', secNews: 'أخبار جديدة', secTotd: 'سكيل النهاردة',
+      bell: 'الجديد', sheet: 'الجديد عندك', secSkills: 'سكيلات جديدة', secNews: 'أخبار جديدة', secTotd: 'سكيل النهاردة',
       banner: function (s, n) { return s + ' سكيل جديد و' + n + ' أخبار النهاردة'; },
       noNew: 'مفيش جديد من آخر مرة فتحت التطبيق.',
     },
     en: {
-      bell: "What's new", sheet: "What's new", secSkills: 'New skills', secNews: 'New news', secTotd: 'Skill of the day',
+      bell: "What's new", sheet: "What's new for you", secSkills: 'New skills', secNews: 'New news', secTotd: 'Skill of the day',
       banner: function (s, n) { return s + ' new skills and ' + n + ' news today'; },
       noNew: 'Nothing new since you last opened the app.',
     }
@@ -667,7 +743,13 @@
     }
   }
 
-  function bannerText() { return nt().banner(freshSkills().length, freshNews().length); }
+  function bannerText() {
+    var s = freshSkills().length, n = freshNews().length;
+    if (s && n) return nt().banner(s, n);
+    if (s) return nt().bannerSkills(s);
+    if (n) return nt().bannerNews(n);
+    return '';
+  }
 
   var bannerEl = null, bannerTimer = null, slotEl = document.getElementById('noticeSlot');
   function showBanner() {
@@ -675,13 +757,15 @@
     var b = el('div', 'notice');
     var ic = el('span', 'notice-ico'); ic.innerHTML = BELL_SVG; b.appendChild(ic);
     b.appendChild(el('p', 'notice-tx', bannerText()));
-    var go = el('span', 'notice-go');
-    go.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-    b.appendChild(go);
+    var xb = el('button', 'notice-x', '×'); xb.type = 'button';
+    xb.setAttribute('aria-label', t().close);
+    xb.onclick = function (e) { e.stopPropagation(); hideBanner(true); };
+    b.appendChild(xb);
     b.setAttribute('role', 'status');
     if (!slotEl) return;
     slotEl.appendChild(b); bannerEl = b; lsSet(BKEY, ver());
-    slotEl.style.height = b.offsetHeight + 'px';
+    var bcs = getComputedStyle(b);
+    slotEl.style.height = (b.offsetHeight + parseFloat(bcs.marginTop) + parseFloat(bcs.marginBottom)) + 'px';
     requestAnimationFrame(function () { b.classList.add('is-in'); });
     bannerTimer = setTimeout(function () { hideBanner(true); }, 6000);
     b.onclick = function () { hideBanner(true); goNew(); };
@@ -775,8 +859,14 @@
     ic.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0l-3.5-3.5M12 14l3.5-3.5M5 17.5v1.5h14v-1.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>';
     b.appendChild(ic); b.appendChild(el('span', 'ap-install-tx', t().install));
     b.onclick = function () {
-      if (deferred) { deferred.prompt(); deferred.userChoice.then(function () { deferred = null; b.hidden = true; }); }
-      else { var ios = document.getElementById('ios'); if (ios) ios.hidden = !ios.hidden; }
+      if (deferred) {
+        try {
+          var pr = deferred.prompt();
+          if (pr && pr.catch) pr.catch(function () {});
+          deferred.userChoice.then(function () { deferred = null; b.hidden = true; }, function () { deferred = null; });
+        } catch (e) { deferred = null; }
+      }
+      if (!deferred) { var ios = document.getElementById('ios'); if (ios) ios.hidden = !ios.hidden; }
     };
     return b;
   }
@@ -787,5 +877,28 @@
   function onScroll() { if (barEl) barEl.classList.toggle('is-scrolled', window.scrollY > 40); }
   window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
 
-  if ('serviceWorker' in navigator) window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js'); });
+  /* ---- build + shell update ---- */
+  var BUILD = 'v16';
+  try { document.documentElement.setAttribute('data-build', BUILD); } catch (e) {}
+  if (location.protocol === 'file:') {
+    // opened as a local file: fetch()/service worker cannot run, say so plainly
+    var msg = lang === 'en'
+      ? 'This app has to be opened from a link (a host), not from a file on the device. Upload the files to GitHub Pages, then open that link.'
+      : 'التطبيق لازم يتفتح من لينك (استضافة زي GitHub Pages)، مش من ملف على الجهاز. ارفع الملفات على GitHub Pages وافتح اللينك.';
+    root.textContent = '';
+    var fm = document.createElement('p'); fm.className = 'sk-empty'; fm.textContent = msg; root.appendChild(fm);
+  }
+  if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(function (reg) {
+        reg.update().catch(function () {});
+      }).catch(function () {});
+      var reloaded = false;
+      navigator.serviceWorker.addEventListener('controllerchange', function () {
+        if (reloaded) return;
+        reloaded = true;
+        try { if (sessionStorage.getItem('skills.reloaded') !== BUILD) { sessionStorage.setItem('skills.reloaded', BUILD); location.reload(); } } catch (e) {}
+      });
+    });
+  }
 })();
