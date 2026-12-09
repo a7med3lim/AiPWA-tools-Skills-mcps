@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>كل الـSkills</title>
+<title>كل السكيلات</title>
 <meta name="description" content="دليل سكيلات وأدوات Claude و Codex بالعربي والإنجليزي، بيتحدث كل يوم.">
-<meta name="theme-color" content="#faf7f2" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0b0d12" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -16,16 +16,20 @@
 <meta name="apple-mobile-web-app-title" content="Skills">
 <script>(function(){try{var t=localStorage.getItem("skills.theme.v1");if(!t)t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
 <script>window.DESIGN="a";</script>
-<link rel="stylesheet" href="style.css?v=16">
+<link rel="stylesheet" href="style.css?v=30">
 </head>
 <body>
-<header class="ap-bar">
+<header class="ap-bar" id="bar">
   <div class="ap-bar-in">
-    <h1 class="ap-title" id="ttl" aria-hidden="true"></h1>
+    <div class="ap-head-l">
+      <p class="ap-date" id="hdate"></p>
+      <h1 class="ap-title" id="ttl" aria-hidden="true"></h1>
+    </div>
     <div class="ap-ctrls">
-      <button type="button" class="ap-ctl" id="lang" aria-label="Switch to English">EN</button>
-      <button type="button" class="ap-ctl" id="theme" aria-label="الوضع الليلي">☾</button>
       <button type="button" class="ap-ctl ap-bell" id="bell" aria-label="الجديد"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 9.5a5.5 5.5 0 0 1 11 0c0 3.2.7 4.7 1.6 5.7.4.5 0 1.3-.6 1.3H5.5c-.7 0-1-.8-.6-1.3.9-1 1.6-2.5 1.6-5.7z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M10 19a2.2 2.2 0 0 0 4 0" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg><span class="ap-count" id="bellBadge" hidden>0</span></button>
+      <button type="button" class="ap-avatar" id="avatar" aria-label="عن الخدمة">AF</button>
+      <button type="button" class="ap-ghostctl" id="lang" aria-hidden="true" tabindex="-1">EN</button>
+      <button type="button" class="ap-ghostctl" id="theme" aria-hidden="true" tabindex="-1">☾</button>
     </div>
   </div>
 </header>
@@ -35,6 +39,6 @@
 <p class="ap-foot" id="foot"></p>
 <nav class="ap-tabs" id="tabs"></nav>
 <div id="sheet"></div>
-<script src="app.js?v=16"></script>
+<script src="app.js?v=30"></script>
 </body>
 </html>
