@@ -16,7 +16,7 @@ import {
   checkmarkCircle, ellipseOutline, trashOutline, funnelOutline, copyOutline, shareOutline,
   checkmarkDoneOutline, shieldCheckmarkOutline, barChartOutline, searchOutline, clipboardOutline, megaphoneOutline,
   trendingUpOutline, headsetOutline, imageOutline, createOutline, cubeOutline, peopleOutline, cashOutline, libraryOutline,
-  medkitOutline, gridOutline, listOutline, appsOutline
+  medkitOutline, gridOutline, listOutline, appsOutline, chevronDownOutline
 } from 'ionicons/icons';
 import type { DataFile, Lang, Skill, Tool, Prompt, Model } from './data';
 import { UI, countLabel, fmtDate, inDomainModel, inDomainPrompt, inDomainSkill, inDomainTool, pick, safeHttpUrl } from './data';
@@ -375,6 +375,43 @@ function DomainIcon({ id, size = 'md' }: { id?: string; size?: 'sm'|'md'|'lg' })
   return <span className={`dom-icon ${size}`} style={{ background: meta.color }} aria-hidden="true"><IonIcon icon={meta.icon} /></span>;
 }
 
+function DomainSheet({ open, onClose, lang, domains, counts, total, value, onSelect }: {
+  open: boolean; onClose: () => void; lang: Lang; domains: DataFile['workDomains']; counts: Record<string, number>;
+  total: number; value: string; onSelect: (id: string) => void;
+}) {
+  const t = UI[lang];
+  const [q, setQ] = useState('');
+  const qq = q.trim().toLowerCase();
+  const list = domains.filter(d => !qq || `${d.ar} ${d.en}`.toLowerCase().includes(qq));
+  const choose = (id: string) => { onSelect(id); onClose(); };
+  const row = (id: string, name: string, count: number, icon: React.ReactNode) => (
+    <button key={id} className={`domain-row ${value===id?'on':''}`} onClick={()=>choose(id)} aria-pressed={value===id}>
+      {icon}
+      <span className="domain-row-text"><strong>{name}</strong><small>{countLabel(count, 'item', lang)}</small></span>
+      {value===id && <IonIcon icon={checkmarkCircle} className="domain-row-check" aria-hidden="true" />}
+    </button>
+  );
+  return (
+    <IonModal isOpen={open} onDidDismiss={()=>{ setQ(''); onClose(); }} initialBreakpoint={0.75} breakpoints={[0,0.75,1]} className="sheet-modal">
+      <IonHeader><IonToolbar>
+        <IonTitle>{t.pickDomain}</IonTitle>
+        <IonButtons slot="end"><IonButton onClick={onClose} aria-label={t.cancel}><IonIcon icon={closeOutline} /></IonButton></IonButtons>
+      </IonToolbar>
+      <IonToolbar><IonSearchbar value={q} onIonInput={e=>setQ(e.detail.value||'')} placeholder={t.searchDomains} /></IonToolbar>
+      </IonHeader>
+      <IonContent>
+        <div className="sheet-body">
+          <div className="domain-rows">
+            {!qq && row('all', t.showAllDomains, total, <span className="dom-icon" style={{background:'var(--app-accent)'}} aria-hidden="true"><IonIcon icon={appsOutline} /></span>)}
+            {list.map(d => row(d.id, pick(d.ar,d.en,lang), counts[d.id] || 0, <DomainIcon id={d.id} />))}
+          </div>
+          {!list.length && <div className="empty-inline">{t.noResults}</div>}
+        </div>
+      </IonContent>
+    </IonModal>
+  );
+}
+
 function HomePage({ data, lang, onOpenLang, onOpenNotifs, unread, interests, isSaved, openSave }: {
   data: DataFile; lang: Lang; onOpenLang:()=>void; onOpenNotifs:()=>void; unread:number;
   interests: Interests; isSaved:(k:string)=>boolean; openSave:(d:DetailItem)=>void;
@@ -394,7 +431,7 @@ function HomePage({ data, lang, onOpenLang, onOpenNotifs, unread, interests, isS
   const [pricing, setPricing] = useState<'all'|'free'|'freemium'|'paid'|'trial'>('all');
   const [sortBy, setSortBy] = useState<'latest'|'name'>('latest');
   const [showFilters, setShowFilters] = useState(false);
-  const [showAllDomains, setShowAllDomains] = useState(false);
+  const [showDomains, setShowDomains] = useState(false);
   const [showAssistant, setShowAssistant] = useState(false);
   const [assistDomain, setAssistDomain] = useState('all');
   const [assistBudget, setAssistBudget] = useState<'all'|'free'|'freemium'|'paid'>('all');
@@ -471,7 +508,6 @@ function HomePage({ data, lang, onOpenLang, onOpenNotifs, unread, interests, isS
   const resetAll = () => { setDomain('all'); setQ(''); setPricing('all'); setSortBy('latest'); setType('all'); };
   const browsing = !myMode && domain === 'all' && !qq;
   const currentDomain = domains.find(d => d.id === domain);
-  const domainList = showAllDomains ? domains : domains.slice(0, 8);
   const toggleLayout = (next: boolean) => { setGrid(next); localStorage.setItem('ash.layout', next ? 'grid' : 'list'); };
 
   const renderRows = (items: DetailItem[]) => (
@@ -555,41 +591,19 @@ function HomePage({ data, lang, onOpenLang, onOpenNotifs, unread, interests, isS
 
           {!myMode && (
             <>
-              {/* Domain picker */}
-              {currentDomain ? (
-                <div className="domain-banner">
-                  <DomainIcon id={currentDomain.id} size="lg" />
-                  <div className="domain-banner-text">
+              {/* Domain picker: opens a sheet */}
+              <div className="domain-picker-row">
+                <button className="domain-picker" onClick={()=>setShowDomains(true)} aria-haspopup="dialog">
+                  {currentDomain ? <DomainIcon id={currentDomain.id} size="lg" /> : <span className="dom-icon lg" style={{background:'var(--app-accent)'}} aria-hidden="true"><IonIcon icon={appsOutline} /></span>}
+                  <span className="domain-picker-text">
                     <small>{t.domain}</small>
-                    <strong>{pick(currentDomain.ar,currentDomain.en,lang)}</strong>
-                    <span className="muted small">{countLabel(domainCounts[currentDomain.id] || 0, 'item', lang)}</span>
-                  </div>
-                  <button className="pill-btn" onClick={()=>setDomain('all')}>{t.changeDomain}</button>
-                </div>
-              ) : (
-                <>
-                  <div className="section-head">
-                    <span className="section-title">{t.browseDomains}</span>
-                    <span className="muted small">{countLabel(domains.length, 'domain', lang)}</span>
-                  </div>
-                  <div className="domain-grid">
-                    {domainList.map(d => (
-                      <button key={d.id} className="domain-card" onClick={()=>pickDomain(d.id)}>
-                        <DomainIcon id={d.id} />
-                        <span className="domain-card-text">
-                          <strong>{pick(d.ar,d.en,lang)}</strong>
-                          <small>{countLabel(domainCounts[d.id] || 0, 'item', lang)}</small>
-                        </span>
-                      </button>
-                    ))}
-                  </div>
-                  {domains.length > 8 && (
-                    <button className="link-btn" onClick={()=>setShowAllDomains(v=>!v)} aria-expanded={showAllDomains}>
-                      {showAllDomains ? t.showFewer : `${t.showAllDomains} (${domains.length})`}
-                    </button>
-                  )}
-                </>
-              )}
+                    <strong>{currentDomain ? pick(currentDomain.ar,currentDomain.en,lang) : t.showAllDomains}</strong>
+                    <span>{currentDomain ? countLabel(domainCounts[currentDomain.id] || 0, 'item', lang) : `${t.browseDomains} · ${countLabel(domains.length, 'domain', lang)}`}</span>
+                  </span>
+                  <IonIcon icon={chevronDownOutline} className="domain-picker-chevron" aria-hidden="true" />
+                </button>
+                {currentDomain && <button className="square-btn" onClick={()=>setDomain('all')} aria-label={t.showAllDomains} title={t.showAllDomains}><IonIcon icon={closeOutline} /></button>}
+              </div>
 
               {/* Tool finder */}
               {browsing && (
@@ -722,6 +736,8 @@ function HomePage({ data, lang, onOpenLang, onOpenNotifs, unread, interests, isS
 
         <DetailSheet detail={detail} lang={lang} data={data} saved={detail ? isSaved(itemKey(detail)) : false}
           onSave={()=>detail && openSave(detail)} onClose={()=>setDetail(null)} onOpen={setDetail} onPickDomain={pickDomain} />
+        <DomainSheet open={showDomains} onClose={()=>setShowDomains(false)} lang={lang} domains={domains} counts={domainCounts}
+          total={data.tools.length + data.skills.length + data.prompts.length + data.models.length} value={domain} onSelect={pickDomain} />
       </IonContent>
     </IonPage>
   );

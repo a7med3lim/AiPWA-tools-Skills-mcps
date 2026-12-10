@@ -122,7 +122,7 @@ export const UI = {
     changeDomain: 'تغيير المجال', resetFilters: 'مسح الفلاتر', showMore: 'عرض المزيد', related: 'عناصر مشابهة',
     filters: 'فلترة', sort: 'الترتيب', pricing: 'السعر', layoutList: 'عرض كقائمة', layoutGrid: 'عرض كشبكة',
     newBadge: 'جديد', copyPrompt: 'نسخ البرومبت', share: 'مشاركة', items: 'عنصر', noResultsHint: 'جرّب كلمة تانية أو امسح الفلاتر.',
-    searchIn: 'ابحث في', toolFinder: 'مساعد اختيار الأداة', toolFinderSub: 'اختار مجالك وميزانيتك ونرشّحلك أدوات',
+    searchIn: 'ابحث في', pickDomain: 'اختار مجال الشغل', searchDomains: 'ابحث عن مجال', toolFinder: 'مساعد اختيار الأداة', toolFinderSub: 'اختار مجالك وميزانيتك ونرشّحلك أدوات',
   },
   en: {
     app: 'AI Tools', updated: 'Last updated', search: 'Search...', all: 'All', domain: 'Work domain',
@@ -147,6 +147,6 @@ export const UI = {
     changeDomain: 'Change domain', resetFilters: 'Clear filters', showMore: 'Show more', related: 'Related',
     filters: 'Filters', sort: 'Sort', pricing: 'Pricing', layoutList: 'List view', layoutGrid: 'Grid view',
     newBadge: 'New', copyPrompt: 'Copy prompt', share: 'Share', items: 'items', noResultsHint: 'Try another word or clear the filters.',
-    searchIn: 'Search in', toolFinder: 'Tool finder', toolFinderSub: 'Pick a domain and budget to get suggestions',
+    searchIn: 'Search in', pickDomain: 'Choose a work domain', searchDomains: 'Search domains', toolFinder: 'Tool finder', toolFinderSub: 'Pick a domain and budget to get suggestions',
   }
 } as const;
