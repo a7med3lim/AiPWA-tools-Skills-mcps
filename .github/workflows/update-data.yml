@@ -1,0 +1,57 @@
+name: Daily data update
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "15 3 * * *" # daily 03:15 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: daily-data-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Update data.json + history
+        if: github.event_name != 'push'
+        run: node scripts/update-data.mjs
+      - name: Commit changes
+        run: |
+          if git diff --quiet -- data.json public/data.json; then
+            echo "No data changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data.json public/data.json
+          git commit -m "chore(data): daily update $(date -u +%F)"
+          git push
+      - uses: actions/configure-pages@v5
+        id: pages
+      - run: npm ci
+      - name: Build for the repository Pages path
+        run: npm run build -- --base="${{ steps.pages.outputs.base_path }}/"
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment

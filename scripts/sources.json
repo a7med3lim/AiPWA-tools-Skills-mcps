@@ -1,0 +1,160 @@
+{
+  "githubRepos": [
+    {
+      "repo": "anthropics/skills",
+      "cat": "design",
+      "kind": "skill",
+      "plat": "claude"
+    },
+    {
+      "repo": "openai/skills",
+      "cat": "design",
+      "kind": "skill",
+      "plat": "codex"
+    },
+    {
+      "repo": "vercel-labs/agent-skills",
+      "cat": "coding",
+      "kind": "agent",
+      "plat": "both"
+    },
+    {
+      "repo": "vercel-labs/skills",
+      "cat": "lists",
+      "kind": "agent",
+      "plat": "both"
+    },
+    {
+      "repo": "obra/superpowers",
+      "cat": "coding",
+      "kind": "workflow",
+      "plat": "both"
+    },
+    {
+      "repo": "southleft/figma-console-mcp",
+      "cat": "design",
+      "kind": "skill",
+      "plat": "both"
+    },
+    {
+      "repo": "GLips/Figma-Context-MCP",
+      "cat": "design",
+      "kind": "agent",
+      "plat": "both"
+    },
+    {
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "cat": "design",
+      "kind": "agent",
+      "plat": "both"
+    },
+    {
+      "repo": "microsoft/playwright-mcp",
+      "cat": "audit",
+      "kind": "agent",
+      "plat": "both"
+    },
+    {
+      "repo": "github/spec-kit",
+      "cat": "spec",
+      "kind": "workflow",
+      "plat": "both"
+    },
+    {
+      "repo": "bmad-code-org/BMAD-METHOD",
+      "cat": "spec",
+      "kind": "workflow",
+      "plat": "both"
+    },
+    {
+      "repo": "rtk-ai/rtk",
+      "cat": "tokens",
+      "kind": "skill",
+      "plat": "claude"
+    },
+    {
+      "repo": "browser-use/browser-use",
+      "cat": "coding",
+      "kind": "agent",
+      "plat": "both"
+    },
+    {
+      "repo": "modelcontextprotocol/servers",
+      "cat": "coding",
+      "kind": "skill",
+      "plat": "both"
+    },
+    {
+      "repo": "continuedev/continue",
+      "cat": "coding",
+      "kind": "tool",
+      "plat": "both"
+    },
+    {
+      "repo": "cline/cline",
+      "cat": "coding",
+      "kind": "agent",
+      "plat": "both"
+    },
+    {
+      "repo": "All-Hands-AI/OpenHands",
+      "cat": "coding",
+      "kind": "agent",
+      "plat": "both"
+    },
+    {
+      "repo": "yamadashy/repomix",
+      "cat": "tokens",
+      "kind": "agent",
+      "plat": "both"
+    },
+    {
+      "repo": "eyaltoledano/claude-task-master",
+      "cat": "spec",
+      "kind": "workflow",
+      "plat": "both"
+    }
+  ],
+  "newsFeeds": [
+    "https://news.google.com/rss/search?q=artificial+intelligence+when:7d&hl=en-US&gl=US&ceid=US:en",
+    "https://news.google.com/rss/search?q=%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1%20%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A%20when%3A7d&hl=ar&gl=EG&ceid=EG:ar"
+  ],
+  "modelSources": [
+    {
+      "name": "Qwen2.5-Coder-7B-Instruct",
+      "maker": "Alibaba",
+      "repo": "Qwen/Qwen2.5-Coder-7B-Instruct-GGUF",
+      "link": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct-GGUF",
+      "params": "7B",
+      "quant": "Q4_K_M",
+      "ram": "~5 GB",
+      "ctx": "32K",
+      "lic": "Apache-2.0",
+      "good": "كود وتعريب مهام تقنية.",
+      "goodEn": "Code and technical tasks."
+    },
+    {
+      "name": "Llama-3.2-3B-Instruct",
+      "maker": "Meta",
+      "repo": "bartowski/Llama-3.2-3B-Instruct-GGUF",
+      "link": "https://huggingface.co/bartowski/Llama-3.2-3B-Instruct-GGUF",
+      "params": "3B",
+      "quant": "Q4_K_M",
+      "ram": "~2.5 GB",
+      "ctx": "128K",
+      "lic": "Llama 3.2",
+      "good": "خفيف وسريع للجهاز الضعيف.",
+      "goodEn": "Light and fast for low-end machines."
+    }
+  ],
+  "toolSources": [
+    {
+      "name": "Replit Agent",
+      "field": "agentic",
+      "pricing": "freemium",
+      "good": "وكيل يبني ويشغل تطبيقات.",
+      "goodEn": "Agent that builds and runs apps.",
+      "link": "https://replit.com"
+    }
+  ]
+}
