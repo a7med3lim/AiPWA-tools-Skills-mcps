@@ -100,7 +100,7 @@ async function updateGithubSkills(d, sources, added) {
         cat,
         kind: src.kind || 'skill',
         plat: src.plat || 'both',
-        stars: repo.stargazers_count >= 1000 ? `${(repo.stargazers_count/1000).toFixed(1)}k` : String(repo.stargazers_count || 0),
+        stars: fmtStars(repo.stargazers_count),
         upd: fmtDate(repo.pushed_at || repo.updated_at),
         desc: stripTags(repo.description || repo.full_name),
         en: stripTags(repo.description || repo.full_name),
@@ -115,6 +115,26 @@ async function updateGithubSkills(d, sources, added) {
       added.errors.push(`github:${src.repo}:${e.message}`);
     }
   }
+}
+
+function fmtStars(n) { return n >= 1000 ? `${(n/1000).toFixed(1)}k` : String(n || 0); }
+
+// Refresh stars and last-update date for skills already in the list (GitHub repos only).
+async function refreshGithubStats(d, added) {
+  let refreshed = 0;
+  for (const s of d.skills) {
+    const m = String(s.url || '').match(/^https:\/\/github\.com\/([A-Za-z0-9_.-]+)\/([A-Za-z0-9_.-]+)/);
+    if (!m) continue;
+    try {
+      const repo = await fetchJson(`https://api.github.com/repos/${m[1]}/${m[2]}`);
+      const stars = fmtStars(repo.stargazers_count);
+      const upd = fmtDate(repo.pushed_at || repo.updated_at);
+      if (s.stars !== stars || s.upd !== upd) { s.stars = stars; s.upd = upd; refreshed++; }
+    } catch (e) {
+      added.errors.push(`stats:${m[1]}/${m[2]}:${e.message}`);
+    }
+  }
+  added.refreshed = refreshed;
 }
 
 async function updateNews(d, sources, added) {
@@ -208,7 +228,7 @@ function updateTools(d, sources, added) {
       name: src.name,
       field: src.field || 'agentic',
       pricing: src.pricing || 'freemium',
-      pn: src.pricing === 'paid' ? 'مدفوع' : src.pricing === 'free' ? 'مجاني' : 'مجاني/مدفوع',
+      pn: src.pricing === 'paid' ? 'مدفوع' : src.pricing === 'free' ? 'مجاني' : 'مجاني بحدود',
       pnEn: src.pricing === 'paid' ? 'Paid' : src.pricing === 'free' ? 'Free' : 'Freemium',
       good: src.good || '',
       goodEn: src.goodEn || '',
@@ -240,13 +260,13 @@ function appendHistory(d, added) {
   d.history = Array.isArray(d.history) ? d.history : [];
   const totalAdded = added.skills.length + added.tools.length + added.news.length + added.models.length;
   const summary = totalAdded
-    ? `Auto update: +${added.skills.length} skills, +${added.tools.length} tools, +${added.news.length} news, +${added.models.length} models.`
-    : `Daily check: no new items (sources checked).`;
+    ? `Auto update: +${added.skills.length} skills, +${added.tools.length} tools, +${added.news.length} news, +${added.models.length} models; ${added.refreshed || 0} skill stats refreshed.`
+    : `Daily check: no new items; ${added.refreshed || 0} skill stats refreshed.`;
   const summaryAr = totalAdded
-    ? `تحديث تلقائي: +${added.skills.length} سكيل، +${added.tools.length} أداة، +${added.news.length} خبر، +${added.models.length} موديل.`
-    : `فحص يومي: مفيش عناصر جديدة (تم فحص المصادر).`;
+    ? `تحديث تلقائي: +${added.skills.length} سكيل، +${added.tools.length} أداة، +${added.news.length} خبر، +${added.models.length} موديل، واتحدثت أرقام ${added.refreshed || 0} سكيل.`
+    : `فحص يومي: مفيش عناصر جديدة، واتحدثت أرقام ${added.refreshed || 0} سكيل.`;
   const entry = { date: today, type: totalAdded ? 'auto-add' : 'daily-check', summary, summaryAr, counts: d.meta.counts, added };
-  const idx = d.history.findIndex(h => h.date === today && (h.type === 'auto-add' || h.type === 'daily-check' || h.type === 'data-update'));
+  const idx = d.history.findIndex(h => h.date === today && (h.type === 'auto-add' || h.type === 'daily-check'));
   if (idx >= 0) d.history[idx] = entry; else d.history.unshift(entry);
   d.history = d.history.slice(0, 365);
 }
@@ -258,6 +278,7 @@ async function main() {
   const added = { skills: [], tools: [], models: [], news: [], errors: [] };
 
   await updateGithubSkills(d, sources, added);
+  await refreshGithubStats(d, added);
   await updateNews(d, sources, added);
   await updateModels(d, sources, added);
   updateTools(d, sources, added);
@@ -273,7 +294,7 @@ async function main() {
   writeJson(DATA_PATH, d);
   fs.mkdirSync('public', { recursive: true });
   writeJson('public/data.json', d);
-  console.log(JSON.stringify({ date: today, counts: d.meta.counts, added: { skills: added.skills.length, tools: added.tools.length, models: added.models.length, news: added.news.length, errors: added.errors.length } }));
+  console.log(JSON.stringify({ date: today, counts: d.meta.counts, refreshed: added.refreshed || 0, added: { skills: added.skills.length, tools: added.tools.length, models: added.models.length, news: added.news.length, errors: added.errors.length } }));
   if (added.errors.length) console.log('errors:', added.errors.slice(0,5).join(' | '));
 }
 
