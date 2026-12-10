@@ -935,7 +935,7 @@ function AboutPage({ data, lang, onOpenLang }: { data: DataFile; lang: Lang; onO
   const emailHref = a?.email ? `mailto:${a.email}` : undefined;
   const telHref = a?.phone ? `tel:${a.phone.replace(/\s+/g,'')}` : undefined;
   const waHref = a?.whatsapp ? `https://wa.me/${a.whatsapp}` : undefined;
-  const cvHref = a?.cvFile ? `/${a.cvFile.replace(/^\//,'')}` : undefined;
+  const cvHref = a?.cvFile ? import.meta.env.BASE_URL + a.cvFile.replace(/^\//,'') : undefined;
   return (
     <IonPage>
       <IonHeader translucent={true}>
