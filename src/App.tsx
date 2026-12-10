@@ -42,7 +42,7 @@ const TYPE_KEY = 'ash.type';
 const DOMAIN_META: Record<string, { icon: string; color: string }> = {
   design: { icon: colorPaletteOutline, color: '#AF52DE' }, dev: { icon: codeSlashOutline, color: '#007AFF' },
   local: { icon: hardwareChipOutline, color: '#5856D6' }, quality: { icon: checkmarkDoneOutline, color: '#34C759' },
-  security: { icon: shieldCheckmarkOutline, color: '#3A3A3C' }, data: { icon: barChartOutline, color: '#0A84FF' },
+  security: { icon: shieldCheckmarkOutline, color: '#5B6B82' }, data: { icon: barChartOutline, color: '#0A84FF' },
   research: { icon: searchOutline, color: '#30B0C7' }, product: { icon: clipboardOutline, color: '#FF9500' },
   marketing: { icon: megaphoneOutline, color: '#FF2D55' }, sales: { icon: trendingUpOutline, color: '#28A745' },
   support: { icon: headsetOutline, color: '#00C7BE' }, media: { icon: imageOutline, color: '#FF6B35' },
@@ -350,7 +350,7 @@ function DetailSheet({ detail, lang, data, saved, onSave, onClose, onOpen, onPic
             <div className="sheet-actions-row">
               <IonButton fill="outline" expand="block" onClick={onSave}><IonIcon slot="start" icon={saved?bookmark:bookmarkOutline} />{saved ? (lang==='ar'?'محفوظ':'Saved') : t.save}</IonButton>
               {desc && <IonButton fill="outline" expand="block" onClick={copyText}><IonIcon slot="start" icon={copyOutline} />{copied ? t.copied : (detail?.kind==='prompt' ? t.copyPrompt : t.copy)}</IonButton>}
-              {safe && <IonButton fill="outline" onClick={share} aria-label={t.share}><IonIcon slot="icon-only" icon={shareOutline} /></IonButton>}
+              {safe && <IonButton className="share-btn" fill="outline" onClick={share} aria-label={t.share}><IonIcon slot="icon-only" icon={shareOutline} /></IonButton>}
             </div>
           </div>
           {onOpen && !!related.length && (
@@ -1017,7 +1017,7 @@ function SettingsPage({ lang, onOpenLang, mode, setMode, data }: { lang: Lang; o
             <IonItem><IonLabel className="muted">{t.tools}</IonLabel><IonNote slot="end">{data.tools.length}</IonNote></IonItem>
             <IonItem><IonLabel className="muted">{t.prompts}</IonLabel><IonNote slot="end">{data.prompts.length}</IonNote></IonItem>
             <IonItem><IonLabel className="muted">{t.local}</IonLabel><IonNote slot="end">{data.models.length}</IonNote></IonItem>
-            <IonItem lines="none"><IonLabel className="muted">{t.domain}</IonLabel><IonNote slot="end">{(data.workDomains||[]).length}</IonNote></IonItem>
+            <IonItem lines="none"><IonLabel className="muted">{lang==="ar"?"مجالات الشغل":"Work domains"}</IonLabel><IonNote slot="end">{(data.workDomains||[]).length}</IonNote></IonItem>
           </IonList>
         </div>
       </IonContent>
