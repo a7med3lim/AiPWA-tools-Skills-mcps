@@ -148,7 +148,7 @@
       "stars": "16.4k",
       "upd": "2026-06-24",
       "lic": "MIT",
-      "desc": "أشهر MCP لفيجما: بيبعت للـ agent الـ layout والستايالت والفاريابلز من الفريم نفسه، فالكود يطلع مطابق للتصميم بدل التخمين. بطيء شوية لكن مستقر.",
+      "desc": "أشهر MCP لفيجما: بيبعت للـ agent الـ layout والستايلات والفاريابلز من الفريم نفسه، فالكود يطلع مطابق للتصميم بدل التخمين. بطيء شوية لكن مستقر.",
       "en": "The best-known Figma MCP: it sends the agent the layout, styles and variables from the frame itself, so the code matches the design instead of guessing. A bit slow but stable.",
       "kind": "agent"
     },
@@ -477,8 +477,8 @@
       "upd": "2026-06-01",
       "lic": "MIT",
       "top": true,
-      "desc": "أقرب حاجة لطلبك بالحرف: سكيلات مبنية على Figma MCP الرسمي. تصدير واستيراد توكنز (DTCG و CSS و Tailwind)، تحليل الكومبوننت سيت كأنه lint، state machine على WCAG ونظام التصميم، سكور كارد accessibility لكل كومبوننت، ومقارنة التصميم بالكود (parity) بدرجات خطورة. محتاج توصّل لـ Figma MCP الأول. هادي بس شغال.",
-      "en": "The closest thing to what you literally asked for: skills built on the official Figma MCP. Token export and import (DTCG, CSS and Tailwind), component set analysis like a lint, a state machine on WCAG and the design system, an accessibility scorecard for each component, and design-to-code comparison (parity) with severity levels. You need to connect to the Figma MCP first. Quiet but working.",
+      "desc": "سكيلات مبنية على Figma MCP الرسمي. تصدير واستيراد توكنز (DTCG و CSS و Tailwind)، تحليل الكومبوننت سيت كأنه lint، state machine على WCAG ونظام التصميم، سكور كارد accessibility لكل كومبوننت، ومقارنة التصميم بالكود (parity) بدرجات خطورة. محتاج توصّل لـ Figma MCP الأول. هادي بس شغال.",
+      "en": "Skills built on the official Figma MCP. Token export and import (DTCG, CSS and Tailwind), component set analysis like a lint, a state machine on WCAG and the design system, an accessibility scorecard for each component, and design-to-code comparison (parity) with severity levels. You need to connect to the Figma MCP first. Quiet but working.",
       "kind": "skill"
     },
     {
@@ -590,7 +590,7 @@
       "stars": "98",
       "upd": "2026-08-16",
       "lic": "MIT",
-      "desc": "النسخة الكاملة اللي رقم 31 متفرعة منها: نفس الحاجات وزود version history و changelog و blame و comments من Figma REST API. لو محتاج تتبع مين غيّر إيه في ملف التصميم، دي اللي تختارها.",
+      "desc": "النسخة الكاملة اللي رقم 31 متفرعة منها: نفس الحاجات وزيادة عليها version history و changelog و blame و comments من Figma REST API. لو محتاج تتبع مين غيّر إيه في ملف التصميم، دي اللي تختارها.",
       "en": "The full version that number 31 branches from: the same things plus version history, changelog, blame and comments from the Figma REST API. If you need to track who changed what in a design file, this is the one to pick.",
       "kind": "skill"
     },
@@ -630,8 +630,8 @@
       "upd": "2026-12-08",
       "lic": "MIT",
       "added": "2026-12-09",
-      "desc": "أوديت UX/UI كل نتيجة فيه معاها قياس أو اقتباس حرفي، مش كلام عام: 8 سكريبتات probe بتقيس أرقام حقيقية في المتصفح على WCAG 2.2، وفيه دعم RTL و LTR. ده مهم ليك تحديدًا لأن شغلك عربي.",
-      "en": "A UX/UI audit where every finding comes with a measurement or an exact quote, not general talk: 8 probe scripts that measure real numbers in the browser on WCAG 2.2, and it supports RTL and LTR. This matters to you in particular because your work is in Arabic.",
+      "desc": "أوديت UX/UI كل نتيجة فيه معاها قياس أو اقتباس حرفي، مش كلام عام: 8 سكريبتات probe بتقيس أرقام حقيقية في المتصفح على WCAG 2.2، وفيه دعم RTL و LTR. وده مهم لأي شغل بالعربي.",
+      "en": "A UX/UI audit where every finding comes with a measurement or an exact quote, not general talk: 8 probe scripts that measure real numbers in the browser on WCAG 2.2, and it supports RTL and LTR.",
       "kind": "skill"
     },
     {
@@ -846,7 +846,7 @@
       "plat": "claude",
       "stars": "19",
       "upd": "2026-05-20",
-      "desc": "عروض PowerPoint بخمس مراحل مع تصدير HTML: بحث الأول، بعدين الحكاية، بعدين النظام البصري، والعروض آخر حاجة. بيشتغل كـ «slide art director» مش مولد ساليدات.",
+      "desc": "عروض PowerPoint بخمس مراحل مع تصدير HTML: بحث الأول، بعدين الحكاية، بعدين النظام البصري، والعروض آخر حاجة. بيشتغل كـ «slide art director» مش مولّد سلايدات.",
       "en": "PowerPoint presentations in five stages with HTML export: research first, then the story, then the visual system, and the slides last. It works as a \"slide art director\", not a slide generator.",
       "kind": "skill"
     },
@@ -861,8 +861,8 @@
       "lic": "Apache-2.0",
       "top": true,
       "hint": "claude plugin marketplace add google/elephant-goldfish-model ثم claude plugin install egm@egm — وفي Codex: codex plugin marketplace add google/elephant-goldfish-model ثم codex plugin add egm@egm",
-      "desc": "اللي سألت عليه. Elephant بيمسك سياق المشروع ويكتب الـ spec، و Goldfish reviewers بيقروا الـ spec والمصادر من غير المحادثة اللي قبلها، فبيطلعوا الافتراضات المخفية والثغرات قبل التنفيذ. أنت اللي تقرر الـ trade-offs وتوافق على الـ spec. الأوامر: /egm:egm-brainstorm و /egm:egm-draft و /egm:egm-review و /egm:egm-resolve و /egm:egm-lite و /egm:egm-drift-report. محتاج جلسة تقدر تعمل subagents جديدة.",
-      "en": "The one you asked about. Elephant holds the project context and writes the spec, and Goldfish reviewers read the spec and the sources without the earlier conversation, so they surface hidden assumptions and gaps before implementation. You decide the trade-offs and approve the spec. Commands: /egm:egm-brainstorm, /egm:egm-draft, /egm:egm-review, /egm:egm-resolve, /egm:egm-lite and /egm:egm-drift-report. Needs a session that can create new subagents.",
+      "desc": "Elephant بيمسك سياق المشروع ويكتب الـ spec، و Goldfish reviewers بيقروا الـ spec والمصادر من غير المحادثة اللي قبلها، فبيطلعوا الافتراضات المخفية والثغرات قبل التنفيذ. أنت اللي تقرر الـ trade-offs وتوافق على الـ spec. الأوامر: /egm:egm-brainstorm و /egm:egm-draft و /egm:egm-review و /egm:egm-resolve و /egm:egm-lite و /egm:egm-drift-report. محتاج جلسة تقدر تعمل subagents جديدة.",
+      "en": "Elephant holds the project context and writes the spec, and Goldfish reviewers read the spec and the sources without the earlier conversation, so they surface hidden assumptions and gaps before implementation. You decide the trade-offs and approve the spec. Commands: /egm:egm-brainstorm, /egm:egm-draft, /egm:egm-review, /egm:egm-resolve, /egm:egm-lite and /egm:egm-drift-report. Needs a session that can create new subagents.",
       "hint_en": "claude plugin marketplace add google/elephant-goldfish-model then claude plugin install egm@egm. In Codex: codex plugin marketplace add google/elephant-goldfish-model then codex plugin add egm@egm",
       "kind": "agent"
     },
@@ -899,7 +899,7 @@
       "plat": "both",
       "stars": "28.6k",
       "upd": "2026-12-02",
-      "desc": "Taskmaster: نظام إدارة مهام للمشاريع اللي بتتبني بالـ AI. بيقسّم الشغل لمهام صغيرة، يتتابع الحالة، ويشتغل كـ MCP جوّه Claude Code أو Cursor أو Codex CLI. محتاج API key أو OAuth من الـ CLI.",
+      "desc": "Taskmaster: نظام إدارة مهام للمشاريع اللي بتتبني بالـ AI. بيقسّم الشغل لمهام صغيرة، يتابع الحالة، ويشتغل كـ MCP جوّه Claude Code أو Cursor أو Codex CLI. محتاج API key أو OAuth من الـ CLI.",
       "en": "Taskmaster: a task management system for projects built with AI. It splits the work into small tasks, tracks status, and runs as an MCP inside Claude Code, Cursor or Codex CLI. Needs an API key or OAuth from the CLI.",
       "kind": "workflow"
     },
@@ -953,7 +953,7 @@
       "stars": "126k",
       "upd": "2026-12-08",
       "top": true,
-      "desc": "بيخلي الموديل يرد مختصر جدًا (كلام «رجل الكهف») عشان يوفر tokens. الريبو بيقول إن نسخته الجديدة Caveman Code مجانية وبتطلع أرخص من Codex بـ21% لكل مهمة متحلولة على Terminal-Bench 4 بنفس الموديل. الأرقام دي ادعاء الريبو ومجربتهاش.",
+      "desc": "بيخلي الموديل يرد مختصر جدًا (كلام «رجل الكهف») عشان يوفر tokens. الريبو بيقول إن نسخته الجديدة Caveman Code مجانية وبتطلع أرخص من Codex بـ21% لكل مهمة اتحلّت على Terminal-Bench 4 بنفس الموديل. الأرقام دي ادعاء الريبو ومتجربتش.",
       "en": "Makes the model answer very briefly (\"caveman\" talk) to save tokens. The repo says its new version Caveman Code is free and comes out 21% cheaper than Codex per solved task on Terminal-Bench 4 with the same model. These numbers are the repo's claim and I did not try them.",
       "kind": "skill"
     },
@@ -1078,8 +1078,8 @@
       "plat": "both",
       "stars": "32",
       "upd": "2026-12-08",
-      "desc": "لستة مخصصة لسكيلات التصميم: UI، design systems، frontend style، وأدوات للـ agents. صغيرة وجديدة بس كلها في مجالك.",
-      "en": "A list dedicated to design skills: UI, design systems, frontend style, and tools for agents. Small and new, but all of it is in your field.",
+      "desc": "لستة مخصصة لسكيلات التصميم: UI، design systems، frontend style، وأدوات للـ agents. صغيرة وجديدة بس كلها في التصميم.",
+      "en": "A list dedicated to design skills: UI, design systems, frontend style, and tools for agents. Small and new, but all of it is about design.",
       "kind": "agent"
     },
     {
@@ -1091,8 +1091,8 @@
       "plat": "codex",
       "stars": "29.4k",
       "upd": "2026-10-28",
-      "desc": "Skills Catalog for Codex",
-      "en": "Skills Catalog for Codex",
+      "desc": "كتالوج سكيلات Codex الرسمي من OpenAI.",
+      "en": "The official skills catalog for Codex from OpenAI.",
       "added": "2026-12-10",
       "source": "github"
     },
@@ -1105,8 +1105,8 @@
       "plat": "both",
       "stars": "43.1k",
       "upd": "2026-12-10",
-      "desc": "The open agent skills tool - npx skills",
-      "en": "The open agent skills tool - npx skills",
+      "desc": "أداة سطر أوامر مفتوحة لتثبيت سكيلات الـ agents: npx skills.",
+      "en": "An open CLI for installing agent skills: npx skills.",
       "added": "2026-12-10",
       "source": "github"
     },
@@ -1119,8 +1119,8 @@
       "plat": "both",
       "stars": "123.2k",
       "upd": "2026-12-09",
-      "desc": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
-      "en": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
+      "desc": "مكتبة بتخلّي الـ agents تتحكم في المتصفح وتنفّذ مهام على مواقع حقيقية.",
+      "en": "A library that lets AI agents control a browser and complete tasks on real websites.",
       "added": "2026-12-10",
       "source": "github"
     },
@@ -1133,8 +1133,8 @@
       "plat": "both",
       "stars": "92.7k",
       "upd": "2026-12-10",
-      "desc": "Model Context Protocol Reference Servers",
-      "en": "Model Context Protocol Reference Servers",
+      "desc": "السيرفرات المرجعية الرسمية لبروتوكول MCP: ملفات وGit وبحث وغيرها، كأمثلة تبني عليها.",
+      "en": "The official reference servers for the Model Context Protocol (files, Git, search and more) to build on.",
       "added": "2026-12-10",
       "source": "github"
     },
@@ -1147,8 +1147,8 @@
       "plat": "both",
       "stars": "36.6k",
       "upd": "2026-12-09",
-      "desc": "open-source coding agent",
-      "en": "open-source coding agent",
+      "desc": "مساعد كود مفتوح المصدر جوّه VS Code وJetBrains، وتقدر توصّله بأي موديل.",
+      "en": "An open-source coding assistant inside VS Code and JetBrains that works with any model.",
       "added": "2026-12-10",
       "source": "github"
     },
@@ -1161,8 +1161,8 @@
       "plat": "both",
       "stars": "72.2k",
       "upd": "2026-12-10",
-      "desc": "Autonomous coding agent as an SDK, IDE extension, or CLI assistant.",
-      "en": "Autonomous coding agent as an SDK, IDE extension, or CLI assistant.",
+      "desc": "وكيل كود مستقل بيشتغل كإضافة في المحرر أو من سطر الأوامر أو كـ SDK.",
+      "en": "An autonomous coding agent available as an editor extension, a CLI or an SDK.",
       "added": "2026-12-10",
       "source": "github"
     },
@@ -1175,8 +1175,8 @@
       "plat": "both",
       "stars": "95.3k",
       "upd": "2026-12-10",
-      "desc": "🙌 OpenHands: AI-Driven Development",
-      "en": "🙌 OpenHands: AI-Driven Development",
+      "desc": "منصة مفتوحة المصدر لوكلاء بيكتبوا الكود ويشغّلوه ويصلّحوه بنفسهم.",
+      "en": "An open-source platform for agents that write, run and fix code on their own.",
       "added": "2026-12-10",
       "source": "github"
     }
@@ -1283,7 +1283,7 @@
       "id": 3,
       "cat": "audit",
       "catAr": "مراجعة UX",
-      "catEn": "UX Audit",
+      "catEn": "UX audit",
       "title": "مراجعة إتاحة لصفحة",
       "titleEn": "Accessibility audit for a page",
       "text": "اعمل مراجعة إتاحة للصفحة [URL أو سكرين شوت] على WCAG 2.2 AA. اعمل جدول: المشكلة، المعيار المتأثر، الخطورة (عالية/متوسطة/بسيطة)، والإصلاح المقترح. افصل اللي اتأكدت منه عن اللي محتاج اختبار يدوي بالكيبورد أو screen reader.",
@@ -1293,7 +1293,7 @@
       "id": 4,
       "cat": "audit",
       "catAr": "مراجعة UX",
-      "catEn": "UX Audit",
+      "catEn": "UX audit",
       "title": "نقد تصميم بقواعد التقييم",
       "titleEn": "Design critique with heuristics",
       "text": "نقد التصميم ده [سكرين شوت أو لينك] على قواعد نيلسن للتقييم. لكل قاعدة اكتب: ملتزم / فيه مشكلة / مش مرتبط، ومع كل مشكلة مثال من الشاشة نفسها وتعديل واحد. ابدأ بأهم 3 مشاكل تأثيرها كبير على المستخدم.",
@@ -1302,8 +1302,8 @@
     {
       "id": 5,
       "cat": "content",
-      "catAr": "نصوص واجهة",
-      "catEn": "UX Content",
+      "catAr": "كتابة UX",
+      "catEn": "UX writing",
       "title": "تحسين رسالة خطأ",
       "titleEn": "Improve an error message",
       "text": "اكتب رسالة الخطأ دي من جديد: \"[النص الحالي]\". الموقف: [إيه اللي حصل]. الجمهور: [مين المستخدم]. الرسالة لازم تقول إيه اللي حصل، وليه (لو معروف)، وإيه اللي يعمله بعد كده، بنبرة [هادية / مباشرة] ومن غير لوم للمستخدم. اديني 3 صياغات قصيرة.",
@@ -1312,8 +1312,8 @@
     {
       "id": 6,
       "cat": "content",
-      "catAr": "نصوص واجهة",
-      "catEn": "UX Content",
+      "catAr": "كتابة UX",
+      "catEn": "UX writing",
       "title": "نصوص واجهة لرحلة كاملة",
       "titleEn": "Microcopy for a full flow",
       "text": "اكتب نصوص الواجهة لرحلة [اسم الرحلة] بالخطوات دي: [قايمة الشاشات]. لكل شاشة: العنوان، النص المساعد، نص الزرار، ورسالة الخطأ وحالة الـ empty state لو موجودة. نبرة الصوت: [وصف النبرة]. اللغة: [عربي / إنجليزي]. استخدم نفس المصطلحات في كل الشاشات.",
@@ -1342,7 +1342,7 @@
     {
       "id": 9,
       "cat": "business",
-      "catAr": "أعمال",
+      "catAr": "منتج وبيزنس",
       "catEn": "Business",
       "title": "positioning لمنتج",
       "titleEn": "Product positioning",
@@ -1352,7 +1352,7 @@
     {
       "id": 10,
       "cat": "business",
-      "catAr": "أعمال",
+      "catAr": "منتج وبيزنس",
       "catEn": "Business",
       "title": "هيكل عرض تقديمي",
       "titleEn": "Presentation outline",
@@ -1362,8 +1362,8 @@
     {
       "id": 11,
       "cat": "tokens",
-      "catAr": "توفير Tokens",
-      "catEn": "Token savings",
+      "catAr": "توفير التوكنز",
+      "catEn": "Token saving",
       "title": "ردود مختصرة",
       "titleEn": "Short answers",
       "text": "من هنا ورايح رد باختصار: اكتب الإجابة في أقل عدد جمل ممكن، من غير مقدمات أو تكرار للسؤال. لو محتاج تفاصيل هسألك. لو الموضوع فيه كود، اكتب الجزء اللي اتغير بس مش الملف كله.",
@@ -1372,8 +1372,8 @@
     {
       "id": 12,
       "cat": "tokens",
-      "catAr": "توفير Tokens",
-      "catEn": "Token savings",
+      "catAr": "توفير التوكنز",
+      "catEn": "Token saving",
       "title": "ملخص قبل ما نكمل",
       "titleEn": "Summary before we continue",
       "text": "لخّص المحادثة دي في نقط قصيرة: القرارات اللي اتاخدت، اللي لسه مفتوح، والخطوة الجاية. هبدأ بيه محادثة جديدة، فاكتب بس اللي محتاجه عشان نكمل من غير ما نرجع للتفاصيل القديمة.",
@@ -1382,8 +1382,8 @@
     {
       "id": 13,
       "cat": "spec",
-      "catAr": "مواصفات ومهام",
-      "catEn": "Spec & tasks",
+      "catAr": "مواصفات",
+      "catEn": "Specs",
       "title": "كتابة spec قبل الكود",
       "titleEn": "Write a spec before code",
       "text": "قبل ما تكتب أي كود، اكتب spec للميزة [الاسم]: الهدف، المستخدم، الحالات الأساسية والحالات الحدّية، اللي مش داخل في النطاق، وطريقة نعرف إنها اشتغلت. اسألني عن أي افتراض مش متأكد منه وانتظر ردي قبل ما تكمل.",
@@ -1392,8 +1392,8 @@
     {
       "id": 14,
       "cat": "spec",
-      "catAr": "مواصفات ومهام",
-      "catEn": "Spec & tasks",
+      "catAr": "مواصفات",
+      "catEn": "Specs",
       "title": "تقسيم spec لمهام",
       "titleEn": "Split a spec into tasks",
       "text": "خد الـ spec ده [الصقه] وقسّمه لمهام صغيرة، كل مهمة تتنفذ وتتراجع لوحدها. لكل مهمة: الاسم، اللي بتعتمد عليه، معيار إنها خلصت، وأكبر خطر فيها. رتبها بحيث أول مهمة تديني حاجة أقدر أجربها.",
@@ -1402,8 +1402,8 @@
     {
       "id": "gta-loading",
       "cat": "trend",
-      "catAr": "تريندات الصور والموشن",
-      "catEn": "Image & motion trends",
+      "catAr": "ترند",
+      "catEn": "Trends",
       "title": "شاشة تحميل GTA 6",
       "titleEn": "GTA 6 loading screen",
       "text": "لقطة سينمائية بأسلوب شاشة تحميل جاتا: مدينة ساحلية وقت الغروب، شخصية واقفة وضهرها للكاميرا في المقدمة، إضاءة دافية، تفاصيل عالية، تكوين واسع بأفق منخفض، وألوان مشبعة. من غير أي كتابة أو لوجو.",
@@ -1418,8 +1418,8 @@
     {
       "id": "snow-panel",
       "cat": "trend",
-      "catAr": "تريندات الصور والموشن",
-      "catEn": "Image & motion trends",
+      "catAr": "ترند",
+      "catEn": "Trends",
       "title": "تريند التلج بتلات لوحات",
       "titleEn": "AI snow three-panel",
       "text": "تلات لوحات جنب بعض لنفس الشخص في نفس المكان: الأولى قبل التلج، والتانية والتلج بينزل، والتالتة بعد ما التلج غطى كل حاجة. نفس الكادر ونفس الإضاءة في التلاتة، والفرق في طبقة التلج بس.",
@@ -1434,8 +1434,8 @@
     {
       "id": "y2k-digicam",
       "cat": "trend",
-      "catAr": "تريندات الصور والموشن",
-      "catEn": "Image & motion trends",
+      "catAr": "ترند",
+      "catEn": "Trends",
       "title": "فلاش الديجيكام",
       "titleEn": "Y2K digicam flash",
       "text": "صورة بفلاش كاميرا ديجيتال قديمة: فلاش قوي مباشر، ظل حاد على الحيطة ورا الشخص، حبيبات واضحة، حواف ناعمة، ألوان باردة، ولبس وأكسسوارات من أول الألفينات.",
@@ -1450,8 +1450,8 @@
     {
       "id": "old-money",
       "cat": "trend",
-      "catAr": "تريندات الصور والموشن",
-      "catEn": "Image & motion trends",
+      "catAr": "ترند",
+      "catEn": "Trends",
       "title": "أسلوب Old money",
       "titleEn": "Old money portrait",
       "text": "بورتريه بأسلوب old money: هدوم كتان بألوان محايدة، إضاءة نهار طبيعية، خلفية كلاسيكية هادية، ألوان بيج وكحلي، وتفاصيل غنية من غير لمعة.",
@@ -1466,8 +1466,8 @@
     {
       "id": "paparazzi",
       "cat": "trend",
-      "catAr": "تريندات الصور والموشن",
-      "catEn": "Image & motion trends",
+      "catAr": "ترند",
+      "catEn": "Trends",
       "title": "لقطة باباراتزي",
       "titleEn": "Paparazzi shot",
       "text": "لقطة باباراتزي: الكاميرا بعيدة، فلاش قوي جاي من بره الكادر، حركة خفيفة في الصورة، حبيبات، الشخص بيبص بعيد عن الكاميرا، وخلفية مدينة بالليل.",
@@ -1482,8 +1482,8 @@
     {
       "id": "zodiac",
       "cat": "trend",
-      "catAr": "تريندات الصور والموشن",
-      "catEn": "Image & motion trends",
+      "catAr": "ترند",
+      "catEn": "Trends",
       "title": "عيد ميلاد برجك",
       "titleEn": "Zodiac birthday",
       "text": "بوستر عيد ميلاد بأسلوب الأبراج: الشخص في النص، حواليه رموز برجه، سماء نجوم، وهج ذهبي خفيف، وتاريخ الميلاد مكتوب بخط رفيع تحت.",
@@ -1498,8 +1498,8 @@
     {
       "id": "newyear27",
       "cat": "trend",
-      "catAr": "تريندات الصور والموشن",
-      "catEn": "Image & motion trends",
+      "catAr": "ترند",
+      "catEn": "Trends",
       "title": "استقبال 2027",
       "titleEn": "New Year 2027",
       "text": "صورة ليلة رأس السنة: الشخص واقف في شارع مليان أضواء، ساعة قرب نص الليل، حركة خفيفة في الأضواء حواليه، وإحساس بداية جديدة.",
@@ -1514,8 +1514,8 @@
     {
       "id": "nanobanana-selfie",
       "cat": "trend",
-      "catAr": "تريندات الصور والموشن",
-      "catEn": "Image & motion trends",
+      "catAr": "ترند",
+      "catEn": "Trends",
       "title": "سيلفي نانو بنانا",
       "titleEn": "Nano Banana selfie",
       "text": "سيلفي بالموبايل بإضاءة طبيعية: تفاصيل بشرة حقيقية، خلفية عادية من البيت أو الشارع، من غير فلتر ظاهر، والكاميرا قريبة شوية وبزاوية خفيفة.",
@@ -1530,8 +1530,8 @@
     {
       "id": "last-wave",
       "cat": "trend",
-      "catAr": "تريندات الصور والموشن",
-      "catEn": "Image & motion trends",
+      "catAr": "ترند",
+      "catEn": "Trends",
       "title": "بوسة الموجة الأخيرة",
       "titleEn": "The Last Wave kiss",
       "text": "فيديو سلو موشن: اتنين بيبوسوا والبحر العالي وراهم، الموجة بتقرب ببطء، رزاز في الهوا، إضاءة غروب، كاميرا ثابتة، خمس ثواني.",
@@ -1546,8 +1546,8 @@
     {
       "id": "brainrot",
       "cat": "trend",
-      "catAr": "تريندات الصور والموشن",
-      "catEn": "Image & motion trends",
+      "catAr": "ترند",
+      "catEn": "Trends",
       "title": "Italian brainrot",
       "titleEn": "Italian brainrot",
       "text": "فيديو قصير بأسلوب Italian brainrot: شخصيات 3D غريبة بترقص، إيقاع سريع، ألوان صارخة، قطع كل ثانية، وتعليق صوتي مضحك.",
@@ -1562,8 +1562,8 @@
     {
       "id": "talking-objects",
       "cat": "trend",
-      "catAr": "تريندات الصور والموشن",
-      "catEn": "Image & motion trends",
+      "catAr": "ترند",
+      "catEn": "Trends",
       "title": "أشياء بتتكلم",
       "titleEn": "AI talking objects",
       "text": "فيديو لأداة مكتب عادية، كوباية أو قلم، بقت بتتكلم: وش بسيط، حركة شفايف مظبوطة على الكلام، إضاءة مكتب، كادر ثابت، أربع ثواني.",
@@ -1578,8 +1578,8 @@
     {
       "id": "fashion-runway",
       "cat": "trend",
-      "catAr": "تريندات الصور والموشن",
-      "catEn": "Image & motion trends",
+      "catAr": "ترند",
+      "catEn": "Trends",
       "title": "رانواي موضة",
       "titleEn": "AI fashion runway",
       "text": "فيديو رانواي: موديل بيمشي على منصة بإضاءة مسرحية، الكاميرا بتتابعه، الهدوم بتتحرك مع المشية، خلفية معزولة، ست ثواني.",
@@ -1594,8 +1594,8 @@
     {
       "id": "claymation",
       "cat": "trend",
-      "catAr": "تريندات الصور والموشن",
-      "catEn": "Image & motion trends",
+      "catAr": "ترند",
+      "catEn": "Trends",
       "title": "كلايموشن",
       "titleEn": "Claymation",
       "text": "أنيميشن طيني: الشخصية معمولة من عجين، الحركة على 12 إطار في الثانية، خلفية مصغرة، إضاءة استوديو دافية، خمس ثواني.",
@@ -1610,8 +1610,8 @@
     {
       "id": "pixar-portrait",
       "cat": "trend",
-      "catAr": "تريندات الصور والموشن",
-      "catEn": "Image & motion trends",
+      "catAr": "ترند",
+      "catEn": "Trends",
       "title": "بورتريه بيكسار",
       "titleEn": "Pixar-style portrait",
       "text": "بورتريه بأسلوب بيكسار: عيون كبيرة، رأس أكبر من الطبيعي شوية، إضاءة ناعمة، خلفية بسيطة، تفاصيل عالية في الشعر.",
@@ -1892,12 +1892,12 @@
     },
     {
       "id": "tokens",
-      "ar": "توفر توكنز",
+      "ar": "توفير التوكنز",
       "en": "Token saving"
     },
     {
       "id": "business",
-      "ar": "شغل ومنتج",
+      "ar": "منتج وبيزنس",
       "en": "Business"
     },
     {
@@ -2653,7 +2653,7 @@
     },
     {
       "id": "audio",
-      "ar": "صوت ومزيكا",
+      "ar": "صوت وموسيقى",
       "en": "Audio & music"
     },
     {
@@ -2668,8 +2668,8 @@
     },
     {
       "id": "agentic",
-      "ar": "أدوات بالوكلاء",
-      "en": "Agentic tools"
+      "ar": "وكلاء ومساعدين AI",
+      "en": "AI agents & assistants"
     },
     {
       "id": "research",
@@ -2683,7 +2683,7 @@
     },
     {
       "id": "platform",
-      "ar": "منصات موديلات",
+      "ar": "منصات تشغيل الموديلات",
       "en": "Model platforms"
     },
     {
@@ -2738,7 +2738,7 @@
     },
     {
       "id": "security",
-      "ar": "أمن سيبراني",
+      "ar": "الأمن السيبراني",
       "en": "Cybersecurity"
     },
     {
@@ -2862,7 +2862,7 @@
       "name": "v0 (Vercel)",
       "field": "design",
       "pricing": "freemium",
-      "pn": "Free $0؛ خطط $30 و$90 و$100/شهر",
+      "pn": "مجاني ($0)؛ خطط $30 و$90 و$100/شهر",
       "pnEn": "Free $0; plans at $30, $90 and $100/mo",
       "good": "واجهات React جاهزة من وصف",
       "goodEn": "Production React interfaces from a description",
@@ -2886,7 +2886,7 @@
       "name": "Adobe Creative Cloud",
       "field": "graphic",
       "pricing": "paid",
-      "pn": "بريطانيا: كل التطبيقات £66.49/شهر، وتطبيق واحد من £21.98/شهر (شامل الضريبة، سنوي مدفوع شهرياً)",
+      "pn": "بريطانيا: كل التطبيقات £66.49/شهر، وتطبيق واحد من £21.98/شهر (شامل الضريبة، سنوي مدفوع شهريًا)",
       "pnEn": "UK: all apps £66.49/mo; a single app from £21.98/mo (incl. VAT, annual billed monthly)",
       "good": "Photoshop وIllustrator وAfter Effects في باقة واحدة، وهي أساس شغل الجرافيك والموشن.",
       "goodEn": "Photoshop, Illustrator and After Effects in one subscription; the backbone of graphics and motion work.",
@@ -2898,7 +2898,7 @@
       "name": "Affinity",
       "field": "graphic",
       "pricing": "free",
-      "pn": "مجاني للأفراد (بعد ما بقى من Canva)",
+      "pn": "مجاني للأفراد (بعد ما بقى تبع Canva)",
       "pnEn": "Free for individuals (now part of Canva)",
       "good": "بديل كامل لـPhotoshop وIllustrator بدون اشتراك",
       "goodEn": "A full Photoshop/Illustrator alternative with no subscription",
@@ -2922,7 +2922,7 @@
       "name": "Krea",
       "field": "graphic",
       "pricing": "freemium",
-      "pn": "Free $0؛ من $5/شهر",
+      "pn": "مجاني ($0)؛ من $5/شهر",
       "pnEn": "Free $0; from $5/mo",
       "good": "صور وفيديو في مكان واحد بواجهة مباشرة",
       "goodEn": "Images and video in one place with live preview",
@@ -2970,7 +2970,7 @@
       "name": "Recraft",
       "field": "graphic",
       "pricing": "freemium",
-      "pn": "Free (الصور مش للاستخدام التجاري)؛ خطط مدفوعة للملكية",
+      "pn": "مجاني (الصور مش للاستخدام التجاري)؛ خطط مدفوعة للملكية",
       "pnEn": "Free (images not licensed for commercial use); paid plans for ownership",
       "good": "فيكتور وأيقونات وأصول متجهة",
       "goodEn": "Vectors, icons and brand-consistent assets",
@@ -2982,7 +2982,7 @@
       "name": "Jitter",
       "field": "animation",
       "pricing": "freemium",
-      "pn": "Free؛ خطط مدفوعة للتصدير HD",
+      "pn": "مجاني؛ خطط مدفوعة للتصدير HD",
       "pnEn": "Free; paid plans for HD export",
       "good": "موشن بسيط للواجهات في دقايق",
       "goodEn": "Quick UI motion in minutes",
@@ -2994,7 +2994,7 @@
       "name": "LottieFiles",
       "field": "animation",
       "pricing": "freemium",
-      "pn": "Free؛ خطط $19.99 و$24.99/شهر",
+      "pn": "مجاني؛ خطط $19.99 و$24.99/شهر",
       "pnEn": "Free; plans at $19.99 and $24.99/mo",
       "good": "ملفات Lottie ومكتبة أنيميشن جاهزة",
       "goodEn": "Lottie files and a ready animation library",
@@ -3006,7 +3006,7 @@
       "name": "Rive",
       "field": "animation",
       "pricing": "freemium",
-      "pn": "Free مع splash؛ $9/مقعد/شهر",
+      "pn": "مجاني مع شاشة بداية Rive؛ $9/مقعد/شهر",
       "pnEn": "Free with splash; $9/seat/mo",
       "good": "أنيميشن تفاعلي شغال على موبايل وويب",
       "goodEn": "Interactive animation that runs on mobile and web",
@@ -3018,7 +3018,7 @@
       "name": "Runway",
       "field": "video",
       "pricing": "freemium",
-      "pn": "Free forever؛ $12–15/شهر",
+      "pn": "مجاني دايمًا؛ $12–15/شهر",
       "pnEn": "Free forever; $12–15/mo",
       "good": "فيديو توليدي وتحرير بالـAI",
       "goodEn": "Generative video and AI editing",
@@ -3030,9 +3030,9 @@
       "name": "CapCut",
       "field": "video",
       "pricing": "freemium",
-      "pn": "مجاني أساساً مع مميزات مدفوعة",
+      "pn": "مجاني أساسًا مع مميزات مدفوعة",
       "pnEn": "Mostly free with paid extras",
-      "good": "مونتاج سريع للموبايز والسوشيال",
+      "good": "مونتاج سريع للموبايل والسوشيال",
       "goodEn": "Fast edits for mobile and social",
       "link": "https://www.capcut.com/",
       "verified": "2026-12-09"
@@ -3042,7 +3042,7 @@
       "name": "HeyGen",
       "field": "video",
       "pricing": "freemium",
-      "pn": "Free؛ $29/شهر",
+      "pn": "مجاني؛ $29/شهر",
       "pnEn": "Free; $29/mo",
       "good": "أفاتار ناطق وفيديو تعريفي",
       "goodEn": "Talking avatars and explainer video",
@@ -3054,7 +3054,7 @@
       "name": "OpusClip",
       "field": "video",
       "pricing": "freemium",
-      "pn": "Free؛ $15/شهر",
+      "pn": "مجاني؛ $15/شهر",
       "pnEn": "Free; $15/mo",
       "good": "قص فيديو طويل لكليبات قصيرة",
       "goodEn": "Cut long video into short clips",
@@ -3066,7 +3066,7 @@
       "name": "Synthesia",
       "field": "video",
       "pricing": "freemium",
-      "pn": "Free 10 دقايق/شهر؛ من $9–19/شهر",
+      "pn": "مجاني 10 دقايق/شهر؛ من $9–19/شهر",
       "pnEn": "Free 10 min/mo; from $9–19/mo",
       "good": "فيديو تدريبي بأفاتار بدون كاميرا",
       "goodEn": "Training video with an avatar and no camera",
@@ -3078,7 +3078,7 @@
       "name": "ElevenLabs",
       "field": "audio",
       "pricing": "freemium",
-      "pn": "Free؛ من $6/شهر بعد أول شهر",
+      "pn": "مجاني؛ من $6/شهر بعد أول شهر",
       "pnEn": "Free; from $6/mo after the first month",
       "good": "تعليق صوتي عربي وإنجليزي طبيعي",
       "goodEn": "Natural Arabic and English voiceover",
@@ -3090,7 +3090,7 @@
       "name": "Descript",
       "field": "audio",
       "pricing": "freemium",
-      "pn": "Free؛ $16 و$24/شهر",
+      "pn": "مجاني؛ $16 و$24/شهر",
       "pnEn": "Free; $16 and $24/mo",
       "good": "تحرير صوت وفيديو بتعديل النص",
       "goodEn": "Edit audio and video by editing the transcript",
@@ -3102,7 +3102,7 @@
       "name": "Suno",
       "field": "audio",
       "pricing": "freemium",
-      "pn": "Free؛ $8/شهر",
+      "pn": "مجاني؛ $8/شهر",
       "pnEn": "Free; $8/mo",
       "good": "أغاني كاملة بكلمات وغنا",
       "goodEn": "Full songs with lyrics and vocals",
@@ -3126,7 +3126,7 @@
       "name": "Grammarly",
       "field": "writing",
       "pricing": "freemium",
-      "pn": "Free؛ Pro $12/شهر",
+      "pn": "مجاني؛ Pro $12/شهر",
       "pnEn": "Free; Pro $12/mo",
       "good": "تصحيح وتحسين الكتابة الإنجليزية",
       "goodEn": "Correcting and improving English writing",
@@ -3198,7 +3198,7 @@
       "name": "Windsurf",
       "field": "coding",
       "pricing": "freemium",
-      "pn": "Free؛ $20/شهر؛ $80/شهر للفرق",
+      "pn": "مجاني؛ $20/شهر؛ $80/شهر للفرق",
       "pnEn": "Free; $20/mo; $80/mo for teams",
       "good": "محرر كود بوكيل شغال في الخلفية",
       "goodEn": "An editor with an agent working alongside you",
@@ -3210,7 +3210,7 @@
       "name": "Claude",
       "field": "agentic",
       "pricing": "freemium",
-      "pn": "Free؛ Pro $17/شهر سنوي ($20 شهري)",
+      "pn": "مجاني؛ Pro $17/شهر سنوي ($20 شهري)",
       "pnEn": "Free; Pro $17/mo annual ($20 monthly)",
       "good": "مساعد قوي للكتابة والكود والتحليل",
       "goodEn": "Strong writing, coding and analysis assistant",
@@ -3222,7 +3222,7 @@
       "name": "ChatGPT",
       "field": "agentic",
       "pricing": "freemium",
-      "pn": "Free؛ خطط Plus وPro مدفوعة",
+      "pn": "مجاني؛ خطط Plus وPro مدفوعة",
       "pnEn": "Free; paid Plus and Pro plans",
       "good": "مساعد عام للكتابة والصور والبحث",
       "goodEn": "General assistant for writing, images and search",
@@ -3246,7 +3246,7 @@
       "name": "CrewAI",
       "field": "agentic",
       "pricing": "freemium",
-      "pn": "مفتوح المصدر مجاناً، وفيه منصة مدفوعة",
+      "pn": "مفتوح المصدر مجانًا، وفيه منصة مدفوعة",
       "pnEn": "Open source and free, with a paid platform",
       "good": "فرق وكلاء بيتعاونوا على مهمة",
       "goodEn": "Teams of agents working a task together",
@@ -3282,7 +3282,7 @@
       "name": "Gemini",
       "field": "agentic",
       "pricing": "freemium",
-      "pn": "Free؛ AI Plus $4.99؛ Pro $19.99؛ Ultra $99.99–199.99/شهر",
+      "pn": "مجاني؛ AI Plus $4.99؛ Pro $19.99؛ Ultra $99.99–199.99/شهر",
       "pnEn": "Free; AI Plus $4.99; Pro $19.99; Ultra $99.99–199.99/mo",
       "good": "مساعد جوجل مربوط بـWorkspace",
       "goodEn": "Google's assistant tied into Workspace",
@@ -3294,7 +3294,7 @@
       "name": "Le Chat (Mistral)",
       "field": "agentic",
       "pricing": "freemium",
-      "pn": "Free؛ $14.99/شهر",
+      "pn": "مجاني؛ $14.99/شهر",
       "pnEn": "Free; $14.99/mo",
       "good": "مساعد أوروبي سريع مع API رخيص",
       "goodEn": "A fast European assistant with a cheap API",
@@ -3318,7 +3318,7 @@
       "name": "Make",
       "field": "automation",
       "pricing": "freemium",
-      "pn": "Free 1000 credits؛ من $12/شهر",
+      "pn": "مجاني بـ1000 رصيد؛ من $12/شهر",
       "pnEn": "Free 1,000 credits; from $12/mo",
       "good": "بناء سيناريوهات أتمتة بصرية",
       "goodEn": "Visual automation scenarios",
@@ -3342,7 +3342,7 @@
       "name": "Zapier",
       "field": "automation",
       "pricing": "freemium",
-      "pn": "Free؛ $19.99 و$69/شهر",
+      "pn": "مجاني؛ $19.99 و$69/شهر",
       "pnEn": "Free; $19.99 and $69/mo",
       "good": "ربط أكتر من 10 آلاف تطبيق",
       "goodEn": "Connect 10,000+ apps",
@@ -3354,7 +3354,7 @@
       "name": "Perplexity",
       "field": "research",
       "pricing": "freemium",
-      "pn": "Free؛ Pro حوالي $17/شهر سنوي",
+      "pn": "مجاني؛ Pro حوالي $17/شهر سنوي",
       "pnEn": "Free; Pro around $17/mo annual",
       "good": "بحث بمصادر وروابط لكل إجابة",
       "goodEn": "Search with sources cited for every answer",
@@ -3369,7 +3369,7 @@
       "pn": "مجاني بحساب جوجل",
       "pnEn": "Free with a Google account",
       "good": "تلخيص مستنداتك وملفاتك وسماعها",
-      "goodEn": "Summarise your own documents and hear them",
+      "goodEn": "Summarize your own documents and hear them",
       "link": "https://notebooklm.google/",
       "verified": "2026-12-09"
     },
@@ -3378,10 +3378,10 @@
       "name": "Notion",
       "field": "productivity",
       "pricing": "freemium",
-      "pn": "Free؛ $10/مقعد/شهر؛ Notion AI تجربة",
+      "pn": "مجاني؛ $10/مقعد/شهر؛ Notion AI تجربة",
       "pnEn": "Free; $10/seat/mo; Notion AI as a trial",
       "good": "تنظيم معرفة وفريق وويكي",
-      "goodEn": "Organise knowledge, teams and wikis",
+      "goodEn": "Organize knowledge, teams and wikis",
       "link": "https://www.notion.com/pricing",
       "verified": "2026-12-09"
     },
@@ -3390,7 +3390,7 @@
       "name": "Gamma",
       "field": "productivity",
       "pricing": "freemium",
-      "pn": "Free بـ400 credits للبدء",
+      "pn": "مجاني بـ400 رصيد للبدء",
       "pnEn": "Free with 400 starter credits",
       "good": "عرض تقديمي ومستند من نص",
       "goodEn": "Decks and docs from text",
@@ -3414,7 +3414,7 @@
       "name": "Otter.ai",
       "field": "meetings",
       "pricing": "freemium",
-      "pn": "Free؛ $8.49–16.99/شهر",
+      "pn": "مجاني؛ $8.49–16.99/شهر",
       "pnEn": "Free; $8.49–16.99/mo",
       "good": "تفريغ الاجتماعات بالإنجليزي",
       "goodEn": "Meeting transcription in English",
@@ -3426,7 +3426,7 @@
       "name": "Raycast",
       "field": "productivity",
       "pricing": "freemium",
-      "pn": "Free للاستخدام الشخصي؛ Pro للـAI",
+      "pn": "مجاني للاستخدام الشخصي؛ Pro للـAI",
       "pnEn": "Free for personal use; Pro for AI",
       "good": "لانشر سريع على الماك بوكلاء",
       "goodEn": "A fast launcher on the Mac with agents",
@@ -3536,7 +3536,7 @@
       "pricing": "free",
       "pn": "مفتوح المصدر ومجاني",
       "pnEn": "Open source and free",
-      "good": "أوامر بسيطة لتشغيل الموديلات محلياً",
+      "good": "أوامر بسيطة لتشغيل الموديلات محليًا",
       "goodEn": "One-command local models",
       "link": "https://ollama.com/",
       "verified": "2026-12-09"
@@ -3548,8 +3548,8 @@
       "pricing": "freemium",
       "pn": "مجاني/مدفوع",
       "pnEn": "Freemium",
-      "good": "وكيل يبني ويشغل تطبيقات.",
-      "goodEn": "Agent that builds and runs apps.",
+      "good": "وكيل بيبني التطبيقات ويشغلها",
+      "goodEn": "An agent that builds and runs apps",
       "link": "https://replit.com",
       "verified": "2026-12-10"
     },
@@ -4769,7 +4769,7 @@
   "workDomains": [
     {
       "id": "design",
-      "ar": "تصميم المنتج والواجهات",
+      "ar": "تصميم المنتجات والواجهات",
       "en": "Product & UI design",
       "icon": "design",
       "cats": [
@@ -4785,7 +4785,7 @@
     },
     {
       "id": "dev",
-      "ar": "تطوير وبرمجة",
+      "ar": "تطوير البرمجيات",
       "en": "Software development",
       "icon": "code",
       "cats": [
@@ -4803,7 +4803,7 @@
     },
     {
       "id": "local",
-      "ar": "هندسة AI وموديلات محلية",
+      "ar": "هندسة AI والموديلات المحلية",
       "en": "AI engineering & local LLMs",
       "icon": "chip",
       "cats": [
@@ -4820,7 +4820,7 @@
     },
     {
       "id": "quality",
-      "ar": "جودة واختبار وإتاحة",
+      "ar": "الجودة والاختبار والإتاحة",
       "en": "QA, testing & accessibility",
       "icon": "check",
       "cats": [
@@ -4835,7 +4835,7 @@
     },
     {
       "id": "security",
-      "ar": "أمن سيبراني وIT",
+      "ar": "الأمن السيبراني وتقنية المعلومات",
       "en": "Cybersecurity & IT",
       "icon": "shield",
       "cats": [],
@@ -4848,7 +4848,7 @@
     },
     {
       "id": "data",
-      "ar": "بيانات وتحليلات",
+      "ar": "البيانات والتحليلات",
       "en": "Data & analytics",
       "icon": "chart",
       "cats": [],
@@ -4861,7 +4861,7 @@
     },
     {
       "id": "research",
-      "ar": "بحث المستخدمين وCX",
+      "ar": "أبحاث المستخدمين وتجربة العملاء",
       "en": "User research & CX",
       "icon": "search",
       "cats": [
@@ -4877,7 +4877,7 @@
     },
     {
       "id": "product",
-      "ar": "إدارة منتج ومشاريع",
+      "ar": "إدارة المنتجات والمشاريع",
       "en": "Product & project management",
       "icon": "clipboard",
       "cats": [
@@ -4894,7 +4894,7 @@
     },
     {
       "id": "marketing",
-      "ar": "تسويق ونمو",
+      "ar": "التسويق والنمو",
       "en": "Marketing & growth",
       "icon": "megaphone",
       "cats": [
@@ -4910,7 +4910,7 @@
     },
     {
       "id": "sales",
-      "ar": "مبيعات وCRM",
+      "ar": "المبيعات وإدارة العملاء",
       "en": "Sales & CRM",
       "icon": "trending",
       "cats": [],
@@ -4936,7 +4936,7 @@
     },
     {
       "id": "media",
-      "ar": "جرافيك وفيديو وصوت",
+      "ar": "الجرافيك والفيديو والصوت",
       "en": "Graphics, video & audio",
       "icon": "image",
       "cats": [
@@ -4953,7 +4953,7 @@
     },
     {
       "id": "writing",
-      "ar": "كتابة وترجمة ونشر",
+      "ar": "الكتابة والترجمة والنشر",
       "en": "Writing, translation & publishing",
       "icon": "pen",
       "cats": [
@@ -4969,7 +4969,7 @@
     },
     {
       "id": "3d",
-      "ar": "3D وعمارة",
+      "ar": "الـ3D والعمارة",
       "en": "3D & architecture",
       "icon": "cube",
       "cats": [],
@@ -4980,7 +4980,7 @@
     },
     {
       "id": "operations",
-      "ar": "عمليات وأتمتة",
+      "ar": "العمليات والأتمتة",
       "en": "Operations & automation",
       "icon": "flash",
       "cats": [
@@ -4996,7 +4996,7 @@
     },
     {
       "id": "office",
-      "ar": "إنتاجية واجتماعات",
+      "ar": "الإنتاجية والاجتماعات",
       "en": "Productivity & meetings",
       "icon": "briefcase",
       "cats": [],
@@ -5011,7 +5011,7 @@
     },
     {
       "id": "hr",
-      "ar": "موارد بشرية وتوظيف",
+      "ar": "الموارد البشرية والتوظيف",
       "en": "HR & recruiting",
       "icon": "people",
       "cats": [],
@@ -5024,7 +5024,7 @@
     },
     {
       "id": "finance",
-      "ar": "مالية ومحاسبة",
+      "ar": "المالية والمحاسبة",
       "en": "Finance & accounting",
       "icon": "cash",
       "cats": [],
@@ -5037,7 +5037,7 @@
     },
     {
       "id": "legal",
-      "ar": "قانوني وامتثال",
+      "ar": "القانون والامتثال",
       "en": "Legal & compliance",
       "icon": "scale",
       "cats": [],
@@ -5050,7 +5050,7 @@
     },
     {
       "id": "education",
-      "ar": "تعليم وتدريب",
+      "ar": "التعليم والتدريب",
       "en": "Education & training",
       "icon": "school",
       "cats": [],
@@ -5063,7 +5063,7 @@
     },
     {
       "id": "health",
-      "ar": "رعاية صحية",
+      "ar": "الرعاية الصحية",
       "en": "Healthcare",
       "icon": "medkit",
       "cats": [],

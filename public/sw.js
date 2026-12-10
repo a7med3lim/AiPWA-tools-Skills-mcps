@@ -1,5 +1,5 @@
 /* Minimal safe service worker: static asset caching only, no runtime data caching. */
-const CACHE = 'ash-static-v3';
+const CACHE = 'ash-static-v4';
 const CORE = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png'];
 
 self.addEventListener('install', (event) => {

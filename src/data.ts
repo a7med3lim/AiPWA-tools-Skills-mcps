@@ -78,31 +78,51 @@ export function inDomainModel(_m: Model, domainId: string) {
   return domainId === 'all' || domainId === 'local';
 }
 
+type Unit = 'item'|'result'|'domain'|'tool'|'skill'|'prompt';
+const UNITS: Record<Unit, { ar: [string, string, string]; en: [string, string] }> = {
+  // ar: [singular (1, 11+), dual, plural (3-10)]
+  item:   { ar: ['عنصر', 'عنصرين', 'عناصر'], en: ['item', 'items'] },
+  result: { ar: ['نتيجة', 'نتيجتين', 'نتائج'], en: ['result', 'results'] },
+  domain: { ar: ['مجال', 'مجالين', 'مجالات'], en: ['domain', 'domains'] },
+  tool:   { ar: ['أداة', 'أداتين', 'أدوات'], en: ['tool', 'tools'] },
+  skill:  { ar: ['سكيل', 'سكيلين', 'سكيلات'], en: ['skill', 'skills'] },
+  prompt: { ar: ['برومبت', 'برومبتين', 'برومبتات'], en: ['prompt', 'prompts'] },
+};
+/** Count with a correctly inflected noun: Arabic number agreement, English singular/plural. */
+export function countLabel(n: number, unit: Unit, lang: Lang): string {
+  const u = UNITS[unit];
+  if (lang === 'en') return `${n} ${n === 1 ? u.en[0] : u.en[1]}`;
+  if (n === 1) return `${u.ar[0]} واحد${unit === 'result' || unit === 'tool' ? 'ة' : ''}`;
+  if (n === 2) return u.ar[1];
+  const mod = n % 100;
+  return `${n} ${mod >= 3 && mod <= 10 ? u.ar[2] : u.ar[0]}`;
+}
+
 export const UI = {
   ar: {
     app: 'أدوات AI', updated: 'آخر تحديث', search: 'ابحث...', all: 'الكل', domain: 'مجال الشغل',
     skills: 'السكيلات', workflows: 'وورك فلو', agents: 'الوكلاء', tools: 'الأدوات', local: 'موديلات محلية', prompts: 'البرومبتات',
     resources: 'الموارد', history: 'السجل', news: 'الأخبار', settings: 'الإعدادات',
     home: 'الرئيسية', notifications: 'الإشعارات', about: 'عني', updates: 'تحديثات البيانات', links: 'روابط',
-    favorites: 'المحفوظات', myFeed: 'حسب اهتمامي', explore: 'استكشف', myInterests: 'اهتماماتي',
+    favorites: 'المحفوظات', myFeed: 'حسب اهتماماتي', explore: 'استكشف', myInterests: 'اهتماماتي',
     pickInterests: 'اختار اهتماماتك', save: 'حفظ', clear: 'مسح', done: 'تم', details: 'التفاصيل',
-    noFavs: 'لسه مفيش محفوظات. احفظ أي عنصر في قائمة.',
-    kind: 'النوع', platform: 'المنصة', open: 'فتح', copy: 'نسخ', copied: 'اتنسخ', source: 'المصدر',
+    noFavs: 'لسه مفيش حاجة محفوظة. اضغط على علامة الحفظ جنب أي عنصر عشان تضيفه لقائمة.',
+    kind: 'النوع', platform: 'المنصة', open: 'فتح', copy: 'نسخ', copied: 'اتنسخ ✓', source: 'المصدر',
     noResults: 'مفيش نتائج.', historyNote: 'سجل التحديثات اليومية والإضافات الجديدة.', dailyAuto: 'تحديث يومي تلقائي',
     language: 'اللغة', theme: 'المظهر', dark: 'الوضع الداكن', light: 'فاتح', system: 'حسب النظام',
-    counts: 'الإحصائيات', verified: 'آخر تحقق', free: 'مجاني', paid: 'مدفوع', freemium: 'مجاني/مدفوع', trial: 'تجربة',
+    counts: 'الإحصائيات', verified: 'آخر تحقق', free: 'مجاني', paid: 'مدفوع', freemium: 'مجاني بحدود', trial: 'تجربة مجانية',
     cat: 'التصنيف', install: 'تثبيت/استخدام', stars: 'نجوم', date: 'التاريخ', view: 'النوع',
     top: 'مميز', latest: 'الأحدث', field: 'المجال', modelSize: 'الحجم', ram: 'RAM', ctx: 'السياق',
-    newsNote: 'آخر أخبار وأدوات AI من مصادر محددة (تحديث يومي).', safeLink: 'لينك غير آمن تم منعه', total: 'النتائج',
+    newsNote: 'آخر أخبار وأدوات AI من مصادر مختارة، وبتتحدث كل يوم.', safeLink: 'اتمنع اللينك لأنه مش آمن', total: 'النتائج',
     collections: 'القوائم', newList: 'قائمة جديدة', listName: 'اسم القائمة', color: 'اللون', icon: 'الأيقونة',
     addToList: 'حفظ في قائمة', savedTo: 'محفوظ في', create: 'إنشاء', cancel: 'إلغاء', edit: 'تعديل', delete: 'حذف',
-    allItems: 'كل العناصر', manageLists: 'إدارة القوائم', chooseLang: 'اختر اللغة',
-    today: 'اليوم', forYou: 'لك', discover: 'اكتشف', seeAll: 'عرض الكل',
+    allItems: 'كل العناصر', manageLists: 'إدارة القوائم', chooseLang: 'اختار اللغة',
+    today: 'اليوم', forYou: 'ليك', discover: 'اكتشف', seeAll: 'عرض الكل',
     browseDomains: 'تصفح حسب مجال الشغل', domains: 'مجالات', showAllDomains: 'كل المجالات', showFewer: 'عرض أقل',
     changeDomain: 'تغيير المجال', resetFilters: 'مسح الفلاتر', showMore: 'عرض المزيد', related: 'عناصر مشابهة',
     filters: 'فلترة', sort: 'الترتيب', pricing: 'السعر', layoutList: 'عرض كقائمة', layoutGrid: 'عرض كشبكة',
     newBadge: 'جديد', copyPrompt: 'نسخ البرومبت', share: 'مشاركة', items: 'عنصر', noResultsHint: 'جرّب كلمة تانية أو امسح الفلاتر.',
-    searchIn: 'ابحث في', toolFinder: 'مساعد اختيار الأداة', toolFinderSub: 'اختار مجالك وميزانيتك ونرشحلك',
+    searchIn: 'ابحث في', toolFinder: 'مساعد اختيار الأداة', toolFinderSub: 'اختار مجالك وميزانيتك ونرشّحلك أدوات',
   },
   en: {
     app: 'AI Tools', updated: 'Last updated', search: 'Search...', all: 'All', domain: 'Work domain',
@@ -111,14 +131,14 @@ export const UI = {
     home: 'Home', notifications: 'Notifications', about: 'About me', updates: 'Data updates', links: 'Links',
     favorites: 'Saved', myFeed: 'My feed', explore: 'Explore', myInterests: 'My interests',
     pickInterests: 'Pick your interests', save: 'Save', clear: 'Clear', done: 'Done', details: 'Details',
-    noFavs: 'No saved items yet. Save any item to a list.',
-    kind: 'Type', platform: 'Platform', open: 'Open', copy: 'Copy', copied: 'Copied', source: 'Source',
-    noResults: 'No results.', historyNote: 'Daily updates and newly added items.', dailyAuto: 'Daily auto update',
+    noFavs: 'Nothing saved yet. Tap the bookmark next to any item to add it to a list.',
+    kind: 'Type', platform: 'Platform', open: 'Open', copy: 'Copy', copied: 'Copied ✓', source: 'Source',
+    noResults: 'No results.', historyNote: 'Daily updates and newly added items.', dailyAuto: 'Daily automatic update',
     language: 'Language', theme: 'Theme', dark: 'Dark mode', light: 'Light', system: 'System',
-    counts: 'Counts', verified: 'Verified', free: 'Free', paid: 'Paid', freemium: 'Freemium', trial: 'Trial',
+    counts: 'Counts', verified: 'Verified', free: 'Free', paid: 'Paid', freemium: 'Freemium', trial: 'Free trial',
     cat: 'Category', install: 'Install/Use', stars: 'Stars', date: 'Date', view: 'Type',
     top: 'Top', latest: 'Latest', field: 'Field', modelSize: 'Size', ram: 'RAM', ctx: 'Context',
-    newsNote: 'Latest AI news/tools from selected sources (daily updates).', safeLink: 'Unsafe link blocked', total: 'Results',
+    newsNote: 'The latest AI news and tools from selected sources, updated daily.', safeLink: 'Unsafe link blocked', total: 'Results',
     collections: 'Lists', newList: 'New list', listName: 'List name', color: 'Color', icon: 'Icon',
     addToList: 'Save to list', savedTo: 'Saved to', create: 'Create', cancel: 'Cancel', edit: 'Edit', delete: 'Delete',
     allItems: 'All items', manageLists: 'Manage lists', chooseLang: 'Choose language',
@@ -127,6 +147,6 @@ export const UI = {
     changeDomain: 'Change domain', resetFilters: 'Clear filters', showMore: 'Show more', related: 'Related',
     filters: 'Filters', sort: 'Sort', pricing: 'Pricing', layoutList: 'List view', layoutGrid: 'Grid view',
     newBadge: 'New', copyPrompt: 'Copy prompt', share: 'Share', items: 'items', noResultsHint: 'Try another word or clear the filters.',
-    searchIn: 'Search in', toolFinder: 'Tool finder', toolFinderSub: 'Pick your domain and budget, get picks',
+    searchIn: 'Search in', toolFinder: 'Tool finder', toolFinderSub: 'Pick a domain and budget to get suggestions',
   }
 } as const;

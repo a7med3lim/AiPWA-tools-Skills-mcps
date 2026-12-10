@@ -1,22 +1,38 @@
 {
-  "name": "AI Tools",
+  "name": "AI Tools - أدوات AI",
   "short_name": "AI Tools",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#ffffff",
+  "background_color": "#f2f2f7",
+  "theme_color": "#f2f2f7",
   "description": "Discover AI tools, skills, workflows, agents, local LLMs, and prompts. Save lists, filter by interest, and browse in Arabic/English.",
   "icons": [
     {
       "src": "./icons/icon-192.png",
       "sizes": "192x192",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
     },
     {
       "src": "./icons/icon-512.png",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icons/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
     }
-  ]
+  ],
+  "lang": "ar",
+  "dir": "rtl"
 }

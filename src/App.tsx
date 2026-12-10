@@ -19,7 +19,7 @@ import {
   medkitOutline, gridOutline, listOutline, appsOutline
 } from 'ionicons/icons';
 import type { DataFile, Lang, Skill, Tool, Prompt, Model } from './data';
-import { UI, fmtDate, inDomainModel, inDomainPrompt, inDomainSkill, inDomainTool, pick, safeHttpUrl } from './data';
+import { UI, countLabel, fmtDate, inDomainModel, inDomainPrompt, inDomainSkill, inDomainTool, pick, safeHttpUrl } from './data';
 
 type ResType = 'skills' | 'workflows' | 'agents' | 'tools' | 'local' | 'prompts';
 type DetailItem =
@@ -242,7 +242,7 @@ function ResourceRow({ d, lang, data, saved, onSave, onOpen, hideSave }: {
   const t = UI[lang];
   let title = ''; let subtitle = ''; let desc = ''; let chip = ''; let metaBadge = ''; let isNew = false;
   if (d.kind === 'skill') { const s=d.item; const c=data.categories?.find(x=>x.id===s.cat); title=s.name; desc=pick(s.desc,s.en,lang); chip = s.kind==='workflow'?t.workflows:s.kind==='agent'?t.agents:t.skills; subtitle = `${pick(c?.ar,c?.en,lang)||s.cat}${s.plat?` · ${s.plat}`:''}`; metaBadge = s.stars ? `★ ${s.stars}` : ''; isNew = isRecent(s.added, data.meta?.lastUpdated); }
-  else if (d.kind === 'tool') { const it=d.item; isNew = isRecent(it.added, data.meta?.lastUpdated); const field=data.toolFields?.find(f=>f.id===it.field); title=it.name; subtitle=`${pick(field?.ar,field?.en,lang)||it.field}`; desc=pick(it.good,it.goodEn,lang); chip=t.tools; metaBadge = ({free:t.free, paid:t.paid, freemium:t.freemium, trial:t.trial, unknown:lang==='ar'?'السعر غير مؤكد':'Unconfirmed'} as Record<string,string>)[it.pricing] || it.pricing; }
+  else if (d.kind === 'tool') { const it=d.item; isNew = isRecent(it.added, data.meta?.lastUpdated); const field=data.toolFields?.find(f=>f.id===it.field); title=it.name; subtitle=`${pick(field?.ar,field?.en,lang)||it.field}`; desc=pick(it.good,it.goodEn,lang); chip=t.tools; metaBadge = ({free:t.free, paid:t.paid, freemium:t.freemium, trial:t.trial, unknown:lang==='ar'?'السعر مش مؤكد':'Price unconfirmed'} as Record<string,string>)[it.pricing] || it.pricing; }
   else if (d.kind === 'prompt') { const p=d.item; title=pick(p.title,p.titleEn,lang); subtitle=`${pick(p.catAr,p.catEn,lang)||p.cat}`; desc=pick(p.text,p.textEn,lang); chip=t.prompts; }
   else { const m=d.item; title=m.name; subtitle=`${m.maker||'LLM'}${m.params?` · ${m.params}`:''}`; desc=pick(m.good,m.goodEn,lang); chip=t.local; metaBadge = m.ram ? (pick(m.ram,m.ramEn,lang)||'') : ''; }
   const th = thumbFor(d);
@@ -408,9 +408,9 @@ function HomePage({ data, lang, onOpenLang, onOpenNotifs, unread, interests, isS
   const pricingOptions = [
     {v:'all', ar:'كل الأسعار', en:'All'},
     {v:'free', ar:'مجاني', en:'Free'},
-    {v:'freemium', ar:'فريميوم', en:'Freemium'},
+    {v:'freemium', ar:'مجاني بحدود', en:'Freemium'},
     {v:'paid', ar:'مدفوع', en:'Paid'},
-    {v:'trial', ar:'تجربة', en:'Trial'},
+    {v:'trial', ar:'تجربة مجانية', en:'Free trial'},
   ] as const;
 
   const domainCounts = useMemo(() => {
@@ -520,9 +520,7 @@ function HomePage({ data, lang, onOpenLang, onOpenNotifs, unread, interests, isS
               <div className="hero-apple-top">
                 <div>
                   <h2>{lang==='ar'?'كل أدوات AI لشغلك':'AI tools for every kind of work'}</h2>
-                  <p className="hero-sub">{lang==='ar'
-                    ? `${data.tools.length} أداة · ${data.skills.length} سكيل · ${data.prompts.length} برومبت · ${domains.length} مجال`
-                    : `${data.tools.length} tools · ${data.skills.length} skills · ${data.prompts.length} prompts · ${domains.length} domains`}</p>
+                  <p className="hero-sub">{[countLabel(data.tools.length,'tool',lang), countLabel(data.skills.length,'skill',lang), countLabel(data.prompts.length,'prompt',lang), countLabel(domains.length,'domain',lang)].join(' · ')}</p>
                 </div>
                 <button className="soft-icon-btn" onClick={()=>history.push('/interests')} aria-label={t.myInterests}><IonIcon icon={optionsOutline}/></button>
               </div>
@@ -540,7 +538,7 @@ function HomePage({ data, lang, onOpenLang, onOpenNotifs, unread, interests, isS
           {myMode && !hasInterests && (
             <div className="empty-card">
               <div className="empty-card-title">{t.pickInterests}</div>
-              <div className="muted">{lang==='ar' ? 'حدد المجالات وأنواع الموارد اللي تهمك عشان نجهزلك فيد مناسب.' : 'Select domains and resource types to personalize your feed.'}</div>
+              <div className="muted">{lang==='ar' ? 'اختار المجالات وأنواع المحتوى اللي تهمك، وإحنا نجهزلك صفحة على مقاسك.' : 'Choose the domains and content types you care about, and we will tailor a feed for you.'}</div>
               <IonButton expand="block" className="mt-12" onClick={()=>history.push('/interests')}>{t.pickInterests}</IonButton>
             </div>
           )}
@@ -564,7 +562,7 @@ function HomePage({ data, lang, onOpenLang, onOpenNotifs, unread, interests, isS
                   <div className="domain-banner-text">
                     <small>{t.domain}</small>
                     <strong>{pick(currentDomain.ar,currentDomain.en,lang)}</strong>
-                    <span className="muted small">{domainCounts[currentDomain.id] || 0} {t.items}</span>
+                    <span className="muted small">{countLabel(domainCounts[currentDomain.id] || 0, 'item', lang)}</span>
                   </div>
                   <button className="pill-btn" onClick={()=>setDomain('all')}>{t.changeDomain}</button>
                 </div>
@@ -572,7 +570,7 @@ function HomePage({ data, lang, onOpenLang, onOpenNotifs, unread, interests, isS
                 <>
                   <div className="section-head">
                     <span className="section-title">{t.browseDomains}</span>
-                    <span className="muted small">{domains.length} {t.domains}</span>
+                    <span className="muted small">{countLabel(domains.length, 'domain', lang)}</span>
                   </div>
                   <div className="domain-grid">
                     {domainList.map(d => (
@@ -580,7 +578,7 @@ function HomePage({ data, lang, onOpenLang, onOpenNotifs, unread, interests, isS
                         <DomainIcon id={d.id} />
                         <span className="domain-card-text">
                           <strong>{pick(d.ar,d.en,lang)}</strong>
-                          <small>{domainCounts[d.id] || 0} {t.items}</small>
+                          <small>{countLabel(domainCounts[d.id] || 0, 'item', lang)}</small>
                         </span>
                       </button>
                     ))}
@@ -621,7 +619,7 @@ function HomePage({ data, lang, onOpenLang, onOpenNotifs, unread, interests, isS
                     </div>
                   </div>
                   <div className="assistant-results">
-                    {!assistResults.length && <p className="muted">{lang==='ar'?'مفيش أدوات بالميزانية دي في المجال ده. جرّب ميزانية تانية.':'No tools at this budget in this domain. Try another budget.'}</p>}
+                    {!assistResults.length && <p className="muted">{lang==='ar'?'مفيش أدوات بالسعر ده في المجال ده. جرّب سعر تاني.':'No tools at this price in this domain. Try another price.'}</p>}
                     {assistResults.map(d => {
                       const k=itemKey(d); const it=d.item; const href=safeHttpUrl(it.link);
                       return (
@@ -655,7 +653,7 @@ function HomePage({ data, lang, onOpenLang, onOpenNotifs, unread, interests, isS
 
           {/* Results toolbar */}
           <div className="results-bar">
-            <span className="results-count">{total} {lang==='ar'?'نتيجة':'results'}</span>
+            <span className="results-count">{countLabel(total, 'result', lang)}</span>
             <div className="results-actions">
               {anyFilter && <button className="pill-btn ghost" onClick={resetAll}>{t.resetFilters}</button>}
               <button className={`square-btn ${showFilters||filtersOn?'on':''}`} onClick={()=>setShowFilters(v=>!v)} aria-label={t.filters} aria-expanded={showFilters} title={t.filters}>
@@ -746,7 +744,7 @@ function InterestsPage({ lang, onOpenLang, domains, interests, toggleDomain, tog
       <IonContent fullscreen>
         <IonHeader collapse="condense"><IonToolbar><IonTitle size="large">{t.myInterests}</IonTitle></IonToolbar></IonHeader>
         <div className="page-pad">
-          <p className="muted" style={{marginTop:4}}>{lang==='ar' ? 'اختار المجالات وأنواع الموارد اللي تهمك. هنستخدمها لتخصيص صفحة "لك".' : 'Choose the domains and resource types you care about. We use this to personalize your For You feed.'}</p>
+          <p className="muted" style={{marginTop:4}}>{lang==='ar' ? 'اختار المجالات وأنواع المحتوى اللي تهمك، وهنستخدمها عشان نجهزلك صفحة «ليك».' : 'Choose the domains and content types you care about. We use them to tailor your For you page.'}</p>
 
           <div className="section-head"><span className="section-title">{t.domain}</span></div>
           <IonList inset className="native-list">
