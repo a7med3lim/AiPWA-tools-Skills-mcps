@@ -6,13 +6,12 @@
     "historyEnabled": true,
     "counts": {
       "skills": 53,
-      "workflows": 9,
-      "agents": 22,
       "tools": 123,
       "prompts": 52,
       "models": 21,
-      "news": 30,
-      "domains": 21
+      "news": 54,
+      "workflows": 9,
+      "agents": 22
     }
   },
   "categories": [
@@ -2046,6 +2045,17 @@
       "summaryAr": "أنثروبيك تطلق Explore لمشاركة التطبيقات المصممة باستخدام Claude بين فرق العمل - اليوم السابع"
     },
     {
+      "id": "news-2026-12-10-aHR0cHM6Ly",
+      "date": "2026-12-10",
+      "cat": "ai",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE53b1IxRmtIam5ybzlYNnJjQU9qbGxsM2xTOEJmTzdSUHJHZXRSNlRMcm11Z3JlZ3ZzU2dVOTNyd011YnpGd3h1aW91LS1WU21WR1o0VGFGTmZpUGt5X3fSAWNBVV95cUxOSmwzb0drRVB5Mlc3ZHIwZnQyRzl2M0FmcThpalVxU3Vud1hJajBZbllOR3RhSkEweXAweHVZMl9rZ1FjUWt4RFJUZVJwMElVU3IwN092Y2JDUUtUaTZ0dnZfazA?oc=5",
+      "title": "متى تصبح الثقة بالذكاء الاصطناعي خطراً على الحياة؟ شهادات عائلتين فقدتا ابنيهما - BBC",
+      "titleAr": "متى تصبح الثقة بالذكاء الاصطناعي خطراً على الحياة؟ شهادات عائلتين فقدتا ابنيهما - BBC",
+      "summary": "متى تصبح الثقة بالذكاء الاصطناعي خطراً على الحياة؟ شهادات عائلتين فقدتا ابنيهما - BBC",
+      "summaryAr": "متى تصبح الثقة بالذكاء الاصطناعي خطراً على الحياة؟ شهادات عائلتين فقدتا ابنيهما - BBC"
+    },
+    {
       "id": "codex-0175",
       "date": "2026-12-09",
       "cat": "codex",
@@ -2099,6 +2109,105 @@
       "titleAr": "Anthropic تضيف حظر التسميات في Microsoft Purview إلى Claude Enterprise - Unite.AI",
       "summary": "Anthropic تضيف حظر التسميات في Microsoft Purview إلى Claude Enterprise - Unite.AI",
       "summaryAr": "Anthropic تضيف حظر التسميات في Microsoft Purview إلى Claude Enterprise - Unite.AI"
+    },
+    {
+      "id": "news-2026-12-09-aHR0cHM6Ly",
+      "date": "2026-12-09",
+      "cat": "ai",
+      "source": "The Intercept",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBXdVhDUWpaZjRMcmlzTUVmcnBiRVlwN21ZNGNsbzJWOXhoemJqN2RTbU9UejlTbmdsMWtZbWxZUXZpaWtsNlFIM2V6VlhuRXNPcUk5bDc2X2J5ZzMyUmhXdS16aEZZTGx3OGx5THJxVkdyR0FVZThiUA?oc=5",
+      "title": "Trading Away Our Humanity to Artificial Intelligence - The Intercept",
+      "titleAr": "Trading Away Our Humanity to Artificial Intelligence - The Intercept",
+      "summary": "Trading Away Our Humanity to Artificial Intelligence - The Intercept",
+      "summaryAr": "Trading Away Our Humanity to Artificial Intelligence - The Intercept"
+    },
+    {
+      "id": "news-2026-12-09-aHR0cHM6Ly",
+      "date": "2026-12-09",
+      "cat": "ai",
+      "source": "Tech Xplore",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBMWjhicjVVNHlLZzd4eE4tMTQ2SUxDRHl0em1CSHFoTmpnT2pJc0dNSTFRZTdaQXd6YTB3TlhCWm5TTEdQV3pYUXAtS05RMU9kckgwU0pyTENfT0ZSUlFoTDd0YmtScENWdGI2N3M4eGZaY09nS2RKSWtYOA?oc=5",
+      "title": "Researchers tackle three challenges facing artificial intelligence - Tech Xplore",
+      "titleAr": "Researchers tackle three challenges facing artificial intelligence - Tech Xplore",
+      "summary": "Researchers tackle three challenges facing artificial intelligence - Tech Xplore",
+      "summaryAr": "Researchers tackle three challenges facing artificial intelligence - Tech Xplore"
+    },
+    {
+      "id": "news-2026-12-09-aHR0cHM6Ly",
+      "date": "2026-12-09",
+      "cat": "ai",
+      "source": "Modern War Institute -",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUWMxYzJfMzhwRzZNQXBuR2I3bG9iS0RLTUZ4Qzl4THpYYVAzU3duUWZoaG1nWjFGN05CNF9GdlR5bkU0endiSzVHckVnTHVHUHdoM0daZFVQQzdFMzNtOTJUeGtfTUtLbnpRdjlJcXNTdTBfMkY3aVpOb2pSX0Y1ajI1UThNaV9WbmRKN2J1YWE4MXRqWHFnUEZ6dlpjREdVY05TQnp1VDM1UGJqVlJmMEJvcjBheHNabXB2ek41cGFlTE1t?oc=5",
+      "title": "What a Year Experimenting with Artificial Intelligence Taught Us About the Art of Military Planning - Modern War Institute -",
+      "titleAr": "What a Year Experimenting with Artificial Intelligence Taught Us About the Art of Military Planning - Modern War Institute -",
+      "summary": "What a Year Experimenting with Artificial Intelligence Taught Us About the Art of Military Planning - Modern War Institute -",
+      "summaryAr": "What a Year Experimenting with Artificial Intelligence Taught Us About the Art of Military Planning - Modern War Institute -"
+    },
+    {
+      "id": "news-2026-12-09-aHR0cHM6Ly",
+      "date": "2026-12-09",
+      "cat": "ai",
+      "source": "C-SPAN",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQklmT0dRWGtoTFpWYnFVTTlOTjRZekowTmNGR0pkdm0xM1NOUVdOZVc3NVMxR2pTOEdTcTZxQTdyMHRzbllfUnhQZWtrV2ZXSG0xdTl3cklFM0N2N1RIWHIwT3QtY0pqTG9FU250R3hESThaRTBJekotUTU3MVVRb1B6RlltQmJqeGdfanhrQndaSk5RMTZSTmVJSEZFcVdQa3UxOVRjMWQybEdyUXZvTXJwWnhZZVhVYld6cTFUWWhfYUtiYlBGemUzMVUzeTZVaFlTWXNRSzR4UQ?oc=5",
+      "title": "Cybersecurity Executives Testify on U.S. Readiness for Artificial Intelligence-based Attacks - C-SPAN",
+      "titleAr": "Cybersecurity Executives Testify on U.S. Readiness for Artificial Intelligence-based Attacks - C-SPAN",
+      "summary": "Cybersecurity Executives Testify on U.S. Readiness for Artificial Intelligence-based Attacks - C-SPAN",
+      "summaryAr": "Cybersecurity Executives Testify on U.S. Readiness for Artificial Intelligence-based Attacks - C-SPAN"
+    },
+    {
+      "id": "news-2026-12-09-aHR0cHM6Ly",
+      "date": "2026-12-09",
+      "cat": "ai",
+      "source": "The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMXlTZ2xDcVFWNTJNS3Mwcnl3emV3dENNdDAxZS10cGZNc21tZDFxNkVkZjNPYXVDTFBCeVVBRjFlVkY3VUV2c2NWRjlRTHdnbnF3b0NXeGtQYU1XOTEyX3JPbWhNTmk2VVdJZlRnT05HMVFTdVlROUpGcDlhOWZoUjlFQXJWSDRsQlFIdWltQTZfRUpaOXZsVXdnbFBab3VCbkRRU0xYSWxYV0x6bnBnc1lkRmtWYnlIXzFKRlh0UzVBOGdVeENXV3lhR180RFQ4d2Q0Y0JKYw?oc=5",
+      "title": "CIA is sharing secret economic intelligence with top AI companies, officials say - The Washington Post",
+      "titleAr": "CIA is sharing secret economic intelligence with top AI companies, officials say - The Washington Post",
+      "summary": "CIA is sharing secret economic intelligence with top AI companies, officials say - The Washington Post",
+      "summaryAr": "CIA is sharing secret economic intelligence with top AI companies, officials say - The Washington Post"
+    },
+    {
+      "id": "news-2026-12-09-aHR0cHM6Ly",
+      "date": "2026-12-09",
+      "cat": "ai",
+      "source": "9News",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQd3VSU3lnRGdTUTZuNXNtMGEzQ2V5NTJCR3JCN2JfZVBtWHVUbVBUWDRGMGFtMk9UcFl5M1BidDdWNk5GQ0xjUEF6b0FBMTV2amJOS0hid0dDWlJsLTZIYW9JOFVMR0ROTVNuYkdPdWI1VjJheGJxbnEyWkl0am1xS0tYY0EwLU1hV2VSckVtVi1sMmEtNHpwNHhQZUd1NUhvb2pCOGVBaWZOT3k5SGppcllZNDJHQ1VFNWp3WVVxeDVnemh5NThKLVVCcUZHNlRNb0xkZlhodEpxaUJSOXdvUzlB?oc=5",
+      "title": "Some parents disagree with Boulder Valley School District's roadmap on artificial intelligence - 9News",
+      "titleAr": "Some parents disagree with Boulder Valley School District's roadmap on artificial intelligence - 9News",
+      "summary": "Some parents disagree with Boulder Valley School District's roadmap on artificial intelligence - 9News",
+      "summaryAr": "Some parents disagree with Boulder Valley School District's roadmap on artificial intelligence - 9News"
+    },
+    {
+      "id": "news-2026-12-09-aHR0cHM6Ly",
+      "date": "2026-12-09",
+      "cat": "ai",
+      "source": "سكاي نيوز عربية",
+      "url": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxNY3o3ZFNvQVhYOFhPeDZZbWxFWU5GcnRBcjNJX0JXYk0tZENuWUFRcjFTQVZNYUIxSUZYS19ObWRiaXNNSkRDQXo5VFJnbW45RDdoOUY3OUtoeXF3REFjRll5dmIwODRiY1hJQWZrNG14Q0J6ZzdoSC1rbGF2cy1MNXJwY3UzRmI3TWxJZjVZaUVwLW85OFRLTTNjaXVheUszOU5DTmM5QWhEajgxUjlqakVnQTlpRXA1NDExRnlDXzBLTjNCakRVOGMxbGVvaXpsQXp2WlZrV1lRZWJyaXBQeXlJMTQ1ZnhaOXV4bDl0M1pWNThvOGJwaTVRa1pBNW1FT1FfeVk1ODdPeFJfMHlvb1dLY1pUZ1o1bkVEampLLXYxU1p1OWo3Uk02OWppT21VSklpdk8yaGNmd2NpN3BXWEw3RHZ6TEdUdmRVcDhjbjlLUHFTQUFkblVfMlQwdnVxR3VCamJBUGtORFppRUhjVDRDYlRpaDdBREhOeFZpbkducng2ZVd0VmVZaVNZSWliTWhjMk9mdnJqRjdmcVU5aS1sTWJSTnk0THY4MEY3Q2J0NGNFTXFtWlFFVG9uQmhGVFQ2NFY0MmRWSE9FY2t4aHFWV3JEcjlQaDAwbVc3Mmt1bjJGRU8wR3ZJbFFRRkUxcUtIS1RkSdIB_ANBVV95cUxPRE1EMzVrSWt5dGhhUkZNTjRCZnZHZm5PVVRwWFdEUnhnTVlvcUJEcHpvaU5nS2ZoWTJfVUlSRFNKRHVqTHJKRVJ0c3ROMDBscUVHOWlVTWFraG5yX3lObXlzYWk3eXQ3bGVNS2cwXzI0aVIxUXJxWlhmQk1KYUx5amVmR25rVHh6R2NEWFg0dzZqNXo2TXZOaEdwenU5WmNOTGhJam5La3FFcFBLY1hWSFFUYUE1U3FQaTlMRm1aZFVhTnRtLXhjbXhNbmVOZHc0YmNhQmMwZE1lalFHenVzeVFZTVJOOUpMNUxkWGNpdzRvUnk5SGdBSTB3OTV0cmNUN2hNSXBOZmp2ZElsaW55OWVzbkI4dUJVd3FrN0tpWHNzTEhiOUV4cThOdnNZNEpNdGxkVkxZTjRYZ1ZSU2RLRG1MOHRMdU1IeWF3TWpTRnJJeHNnWXhqS042aFdIRjJWbFRkY09mcWdheFFEVENiV2M2VTBNdjdhYmpkc3BVdDRMSHp0NUlZb0ctSzAyRzE4LU5CVGdHOGN1VFZxUUlRMk9DSUxpUU1oNDJvTlF4Q0dfQ1ctTTNYTmNrdGRGLThfRWNGcHJZSmVNRjN6dUMwZEFCV0RzQldUcnYweUZBdXZzLU95R1c5WngxcTU1N2JEbkh5NC0za191SUw0?oc=5",
+      "title": "مايكروسوفت: أنظمة الذكاء الاصطناعي بدأت بالتواصل بلغة خاصة - سكاي نيوز عربية",
+      "titleAr": "مايكروسوفت: أنظمة الذكاء الاصطناعي بدأت بالتواصل بلغة خاصة - سكاي نيوز عربية",
+      "summary": "مايكروسوفت: أنظمة الذكاء الاصطناعي بدأت بالتواصل بلغة خاصة - سكاي نيوز عربية",
+      "summaryAr": "مايكروسوفت: أنظمة الذكاء الاصطناعي بدأت بالتواصل بلغة خاصة - سكاي نيوز عربية"
+    },
+    {
+      "id": "news-2026-12-09-aHR0cHM6Ly",
+      "date": "2026-12-09",
+      "cat": "ai",
+      "source": "الجزيرة نت",
+      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNRzFNdTU5amlrTGsydFN6WHdHQmFhcTBzdndjeE4xMWxJN1NTR1hhcm9Yd0EyRWltRHphaUJZZjBINlQzblphUTd5dTNqWlR3VGpsQWhmbVVWWEVzaHV2bTU2STRoVEhqWXUxTVZBRHBvb0ktVHJLcHBYWEVVbElSQzRPSnlSc2lRejhfRVVaVzdteEcxbjNWNHZyaU84amVTXzJieVlvT0U3a1o1aDFNemRlQlNlbVV5U010MlU0RFNKVWs1NVkycTVIMGFtaE1McDhzZzBGVGZhckJPWF9reTBhNjBPdHBYV1c2XzA5dU10cHhhM1JjQ1RBaFBEWmdzYnRyTVg1aWt4ajNoVkhBZURzUk5Kb0RXSzRMd0RhVHBlTVVldzZnTG0tdDJ0N2FJUWZVbWtRa3IwN2xIUDhaNUtqLUpUSE1oSFBiUGRmeTVEdw?oc=5",
+      "title": "في 5 ساعات.. الذكاء الاصطناعي يكشف عالما خفيا وراء نبتون - الجزيرة نت",
+      "titleAr": "في 5 ساعات.. الذكاء الاصطناعي يكشف عالما خفيا وراء نبتون - الجزيرة نت",
+      "summary": "في 5 ساعات.. الذكاء الاصطناعي يكشف عالما خفيا وراء نبتون - الجزيرة نت",
+      "summaryAr": "في 5 ساعات.. الذكاء الاصطناعي يكشف عالما خفيا وراء نبتون - الجزيرة نت"
+    },
+    {
+      "id": "news-2026-12-09-aHR0cHM6Ly",
+      "date": "2026-12-09",
+      "cat": "ai",
+      "source": "العربية",
+      "url": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxORHN1WXY3Mi1VYkhlNllPWVJDZ1lJRHVSZ2tiYU9RREduYklCbXAyZW9scURuejR3Q1NRTTZ5VExpSVZReVdJRlpDX21ySHNtSzFxNlZNdWhlQVY1T29EXzlLaTNpa29remtXSlkxVnktZFZMMFNaQ1VUaElpVVgxcGhzRUhTODhsZ3dubTVwd2ZsMS11Y0hBQVpPdDNvMF81cy0wam83UURFcGh4ZWJnVlNublpMbnA5cGVmcVZ3SDQ2SkpBcnVieDJLU21JRV94Tmo0UWE5Um1hUlBXYmswMHhUUElrZ0EzbDlXYkRhdVNWeVViQkRkMm9abEhqVVZhLXl1ZlFta2lQcVkxM0pkNF96amxyVERzTmFtSlJDOFRWTHJXR2l1YnVlNzBBal83SXJmbGxzcFBQcWhKYWFXRG1XblNVdnUzRHlPdGtiRmx3WnVTVlhqZWhlNlBWcXhzUjhWWDAzNElZX1ZtU2owd0U3cUZUTnI2ZXhkOU8wRVQ1UWtzUG9LSWlFLWtOQzcyV1B5cjB6NHRmckw1b0w0Qks0ZEtzZy1DTnVMcDdLQWRVanZlV29YbmpVb1FuVW9oeW9XS1N5X2VlU28yYTk3ZldrMWRrQkdnVHZjZDlydTB1blIxUFlZajdqUDlRYWx0UHlrQzlVd9IB_ANBVV95cUxOWGNHVEZCbmh1RlRyRWZ1dzRvQW51bDIzVkp1X25oRTZuRlNxVm9zYjdHb0pmYTQ4dG42UkQ3ak96RU5VcE4yTmlxR20yTEZvX2ZxTXY3dGZCMFROdEVIUURsLVo3SElYMnZZR3Fmc2Q3V05QakpTV1RNZkd4Qi1Jb0M5Rzg2ZVFMNlczZVp2a05HSDlCVEgyX0JVbkhmZjVWTGtTZXA4OC1LTkNtaU1zZUFVdDJjNUpscm1JcXNMVEh3ZVVFYlNMZWZzUGFsNkdVTUdNc0pOcTZPMkt3Yk1yQmpxa1RpSTFycVJxNk96TFVuUGtNUDA3MFdYZ0p0R09meXZhdGtCQXRfbWNyRkF2aTNWZElpdF9DOHJqclU4bkpzRjFzN2lrVlJOMmdsXzhTVzJwLUFvNlZjRVFuZHVSMGdzMFZUZnF6dkFwQmFJS005VW9GRF9GRTNkMVZaUU5nSUluOTBZX1JYS1ZPV3ZNVWQ3NF85T2pQZlQ2U1VXREllQy1wU2drVkQzNjdpclBBanV2ejh2VDRwLW9yY2VLdENOcVFoTHhjOFZPWjJZUDFNQjlkSktBb0RtV3hLUEM5enJ0V3J6clJ6c0RycnZiSlVXNUtINFNsMlVCbnBNNWdoRjJBS1E5cU5GVzkwcXl2TURDLXc2ZHc5Y0JP?oc=5",
+      "title": "الذكاء الاصطناعي يبدّل الأدوار.. الجمهور يصنع أفلامه في سيول - العربية",
+      "titleAr": "الذكاء الاصطناعي يبدّل الأدوار.. الجمهور يصنع أفلامه في سيول - العربية",
+      "summary": "الذكاء الاصطناعي يبدّل الأدوار.. الجمهور يصنع أفلامه في سيول - العربية",
+      "summaryAr": "الذكاء الاصطناعي يبدّل الأدوار.. الجمهور يصنع أفلامه في سيول - العربية"
     },
     {
       "id": "canva-cora",
@@ -2189,6 +2298,72 @@
       "summaryAr": "تنقل fal وكيلًا إبداعيًا مدعومًا بـ Claude إلى Claude Marketplace - Unite.AI"
     },
     {
+      "id": "news-2026-12-08-aHR0cHM6Ly",
+      "date": "2026-12-08",
+      "cat": "ai",
+      "source": "House Judiciary Committee Republicans | (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVkRGZjIwTms4QUFFRFFpWlhoc2tVTkFqRXNxMmg1X196czljaE9WVWpXamZuaktTZzRLVEdFYlFfRFJPcUxyNVhxa1pSaGtvWG42MjRid0YyUzJRT2I0am1qcW9YTUNYQ0VJVktFdW5LOW5wYWk5bTEtU2xOVHBDajI2X1Y5RzczRjhyczRSN2VCT2hkRXNqWDcxS09BY1NPemRJRjNrT2xzR2RXT014eXM4QjM?oc=5",
+      "title": "Agents of Change: The Current State of Artificial Intelligence Policy - House Judiciary Committee Republicans | (.gov)",
+      "titleAr": "Agents of Change: The Current State of Artificial Intelligence Policy - House Judiciary Committee Republicans | (.gov)",
+      "summary": "Agents of Change: The Current State of Artificial Intelligence Policy - House Judiciary Committee Republicans | (.gov)",
+      "summaryAr": "Agents of Change: The Current State of Artificial Intelligence Policy - House Judiciary Committee Republicans | (.gov)"
+    },
+    {
+      "id": "news-2026-12-08-aHR0cHM6Ly",
+      "date": "2026-12-08",
+      "cat": "ai",
+      "source": "UC San Diego Today",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTTdKV01qQ2ZTS2t0NURMRXpJTHBadVdqZmdQM09zaDdpUklfS0JtT3JiOGhWUlhzdTlTaUl5Q19KZ1k2RmtVQWZNTHZRT0FxVlRIbEtXTlV1VU9XaWdaRFVnQkUtX2VMdWEyaWVCLUNDaFJ5bEc1VVlnSXhZMTFsalZoNVNCcGlrN2Y4dkRQUEVqR0t2SGpTeTZ5R1MzT1FWeVVfQm1JMzd4cHdkQ1VMd2xSNGtPUTZaNUxhX3VyczBlQQ?oc=5",
+      "title": "AI Is for Every Major: New UC San Diego Course Brings Artificial Intelligence Across Disciplines - UC San Diego Today",
+      "titleAr": "AI Is for Every Major: New UC San Diego Course Brings Artificial Intelligence Across Disciplines - UC San Diego Today",
+      "summary": "AI Is for Every Major: New UC San Diego Course Brings Artificial Intelligence Across Disciplines - UC San Diego Today",
+      "summaryAr": "AI Is for Every Major: New UC San Diego Course Brings Artificial Intelligence Across Disciplines - UC San Diego Today"
+    },
+    {
+      "id": "news-2026-12-08-aHR0cHM6Ly",
+      "date": "2026-12-08",
+      "cat": "ai",
+      "source": "Borough of Manhattan Community College",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOa2s5UjdjMFEwbVVhemFuZ2RnVnJDTEJIT29hSVY3TXdHb0NDSVhQTVVaZ2NTdmxNRUtCR3U0VWtCUnhjUTJfR2dQX00takJmRkNxNFl2VlY5NjY5eHJWd1kxZ0k4WTlPXzdfOEVDQUJkLWk5M1RqWkx2SFpCOVpWbDhFaDVoN3pnTlFYeTZuYWVTVVFpTHRnWFgwZ0NOZw?oc=5",
+      "title": "BMCC Hosts Mark Cuban Foundation Artificial Intelligence Bootcamp - Borough of Manhattan Community College",
+      "titleAr": "BMCC Hosts Mark Cuban Foundation Artificial Intelligence Bootcamp - Borough of Manhattan Community College",
+      "summary": "BMCC Hosts Mark Cuban Foundation Artificial Intelligence Bootcamp - Borough of Manhattan Community College",
+      "summaryAr": "BMCC Hosts Mark Cuban Foundation Artificial Intelligence Bootcamp - Borough of Manhattan Community College"
+    },
+    {
+      "id": "news-2026-12-08-aHR0cHM6Ly",
+      "date": "2026-12-08",
+      "cat": "ai",
+      "source": "العربية",
+      "url": "https://news.google.com/rss/articles/CBMi9ARBVV95cUxQRHhfQXRsSENYTUdxRC1CQWUxbDJKdDlmUktkQXR6aERyMHdZSk56VUEzUndVREJxSDZXN1JfNE9lb09qMWhDcUJLOG94QzVTYWdMOGp5N1hLVmRKei0wNXMtaHRhZXJLOWMzejBHRDU0Q0JBVlY3eHJJYkJraU5UMFVLdnh1cXlqMHZ1YlNCMGtHajdObjE3SHI3cDBGbzJwdzhCMkhDSlFlY1JZZWR1S2JsMUM0aEZ2YXRveXlLR2Q5cTJyV1JVcnA3VGJ0UkNLeUZoZEhGakgtTkM1VFJnMlN3alFQcE1LZHNWMHpzY3AzTEMybFEwblowWGxtTEJmbUlycFdMMDBtZWdlSnVtZnlDSUJhelhJU2VwVEpqQzN1NTAzV1lyZENXaFhRQUFmRVUzcGVGdHNYYm55bUw1NUxYemZGVlJKR1NjeExPRTNhTDB2dnlzNHVldUMxZWVQTWhZVXN6aWNTWkZUSEotR3hXYWRzNFpCWThzSW9aXzZDQ2E2MzVSYVFqQWE0UnM2UDdJdExVN1BJakp5SHVkTG10a2VfanZLclB2ekZSd3hZenNLS2F1S1o1UXY2LXR5Q1FOcXd5M2hwLTBOODFQUmdZYXpTTzVfTU5wTHRLbFRfTEdkOTRhYl9ycEMxZEJUSm1VYWdsVWUxNGZiTVZyU3Vkd21TU2wzeGpMODdCT1ZuSXB0Y2VuN1Btc1hmSExSaEgtNWpPN1RpVTJYcFFmMnhrQTM2OFRneTA4UnN6bm1kUmJhcnJpQzlfb1JCdnlqY3hKUlhoSWVWdk5Ka1F0V0d0Wjg3dV84ejdYeHdDUl9KQk9l0gH6BEFVX3lxTE5pazNaUGdQTXM0VDJCcFBoRTVSMkVwa25nM1hqNy05WG11OVlRdWwwenFIb09pUFc1Ti1FYTRYakplVWlXLUo3NlBoMk5teUR6d3IwcFpkU2ZHU1VGQ3IwVWE4U0hXbnQ4c0I0Z0w0Vl9ZUTBqY2p0b0RTZHMzQ3JiTjFIdXU3b1VDOUl1amJnTkEyX3N4ZFZwSGhBaFIyOFVoSGtEcnR2UUxxd21WdlVyMEozeVJRVGgyc2ZiQkNJelhNNlVqUk9wV0d0YlFSZURhdm9nWXB1SFFZVEVMZTFNOGxtYzA2dGV2Ml9TYTY1elREUVNXZ2pwWEZJMEYxN1BDVVhCMFVBS21RZlBhRkYtM3Mzc1RWdmJESzE0MzFIR19ISEd6UW1JRHRiV1VHLTRadUVYQV9HbFpIUnUwd1RuMG9MV3BnaHl0anZvWUp4X3dwdS03WTByaVFWaU41eTBIYTc3cWF1Y1pKbWp0UXZ1V2V0dFlwcXJBV3Q4XzVmX0Y1WGdmMC03c3d5MUp3U1RZN0FMajFvaHNvVXdLOVNjU1U5MjFsSkdEcFZLdkNhcE9oOHI5VkdzdmtiUlBXWXFlbzZra2cwX2xKRlN6UjYxMFkzSzZOaUtOMXkydHFlbHp2R1h4ZGpPY29fQXpwaWdQcU5mV2Z3LXEyQmZmaTY1MkdINU1uZWs4SGpHMElSdmRqcDVfQXhWUkE4cDBJWTFsMGJIanUtWUFMMGd3TlQ5aTZRdDA5U0JOVWx6Y1JlalV4RmhWTUZrb2IzNVdFLTJ5TmtvY3BkRnVFWUh5VlByaHZSeXBhUHBEbkdrX2xwZ1R6M3Z0bUJoSnc?oc=5",
+      "title": "الاستخبارات الأميركية تتعاون مع شركات الذكاء الاصطناعي لمواجهة التجسس - العربية",
+      "titleAr": "الاستخبارات الأميركية تتعاون مع شركات الذكاء الاصطناعي لمواجهة التجسس - العربية",
+      "summary": "الاستخبارات الأميركية تتعاون مع شركات الذكاء الاصطناعي لمواجهة التجسس - العربية",
+      "summaryAr": "الاستخبارات الأميركية تتعاون مع شركات الذكاء الاصطناعي لمواجهة التجسس - العربية"
+    },
+    {
+      "id": "news-2026-12-08-aHR0cHM6Ly",
+      "date": "2026-12-08",
+      "cat": "ai",
+      "source": "CNN Arabic",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSjdZSWNmVG90UklDaEt3M2QwV0Y0cGFfNWs3TUdpUkE2Y2NSOUpXSU5WTGJ0ckUwMHU5Z2tLZDhmdW82SzJsOFctRkR1SjUwaFJpZ3lCX0V1OHJJdDRac18tZXZMQXhTVmk1aGtkYnFrX25XRkhtNmpRVFpySEhVTEkzOEdRTGo2RDZLQWdyTzFCcjR4bVpCQXZkMldOM0tRLTVESmdsajc4ZUNiXzZkOXpWQXRobElpWmpVS3BhWjF2Wk1rVmgw?oc=5",
+      "title": "مايكروسوفت تدعو إلى تحرك عاجل بشأن الذكاء الاصطناعي قبل وقوع \"أزمة\" - CNN Arabic",
+      "titleAr": "مايكروسوفت تدعو إلى تحرك عاجل بشأن الذكاء الاصطناعي قبل وقوع \"أزمة\" - CNN Arabic",
+      "summary": "مايكروسوفت تدعو إلى تحرك عاجل بشأن الذكاء الاصطناعي قبل وقوع \"أزمة\" - CNN Arabic",
+      "summaryAr": "مايكروسوفت تدعو إلى تحرك عاجل بشأن الذكاء الاصطناعي قبل وقوع \"أزمة\" - CNN Arabic"
+    },
+    {
+      "id": "news-2026-12-08-aHR0cHM6Ly",
+      "date": "2026-12-08",
+      "cat": "ai",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHTFB3OWN2RzBSTUJjTVdVZmM1MmJaZTdPT2pBZ05HeVJKWklQd09nYjByYmQ5TzJwQ0t6cWhQeXVPRzYwNmt5dzZseVBhWkFabEd0TjgxY2JRa2Q5aXfSAWNBVV95cUxNQXIta2FPUEh2RlFNZm56Tzl0YVliR0taM2NxTG1vSXB1S2NUNzZHc1BKTktLSnBLaVJJTElOeDg1dXZHbDg2U0ZWM0pVMFItcDk0N2hhb3V4aklERXZsSExKY0k?oc=5",
+      "title": "الذكاء الاصطناعي يرشد صحفيين في بي بي سي إلى كيفية صنع قنبلة - BBC",
+      "titleAr": "الذكاء الاصطناعي يرشد صحفيين في بي بي سي إلى كيفية صنع قنبلة - BBC",
+      "summary": "الذكاء الاصطناعي يرشد صحفيين في بي بي سي إلى كيفية صنع قنبلة - BBC",
+      "summaryAr": "الذكاء الاصطناعي يرشد صحفيين في بي بي سي إلى كيفية صنع قنبلة - BBC"
+    },
+    {
       "id": "news-2026-12-07-aHR0cHM6Ly",
       "date": "2026-12-07",
       "cat": "claude",
@@ -2220,6 +2395,17 @@
       "titleAr": "SubQ Savant مقابل Claude Fable 5.5: لا يوجد نموذج مُصدَر بعد - OrcaRouter",
       "summary": "SubQ Savant مقابل Claude Fable 5.5: لا يوجد نموذج مُصدَر بعد - OrcaRouter",
       "summaryAr": "SubQ Savant مقابل Claude Fable 5.5: لا يوجد نموذج مُصدَر بعد - OrcaRouter"
+    },
+    {
+      "id": "news-2026-12-07-aHR0cHM6Ly",
+      "date": "2026-12-07",
+      "cat": "ai",
+      "source": "الجزيرة نت",
+      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQVEY4WW1uWWpMVHZ2SnQwUVJCOTdjWVFwVmxKS3dId19fZHlodzNPTXBnTWstQ3d5M0tmMDg4MldIakV2SzZ5aThmOEhYNjllY2ZLc2JILVNuZ1VhNkRMMnBUcGhDdzZOMEZrUUJqTkp3LWNZdFVQaTdjemx3bURmOXh4WVF1a2RDZlZCck9YSXF1NklLRXp1ZVJPVTNhLTNzd1FPTzZ1ZVE3elc0R2IySjhiSjh4c1dWMnFaUHpUakN3TU1iZ3gxUEt0T2Z3NkllT056dzlJNUlrbzAzanUxWEp0aXZVcnVkcW9SV1lOSERkd2hvd2tZWm9UaldNSnRydFJ1aE1FeU1EamUzeW1VaVQ5Vy1pUDZza0xwV2JHUG16VjJNbG9JWEVrd3pfRm9LeHl0NXljT2lCcl8tay03MVdPbGJIUQ?oc=5",
+      "title": "هل يمنح الذكاء الاصطناعي صغار المستثمرين فرصة لمنافسة \"الهوامير\"؟ - الجزيرة نت",
+      "titleAr": "هل يمنح الذكاء الاصطناعي صغار المستثمرين فرصة لمنافسة \"الهوامير\"؟ - الجزيرة نت",
+      "summary": "هل يمنح الذكاء الاصطناعي صغار المستثمرين فرصة لمنافسة \"الهوامير\"؟ - الجزيرة نت",
+      "summaryAr": "هل يمنح الذكاء الاصطناعي صغار المستثمرين فرصة لمنافسة \"الهوامير\"؟ - الجزيرة نت"
     },
     {
       "id": "news-2026-12-06-aHR0cHM6Ly",
@@ -2266,6 +2452,28 @@
       "summaryAr": "\"أوبن إيه آي\" و\"أنثروبيك\" تسرّعان تحديث أنظمة التشفير.. هل بات أمن الإنترنت مهدداً؟ - العربية"
     },
     {
+      "id": "news-2026-12-06-aHR0cHM6Ly",
+      "date": "2026-12-06",
+      "cat": "ai",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sdHhtMEtqNzFoSy1ZQWxXQjlTVlVpWkpzSjYtWHlabUVZN1lXdmdndndHdDdLUjU3eTlSVFk4RU54MkN6eUVrQ3dKWUFYWjZGalNTUHNSemZoNDhZR3fSAWNBVV95cUxQZHJkbEtFall6eExHNktDa2xzZFBDSC1fMWlRZnhXb0k1RkE1SlNRSTNHemlIbVdFUW9MTWcydlN0cmVZc093a0RFVGszekdST0xJdUg4WE56SGlfVThxc1N0eG8?oc=5",
+      "title": "ترند الفواكه بالذكاء الاصطناعي: لماذا نتابع مسلسلات أبطالها من الفراولة والموز؟ - BBC",
+      "titleAr": "ترند الفواكه بالذكاء الاصطناعي: لماذا نتابع مسلسلات أبطالها من الفراولة والموز؟ - BBC",
+      "summary": "ترند الفواكه بالذكاء الاصطناعي: لماذا نتابع مسلسلات أبطالها من الفراولة والموز؟ - BBC",
+      "summaryAr": "ترند الفواكه بالذكاء الاصطناعي: لماذا نتابع مسلسلات أبطالها من الفراولة والموز؟ - BBC"
+    },
+    {
+      "id": "news-2026-12-06-aHR0cHM6Ly",
+      "date": "2026-12-06",
+      "cat": "ai",
+      "source": "سكاي نيوز عربية",
+      "url": "https://news.google.com/rss/articles/CBMi8gNBVV95cUxPeEpISFkxWFM3dmN4bWJDNHJVV245OUI2bHloVm9LX2VoX0ZLQ0p5bWp6cFNUeEQ3TDEyRThMMWFFZVRLc042Y2ZNWk9zN0xTZ1FNWkN2UHQ5R1I3eElYTDcwMVN1TFpHbEtjOXRtMXlsMXpkZHRsdllJUkNLRy03aElQZExpTXI2UUdnZ2VhSGxDV2dGdC1hRnVHT2xoNC1MWUFCcTJkYllHb3k3TUI3WDRxbzlHQ1h6VDZ4cE5VQ1d4ek1PWHNQS0wtMlZaZmMxSDFUTFV5aFFNeW42U3JyQVdQRG9Id3RmR1JPRWc0dFd6bnVuRnl0dU1sTEUtaU10U21ZY3R6dEFMZTQwZWVuaGsxYzgzQ1Rnbm1IVkYtejI5M2Rka2o0VjV3R19ZaGZPZ0diVE4xSF9KekE0MlNwVUloMkZIVGJ5NkhSUmFwTFRReGZUdzNuVGtsTzJaYmo2NUEzNUc3WjZkeDhhbi16a01BSVppckpfVW9BVkFESnV6VTl2WVV1RkRaSGh0Z3ZUUGF0ZmRvQURyUDRIaXdwbS1LOEZyX3hhNXduLTJ6bU15bjkxQ1lxVEsxMlVEbWVUbGcxLVprYWFXbElpZGM3eXN1NFdDS1lWX1VPMGxjQklWamhTS1hGTVcyUGp6SDEybFHSAfcDQVVfeXFMUFQyMVRCTVFjX2FLQnF3bkZUMjBGTHBhV25aWW1QOXctQ05teXBPQ2tKR3NQcnVITDVvMlBzVlZFSUx0LU1HLTJhMDRDcUxPUmV1RTdNSmVkQUVNXzBOcFMtWmxjOHNnYi1BQnpJNU5td2pWOWw3ZFpCd3lhN1ZjSjZBNlppMkZET0Y4T2FuclVJdFRBMkppU1hSM3lQS1lQTEltMGp4Yl9ETkRWV2FnRFd0dzA4NlRobzNhS0lVMVJwZ0JDV0k5ZTFlYnNBNkoxRG5ENmFGRWUtXzFDT1FXNXZzSnM5MFdKUGRma2otLWc4RWdjdFdzMUF2RjlfWjRESU9MUWt0YUJCUENVUXlWLS16aHZkaVAzN2dmY2lDalBWR3RvbS1mMU9kRF82VWNSb09jai12MFNHdzFGX1phemsxeGp0XzhTWkV0VWM1c3NwRXZZdzdZd2d0Y0UzQ1FqUTdqamtBMXhRWER0cFlMd0FNSU9VRVNvSWhfNVN4OVpSS2hIU1QzWThTRlBRMWJzaDQxRDBVT0ljbVRDOERCaTUzUG9HQksxREp0THlCaUhuMHVpWjZfWmQ4a3dKUFFSOUx6VFRCV2k1MDE4Q1I0bHp2WklSemRoaHF3MHRndks1THBadnJ5ODhzdUgzTzk5MkpTMDEzVjA?oc=5",
+      "title": "خرائط القوة الجديدة.. الذكاء الاصطناعي يعيد تصنيف دول العالم - سكاي نيوز عربية",
+      "titleAr": "خرائط القوة الجديدة.. الذكاء الاصطناعي يعيد تصنيف دول العالم - سكاي نيوز عربية",
+      "summary": "خرائط القوة الجديدة.. الذكاء الاصطناعي يعيد تصنيف دول العالم - سكاي نيوز عربية",
+      "summaryAr": "خرائط القوة الجديدة.. الذكاء الاصطناعي يعيد تصنيف دول العالم - سكاي نيوز عربية"
+    },
+    {
       "id": "news-2026-12-05-aHR0cHM6Ly",
       "date": "2026-12-05",
       "cat": "design",
@@ -2297,6 +2505,17 @@
       "titleAr": "Claude 6.9 غير المُطرح يتقدّم على Fable 5.2: ماذا يعني ذلك - OrcaRouter",
       "summary": "Claude 6.9 غير المُطرح يتقدّم على Fable 5.2: ماذا يعني ذلك - OrcaRouter",
       "summaryAr": "Claude 6.9 غير المُطرح يتقدّم على Fable 5.2: ماذا يعني ذلك - OrcaRouter"
+    },
+    {
+      "id": "news-2026-12-05-aHR0cHM6Ly",
+      "date": "2026-12-05",
+      "cat": "ai",
+      "source": "Nautilus | Science Connected",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE01R2R6c2V1UHp5bzAxRElMTXI2MGJoSkJMeDFHX2g3OEVsQW9Gdm94MjlOMWJfZ3plcXZXMlhRaU5zRkUwUzRjMTNQNldReUZ3N1BRWnpfb0wwdkR5ZWowQ3g0NmVaSnFBOGNCdThlUmZVZmNT?oc=5",
+      "title": "How Artificial Intelligence Got Its Name - Nautilus | Science Connected",
+      "titleAr": "How Artificial Intelligence Got Its Name - Nautilus | Science Connected",
+      "summary": "How Artificial Intelligence Got Its Name - Nautilus | Science Connected",
+      "summaryAr": "How Artificial Intelligence Got Its Name - Nautilus | Science Connected"
     },
     {
       "id": "figma-video",
@@ -2352,6 +2571,50 @@
       "titleAr": "Claude Mythos 5.2 مقابل GPT-6.2 Sol: تكلفة أعلى 26 ضعفًا لكل مهمة - OrcaRouter",
       "summary": "Claude Mythos 5.2 مقابل GPT-6.2 Sol: تكلفة أعلى 26 ضعفًا لكل مهمة - OrcaRouter",
       "summaryAr": "Claude Mythos 5.2 مقابل GPT-6.2 Sol: تكلفة أعلى 26 ضعفًا لكل مهمة - OrcaRouter"
+    },
+    {
+      "id": "news-2026-12-04-aHR0cHM6Ly",
+      "date": "2026-12-04",
+      "cat": "ai",
+      "source": "الجزيرة نت",
+      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxNWGJVbHVxSE55OUZYdE1yOElKZ1BTZk9XOWN6ZENsMjhLNlM1cFVXdXJ2NnlEZlFrUnF6TklUWE5rR3lrQXRwbXVYWjN0dDlacjI5Z21vQVdQa0c4QldkRTRjYjZ1LXMxREFwS1NDbzZ4bmVYLXJHMkxacjNuVk9ZQWFibkhOT1hia0FLTTBBN3g1Q0dTVTJDUTFCSGxLMWtZaVN2UVktS3hfWFY0LUlVbmotVnpJTEhUbVU4WFBHM2cxVVUycGhySlU5NVpoTVFQQ3J1a01ORkJMbmdodkJCQjcxZ2dYdkpTREJfdlJKM0NxMkdieUp6X0JhdlJUX0NneWdhRjM5R3dIaEtKTE4zdjhiNEVVLVVnTXFrYVJqYS1OcGpKbWhZMlhLLXhOLW1QVkRzeXJCeTlqZnhpR3VkalFNaVBXUEYxUVFPX1N3aHQxVVZORmp6b0I3WQ?oc=5",
+      "title": "الذكاء الاصطناعي يربك الأسواق ويهدد 18 مليون وظيفة في 5 سنوات - الجزيرة نت",
+      "titleAr": "الذكاء الاصطناعي يربك الأسواق ويهدد 18 مليون وظيفة في 5 سنوات - الجزيرة نت",
+      "summary": "الذكاء الاصطناعي يربك الأسواق ويهدد 18 مليون وظيفة في 5 سنوات - الجزيرة نت",
+      "summaryAr": "الذكاء الاصطناعي يربك الأسواق ويهدد 18 مليون وظيفة في 5 سنوات - الجزيرة نت"
+    },
+    {
+      "id": "news-2026-12-03-aHR0cHM6Ly",
+      "date": "2026-12-03",
+      "cat": "ai",
+      "source": "The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMjgzTHJEcHR6aERiS2RFazF2Q2hEWEl6Y3kta1VKc3BUa25WVVJqaTVFMG9sSU9KMC1pWnZTUHhsdllkRGtFaGxvbXZBa29tQWRjYm8wSFZVUmlOc3hrbTZoZ1hSUzVqQVRDUk1WdXVhaEUzZ2R6OFJoa2wyalpvek5kY05Sc2JCM3RsQnIwVlVJcUFjbkJaMF9uVFFvZnozS29qTG9UbDFpQm1wSUxSdnJQTzNua19GYXJLVHExTnFkZno4TXRiTnNaWQ?oc=5",
+      "title": "21.2% of Cathie Wood’s Portfolio Is Invested in These 3 Artificial Intelligence (AI) Stocks - The Motley Fool",
+      "titleAr": "21.2% of Cathie Wood’s Portfolio Is Invested in These 3 Artificial Intelligence (AI) Stocks - The Motley Fool",
+      "summary": "21.2% of Cathie Wood’s Portfolio Is Invested in These 3 Artificial Intelligence (AI) Stocks - The Motley Fool",
+      "summaryAr": "21.2% of Cathie Wood’s Portfolio Is Invested in These 3 Artificial Intelligence (AI) Stocks - The Motley Fool"
+    },
+    {
+      "id": "news-2026-12-03-aHR0cHM6Ly",
+      "date": "2026-12-03",
+      "cat": "ai",
+      "source": "Federal News Network",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeEk4SzVCa0FtUnMtWDdNOFRlTnpVTUx0dE16eGcxQzNQVW1zLUZ6VzhrNDFhbVZrTVBJUEtzS0FUd2JfVnlwYjE1OTZuLTRUSXRqMnVSclF0Ni1TNmh0cmhfLXpVM1dlRGJjRTdQRHpWMnJrelJvcngwUS1PdWp5ejRxSDZXZFdNR212a1ZDcjRGcFJUaDFfNGRJVXVHa0kxX3FGN1J2eV9tRkpMWTNrZ3kwSm1TblR0N3p1ekhtVTRJWnhBaFA2YlJvcFZGVnotRVVtUFptZURKbVZtRk9hNkJmSQ?oc=5",
+      "title": "The Energy Department is betting that artificial intelligence can help build better batteries - Federal News Network",
+      "titleAr": "The Energy Department is betting that artificial intelligence can help build better batteries - Federal News Network",
+      "summary": "The Energy Department is betting that artificial intelligence can help build better batteries - Federal News Network",
+      "summaryAr": "The Energy Department is betting that artificial intelligence can help build better batteries - Federal News Network"
+    },
+    {
+      "id": "news-2026-12-03-aHR0cHM6Ly",
+      "date": "2026-12-03",
+      "cat": "ai",
+      "source": "الجزيرة نت",
+      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQV0pHb0FpTkt2QW1ySlVOTHNBNWNBcTNySDIwUlRnc09ZOTU2RzNScWY1ZlA0RlIwMEVfNmFEQmpCSG9mMXFRLXpoQmxORmZIY2JUNmdsNmhJSTVaVThSR3NaUkhNUWJuSFJNbW9jWFZKa0tkNVhBMHVIZVdnTXlNZU5raFdSYkRncGI4UzZJY1loQXhzYlhnM2k3Uk1qNmRUTTRZMzU2VFB3LWN4LWZSZzZ5dDV1WGR0SExBak1BRmtDRmhNV0JzMDU3eGtKcURkTHRaV3k3dVYwMkNqQ1NYcFF3Tk1yVFVwdXA4aUtjQWI2bmFQN3NSMUx2VlZlY2lMWXBMejdZazNwR1pCQUx0d29CYmgzMXU4NDJPMlhhTHVEMC0wYktLT0pEWXpNRW9xM3BLUDBPbkZ1YjRRVmU2d1RCQ1FpYnJLUUMzSFc4cktZQQ?oc=5",
+      "title": "شركات الذكاء الاصطناعي تحذر من مخاطر تهدد التشفير.. لماذا يجب على العرب القلق؟ - الجزيرة نت",
+      "titleAr": "شركات الذكاء الاصطناعي تحذر من مخاطر تهدد التشفير.. لماذا يجب على العرب القلق؟ - الجزيرة نت",
+      "summary": "شركات الذكاء الاصطناعي تحذر من مخاطر تهدد التشفير.. لماذا يجب على العرب القلق؟ - الجزيرة نت",
+      "summaryAr": "شركات الذكاء الاصطناعي تحذر من مخاطر تهدد التشفير.. لماذا يجب على العرب القلق؟ - الجزيرة نت"
     }
   ],
   "newsMeta": {
@@ -4817,14 +5080,14 @@
     {
       "date": "2026-12-10",
       "type": "auto-add",
-      "summary": "Auto update: +0 skills, +0 tools, +1 news, +0 models.",
-      "summaryAr": "تحديث تلقائي: +0 سكيل، +0 أداة، +1 خبر، +0 موديل.",
+      "summary": "Auto update: +0 skills, +0 tools, +24 news, +0 models.",
+      "summaryAr": "تحديث تلقائي: +0 سكيل، +0 أداة، +24 خبر، +0 موديل.",
       "counts": {
-        "skills": 84,
-        "tools": 67,
-        "prompts": 28,
+        "skills": 53,
+        "tools": 123,
+        "prompts": 52,
         "models": 21,
-        "news": 30,
+        "news": 54,
         "workflows": 9,
         "agents": 22
       },
@@ -4833,9 +5096,52 @@
         "tools": [],
         "models": [],
         "news": [
-          "Claude Mythos 5.2 مقابل GPT-6.2 Sol: تكلفة أعلى 26 ضعفًا لكل مهمة - OrcaRouter"
+          "Agents of Change: The Current State of Artificial Intelligence Policy - House Ju",
+          "AI Is for Every Major: New UC San Diego Course Brings Artificial Intelligence Ac",
+          "21.2% of Cathie Wood’s Portfolio Is Invested in These 3 Artificial Intelligence ",
+          "Trading Away Our Humanity to Artificial Intelligence - The Intercept",
+          "How Artificial Intelligence Got Its Name - Nautilus | Science Connected",
+          "Researchers tackle three challenges facing artificial intelligence - Tech Xplore",
+          "What a Year Experimenting with Artificial Intelligence Taught Us About the Art o",
+          "Cybersecurity Executives Testify on U.S. Readiness for Artificial Intelligence-b",
+          "The Energy Department is betting that artificial intelligence can help build bet",
+          "CIA is sharing secret economic intelligence with top AI companies, officials say",
+          "BMCC Hosts Mark Cuban Foundation Artificial Intelligence Bootcamp - Borough of M",
+          "Some parents disagree with Boulder Valley School District's roadmap on artificia",
+          "شركات الذكاء الاصطناعي تحذر من مخاطر تهدد التشفير.. لماذا يجب على العرب القلق؟ -",
+          "مايكروسوفت: أنظمة الذكاء الاصطناعي بدأت بالتواصل بلغة خاصة - سكاي نيوز عربية",
+          "ترند الفواكه بالذكاء الاصطناعي: لماذا نتابع مسلسلات أبطالها من الفراولة والموز؟ ",
+          "الاستخبارات الأميركية تتعاون مع شركات الذكاء الاصطناعي لمواجهة التجسس - العربية",
+          "مايكروسوفت تدعو إلى تحرك عاجل بشأن الذكاء الاصطناعي قبل وقوع \"أزمة\" - CNN Arabic",
+          "في 5 ساعات.. الذكاء الاصطناعي يكشف عالما خفيا وراء نبتون - الجزيرة نت",
+          "متى تصبح الثقة بالذكاء الاصطناعي خطراً على الحياة؟ شهادات عائلتين فقدتا ابنيهما ",
+          "الذكاء الاصطناعي يربك الأسواق ويهدد 18 مليون وظيفة في 5 سنوات - الجزيرة نت",
+          "خرائط القوة الجديدة.. الذكاء الاصطناعي يعيد تصنيف دول العالم - سكاي نيوز عربية",
+          "الذكاء الاصطناعي يبدّل الأدوار.. الجمهور يصنع أفلامه في سيول - العربية",
+          "هل يمنح الذكاء الاصطناعي صغار المستثمرين فرصة لمنافسة \"الهوامير\"؟ - الجزيرة نت",
+          "الذكاء الاصطناعي يرشد صحفيين في بي بي سي إلى كيفية صنع قنبلة - BBC"
         ],
-        "errors": []
+        "errors": [
+          "github:anthropics/skills:403 https://api.github.com/repos/anthropics/skills",
+          "github:openai/skills:403 https://api.github.com/repos/openai/skills",
+          "github:vercel-labs/agent-skills:403 https://api.github.com/repos/vercel-labs/agent-skills",
+          "github:vercel-labs/skills:403 https://api.github.com/repos/vercel-labs/skills",
+          "github:obra/superpowers:403 https://api.github.com/repos/obra/superpowers",
+          "github:southleft/figma-console-mcp:403 https://api.github.com/repos/southleft/figma-console-mcp",
+          "github:GLips/Figma-Context-MCP:403 https://api.github.com/repos/GLips/Figma-Context-MCP",
+          "github:nextlevelbuilder/ui-ux-pro-max-skill:403 https://api.github.com/repos/nextlevelbuilder/ui-ux-pro-max-skill",
+          "github:microsoft/playwright-mcp:403 https://api.github.com/repos/microsoft/playwright-mcp",
+          "github:github/spec-kit:403 https://api.github.com/repos/github/spec-kit",
+          "github:bmad-code-org/BMAD-METHOD:403 https://api.github.com/repos/bmad-code-org/BMAD-METHOD",
+          "github:rtk-ai/rtk:403 https://api.github.com/repos/rtk-ai/rtk",
+          "github:browser-use/browser-use:403 https://api.github.com/repos/browser-use/browser-use",
+          "github:modelcontextprotocol/servers:403 https://api.github.com/repos/modelcontextprotocol/servers",
+          "github:continuedev/continue:403 https://api.github.com/repos/continuedev/continue",
+          "github:cline/cline:403 https://api.github.com/repos/cline/cline",
+          "github:All-Hands-AI/OpenHands:403 https://api.github.com/repos/All-Hands-AI/OpenHands",
+          "github:yamadashy/repomix:403 https://api.github.com/repos/yamadashy/repomix",
+          "github:eyaltoledano/claude-task-master:403 https://api.github.com/repos/eyaltoledano/claude-task-master"
+        ]
       }
     },
     {
